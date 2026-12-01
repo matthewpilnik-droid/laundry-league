@@ -135,6 +135,69 @@
    },
    "off": [],
    "complete": true
+  },
+  "13": {
+   "source": "https://www.footballzebras.com/2026/12/week-13-referee-assignments-2026/",
+   "games": {
+    "2026_13_KC_LA": {
+     "referee": "Carl Cheffers",
+     "time": "8:15 p.m."
+    },
+    "2026_13_DET_ATL": {
+     "referee": "Bill Vinovich",
+     "time": "1 p.m."
+    },
+    "2026_13_JAX_CHI": {
+     "referee": "Alex Kemp",
+     "time": "1 p.m."
+    },
+    "2026_13_CIN_CLE": {
+     "referee": "Alex Moore",
+     "time": "1 p.m."
+    },
+    "2026_13_GB_NO": {
+     "referee": "Craig Wrolstad",
+     "time": "1 p.m."
+    },
+    "2026_13_SF_NYG": {
+     "referee": "Land Clark",
+     "time": "1 p.m."
+    },
+    "2026_13_LAC_TB": {
+     "referee": "Clay Martin",
+     "time": "1 p.m."
+    },
+    "2026_13_WAS_TEN": {
+     "referee": "Shawn Hochuli",
+     "time": "1 p.m."
+    },
+    "2026_13_PHI_ARI": {
+     "referee": "John Hussey",
+     "time": "4:05 p.m."
+    },
+    "2026_13_MIA_DEN": {
+     "referee": "Shawn Smith",
+     "time": "4:05 p.m."
+    },
+    "2026_13_CAR_MIN": {
+     "referee": "Ron Torbert",
+     "time": "4:25 p.m."
+    },
+    "2026_13_BUF_NE": {
+     "referee": "Alan Eck",
+     "time": "4:25 p.m."
+    },
+    "2026_13_HOU_PIT": {
+     "referee": "Scott Novak",
+     "time": "8:20 p.m."
+    },
+    "2026_13_DAL_SEA": {
+     "referee": "Brad Rogers",
+     "time": "8:15 p.m."
+    }
+   },
+   "off": [],
+   "complete": true
   }
  }
 }
