@@ -16,9 +16,9 @@
  "captain_multiplier": 1.5,
  "captain_start_week": 11,
  "lineup_deadline": "Thursday kickoff",
- "generated_at": "2026-12-04T03:41Z",
- "updated": "2026-11-30",
- "last_week": 12,
+ "generated_at": "2026-12-04T07:51Z",
+ "updated": "2026-12-03",
+ "last_week": 13,
  "weeks_played": [
   1,
   2,
@@ -31,7 +31,8 @@
   9,
   10,
   11,
-  12
+  12,
+  13
  ],
  "current_week": 13,
  "calibration_games": 272,
@@ -305,7 +306,8 @@
   "401873091",
   "401873092",
   "401873093",
-  "401873094"
+  "401873094",
+  "401873096"
  ],
  "crews": [
   {
@@ -1126,9 +1128,9 @@
    "g25": 16,
    "flags25": 17.2,
    "ppg25": 71.5,
-   "g26": 11,
-   "pts26": 758.1,
-   "ppg26": 68.9,
+   "g26": 12,
+   "pts26": 807.7,
+   "ppg26": 67.3,
    "weeks": {
     "1": {
      "game": "DAL @ NYG",
@@ -1229,6 +1231,15 @@
      "stood": 0,
      "pts": 95.5,
      "gid": "2026_12_SEA_SF"
+    },
+    "13": {
+     "game": "KC @ LA",
+     "flags": 13,
+     "yards": 118,
+     "overturns": 1,
+     "stood": 0,
+     "pts": 49.6,
+     "gid": "2026_13_KC_LA"
     }
    }
   },
@@ -2314,355 +2325,25 @@
  },
  "week_games": [
   {
-   "referee": "Alan Eck",
-   "game": "GB @ LA",
-   "day": "Wednesday",
-   "flags": 16,
-   "yards": 113,
-   "overturns": 2,
-   "stood": 0,
-   "pts": 133.6,
-   "top": {
-    "type": "Disqualification",
-    "team": "LA",
-    "player": "K.Kinchens",
-    "yards": 0,
-    "pts": 66.0,
-    "tier": "ejection",
-    "status": "offsetting",
-    "clutch": true,
-    "qtr": "2",
-    "clock": "02:00"
-   }
-  },
-  {
-   "referee": "Shawn Hochuli",
-   "game": "CHI @ DET",
-   "day": "Thursday",
-   "flags": 17,
-   "yards": 95,
-   "overturns": 0,
-   "stood": 1,
-   "pts": 128.5,
-   "top": {
-    "type": "Illegal Bat",
-    "team": "CHI",
-    "player": "D.Wright",
-    "yards": 0,
-    "pts": 33.0,
-    "tier": "unicorn",
-    "status": "accepted",
-    "clutch": true,
-    "qtr": "2",
-    "clock": "01:26"
-   }
-  },
-  {
-   "referee": "Adrian Hill",
-   "game": "PHI @ DAL",
-   "day": "Thursday",
-   "flags": 21,
-   "yards": 172,
-   "overturns": 1,
-   "stood": 1,
-   "pts": 106.5,
-   "top": {
-    "type": "Illegal Forward Pass",
-    "team": "DAL",
-    "player": "G.Pickens",
-    "yards": 5,
-    "pts": 13.0,
-    "tier": "rare",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "4",
-    "clock": "08:06"
-   }
-  },
-  {
-   "referee": "Scott Novak",
-   "game": "NO @ CIN",
-   "day": "Sunday",
-   "flags": 19,
-   "yards": 147,
-   "overturns": 0,
-   "stood": 0,
-   "pts": 96.9,
-   "top": {
-    "type": "Neutral Zone Infraction",
-    "team": "NO",
-    "player": "C.Young",
-    "yards": 5,
-    "pts": 10.5,
-    "tier": "uncommon",
-    "status": "accepted",
-    "clutch": true,
-    "qtr": "2",
-    "clock": "02:00"
-   }
-  },
-  {
    "referee": "Carl Cheffers",
-   "game": "SEA @ SF",
-   "day": "Sunday",
-   "flags": 17,
-   "yards": 142,
+   "game": "KC @ LA",
+   "day": "Thursday",
+   "flags": 13,
+   "yards": 118,
    "overturns": 1,
    "stood": 0,
-   "pts": 95.5,
+   "pts": 49.6,
    "top": {
-    "type": "Fair Catch Interference",
-    "team": "SF",
-    "player": "S.Neal",
-    "yards": 15,
-    "pts": 25.0,
-    "tier": "unicorn",
+    "type": "Defensive Pass Interference",
+    "team": "KC",
+    "player": "N.Williams",
+    "yards": 33,
+    "pts": 8.6,
+    "tier": "common",
     "status": "accepted",
     "clutch": false,
     "qtr": "1",
-    "clock": "02:17"
-   }
-  },
-  {
-   "referee": "Clay Martin",
-   "game": "NYJ @ MIA",
-   "day": "Sunday",
-   "flags": 21,
-   "yards": 115,
-   "overturns": 2,
-   "stood": 0,
-   "pts": 71.6,
-   "top": {
-    "type": "Player Out of Bounds on Kick",
-    "team": "MIA",
-    "player": "K.Louis",
-    "yards": 5,
-    "pts": 13.0,
-    "tier": "rare",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "3",
-    "clock": "03:25"
-   }
-  },
-  {
-   "referee": "Craig Wrolstad",
-   "game": "LV @ CLE",
-   "day": "Sunday",
-   "flags": 15,
-   "yards": 90,
-   "overturns": 0,
-   "stood": 1,
-   "pts": 67.0,
-   "top": {
-    "type": "Illegal Use of Hands",
-    "team": "CLE",
-    "player": "T.Howard",
-    "yards": 10,
-    "pts": 8.0,
-    "tier": "uncommon",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "2",
-    "clock": "06:16"
-   }
-  },
-  {
-   "referee": "Clete Blakeman",
-   "game": "CAR @ TB",
-   "day": "Monday",
-   "flags": 17,
-   "yards": 109,
-   "overturns": 1,
-   "stood": 0,
-   "pts": 65.8,
-   "top": {
-    "type": "Illegal Blindside Block",
-    "team": "CAR",
-    "player": "J.Phillips",
-    "yards": 15,
-    "pts": 9.0,
-    "tier": "uncommon",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "3",
-    "clock": "06:38"
-   }
-  },
-  {
-   "referee": "Ron Torbert",
-   "game": "NYG @ IND",
-   "day": "Sunday",
-   "flags": 13,
-   "yards": 81,
-   "overturns": 0,
-   "stood": 0,
-   "pts": 59.2,
-   "top": {
-    "type": "Illegal Block Above the Waist",
-    "team": "IND",
-    "player": "G.Gumbs",
-    "yards": 10,
-    "pts": 8.0,
-    "tier": "uncommon",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "4",
-    "clock": "10:02"
-   }
-  },
-  {
-   "referee": "Alex Kemp",
-   "game": "KC @ BUF",
-   "day": "Thursday",
-   "flags": 13,
-   "yards": 92,
-   "overturns": 2,
-   "stood": 0,
-   "pts": 58.4,
-   "top": {
-    "type": "Ineligible Downfield Kick",
-    "team": "KC",
-    "player": "J.Cochrane",
-    "yards": 5,
-    "pts": 23.0,
-    "tier": "unicorn",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "2",
-    "clock": "12:25"
-   }
-  },
-  {
-   "referee": "Shawn Smith",
-   "game": "ATL @ MIN",
-   "day": "Sunday",
-   "flags": 16,
-   "yards": 85,
-   "overturns": 3,
-   "stood": 0,
-   "pts": 52.2,
-   "top": {
-    "type": "Encroachment",
-    "team": "ATL",
-    "player": "M.Smith",
-    "yards": 5,
-    "pts": 7.0,
-    "tier": "uncommon",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "2",
-    "clock": "12:52"
-   }
-  },
-  {
-   "referee": "John Hussey",
-   "game": "NE @ LAC",
-   "day": "Sunday",
-   "flags": 14,
-   "yards": 97,
-   "overturns": 1,
-   "stood": 0,
-   "pts": 50.4,
-   "top": {
-    "type": "Neutral Zone Infraction",
-    "team": "LAC",
-    "player": "T.Tart",
-    "yards": 5,
-    "pts": 7.0,
-    "tier": "uncommon",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "3",
-    "clock": "03:32"
-   }
-  },
-  {
-   "referee": "Brad Allen",
-   "game": "DEN @ PIT",
-   "day": "Friday",
-   "flags": 8,
-   "yards": 65,
-   "overturns": 0,
-   "stood": 0,
-   "pts": 34.5,
-   "top": {
-    "type": "Unsportsmanlike Conduct",
-    "team": "PIT",
-    "player": "J.Ramsey",
-    "yards": 15,
-    "pts": 9.0,
-    "tier": "uncommon",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "4",
-    "clock": "11:11"
-   }
-  },
-  {
-   "referee": "Brad Rogers",
-   "game": "BAL @ HOU",
-   "day": "Sunday",
-   "flags": 9,
-   "yards": 45,
-   "overturns": 1,
-   "stood": 1,
-   "pts": 33.0,
-   "top": {
-    "type": "Unnecessary Roughness",
-    "team": "BAL",
-    "player": "R.Smith",
-    "yards": 15,
-    "pts": 7.5,
-    "tier": "common",
-    "status": "accepted",
-    "clutch": true,
-    "qtr": "2",
-    "clock": "01:03"
-   }
-  },
-  {
-   "referee": "Bill Vinovich",
-   "game": "TEN @ JAX",
-   "day": "Sunday",
-   "flags": 10,
-   "yards": 60,
-   "overturns": 4,
-   "stood": 1,
-   "pts": 29.0,
-   "top": {
-    "type": "Illegal Block Above the Waist",
-    "team": "JAX",
-    "player": "E.Pregnon",
-    "yards": 10,
-    "pts": 8.0,
-    "tier": "uncommon",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "4",
-    "clock": "04:10"
-   }
-  },
-  {
-   "referee": "Land Clark",
-   "game": "WAS @ ARI",
-   "day": "Sunday",
-   "flags": 2,
-   "yards": 15,
-   "overturns": 0,
-   "stood": 0,
-   "pts": 8.5,
-   "top": {
-    "type": "False Start",
-    "team": "ARI",
-    "player": "I.Adams",
-    "yards": 5,
-    "pts": 4.5,
-    "tier": "common",
-    "status": "accepted",
-    "clutch": true,
-    "qtr": "2",
-    "clock": "01:16"
+    "clock": "01:57"
    }
   }
  ],
@@ -18463,6 +18144,183 @@
     "clock": "04:12",
     "pts": 3.0
    }
+  ],
+  "2026_13_KC_LA": [
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "KC",
+    "player": "K.Benson",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "14:23",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "KC",
+    "player": "T.Kelce",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "06:01",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "LA",
+    "player": "M.Garrett",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "06:01",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "KC",
+    "player": "N.Williams",
+    "yards": 33,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "01:57",
+    "pts": 8.6
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "KC",
+    "player": "K.Benson",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "14:32",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "KC",
+    "player": "J.Hicks",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "08:36",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Ineligible Downfield Pass",
+    "team": "LA",
+    "player": "K.Dotson",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "02:57",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "KC",
+    "player": "F.Johnson",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "02:16",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "KC",
+    "player": "F.Johnson",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "02:00",
+    "pts": 4.5
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "LA",
+    "player": "E.Forbes",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "01:19",
+    "pts": 6.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "LA",
+    "player": "M.Garrett",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "00:43",
+    "pts": 4.5
+   },
+   {
+    "k": "over",
+    "qtr": "2",
+    "clock": "00:35",
+    "pts": -5
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "LA",
+    "player": "M.Klare",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "15:00",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "LA",
+    "player": "O.Speights",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "00:31",
+    "pts": 3.0
+   }
   ]
  },
  "teams": [
@@ -20156,9 +20014,9 @@
       "crews": [
        {
         "crew": "Carl Cheffers",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 49.6,
+        "game": "KC @ LA",
+        "status": "final",
         "starter": true
        },
        {
@@ -20178,13 +20036,13 @@
         "starter": false
        }
       ],
-      "pts": 0.0,
+      "pts": 49.6,
       "proj": {
        "crews": [
         {
          "crew": "Carl Cheffers",
-         "avg": 68.9,
-         "pts": 68.9,
+         "avg": 67.3,
+         "pts": 67.3,
          "flag": "",
          "captain": false
         },
@@ -20196,7 +20054,7 @@
          "captain": true
         }
        ],
-       "pts": 191.6,
+       "pts": 190.0,
        "assigned": true
       }
      },
@@ -24917,9 +24775,9 @@
         },
         {
          "crew": "Carl Cheffers",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 49.6,
+         "game": "KC @ LA",
+         "status": "final",
          "starter": true
         },
         {
@@ -24930,7 +24788,7 @@
          "starter": false
         }
        ],
-       "pts": 0
+       "pts": 49.6
       },
       "final": false,
       "winner": null
@@ -27435,8 +27293,8 @@
    {
     "gid": "2026_13_KC_LA",
     "game": "KC @ LA",
-    "referee": "",
-    "played": false,
+    "referee": "Carl Cheffers",
+    "played": true,
     "day": "Thursday",
     "date": "2026-12-03",
     "time": "20:15"
