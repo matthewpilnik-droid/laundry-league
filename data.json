@@ -16,8 +16,8 @@
  "captain_multiplier": 1.5,
  "captain_start_week": 11,
  "lineup_deadline": "Thursday kickoff",
- "generated_at": "2026-12-08T01:55Z",
- "updated": "2026-12-06",
+ "generated_at": "2026-12-08T18:13Z",
+ "updated": "2026-12-07",
  "last_week": 13,
  "weeks_played": [
   1,
@@ -34,7 +34,7 @@
   12,
   13
  ],
- "current_week": 13,
+ "current_week": 14,
  "calibration_games": 272,
  "avg_ppg25": 71.8,
  "avg_flags25": 15.2,
@@ -319,7 +319,8 @@
   "401873104",
   "401873105",
   "401873106",
-  "401873107"
+  "401873107",
+  "401873108"
  ],
  "crews": [
   {
@@ -991,9 +992,9 @@
    "g25": 16,
    "flags25": 15.4,
    "ppg25": 74.2,
-   "g26": 11,
-   "pts26": 620.3,
-   "ppg26": 56.4,
+   "g26": 12,
+   "pts26": 671.9,
+   "ppg26": 56.0,
    "weeks": {
     "1": {
      "game": "ATL @ PIT",
@@ -1093,6 +1094,15 @@
      "stood": 1,
      "pts": 33.0,
      "gid": "2026_12_BAL_HOU"
+    },
+    "13": {
+     "game": "DAL @ SEA",
+     "flags": 13,
+     "yards": 44,
+     "overturns": 0,
+     "stood": 0,
+     "pts": 51.6,
+     "gid": "2026_13_DAL_SEA"
     }
    }
   },
@@ -1102,9 +1112,9 @@
    "g25": null,
    "flags25": 15.2,
    "ppg25": 71.8,
-   "g26": 12,
-   "pts26": 895.4,
-   "ppg26": 74.6,
+   "g26": 13,
+   "pts26": 954.5,
+   "ppg26": 73.4,
    "weeks": {
     "1": {
      "game": "Weekly average of 16 crews",
@@ -1177,6 +1187,12 @@
      "flags": null,
      "yards": null,
      "pts": 68.2
+    },
+    "13": {
+     "game": "Weekly average of 14 crews",
+     "flags": null,
+     "yards": null,
+     "pts": 59.1
     }
    }
   },
@@ -2417,6 +2433,10 @@
    "Adrian Hill",
    "Brad Allen",
    "Clete Blakeman"
+  ],
+  "14": [
+   "Carl Cheffers",
+   "Shawn Hochuli"
   ]
  },
  "off_source": {
@@ -2425,7 +2445,8 @@
   "10": "commissioner",
   "11": "commissioner",
   "12": "commissioner",
-  "13": "commissioner"
+  "13": "commissioner",
+  "14": "assignments"
  },
  "off_derived": {
   "11": [
@@ -2441,6 +2462,10 @@
    "Adrian Hill",
    "Brad Allen",
    "Clete Blakeman"
+  ],
+  "14": [
+   "Carl Cheffers",
+   "Shawn Hochuli"
   ]
  },
  "week_games": [
@@ -2596,6 +2621,28 @@
     "clutch": false,
     "qtr": "3",
     "clock": "02:11"
+   }
+  },
+  {
+   "referee": "Brad Rogers",
+   "game": "DAL @ SEA",
+   "day": "Monday",
+   "flags": 13,
+   "yards": 44,
+   "overturns": 0,
+   "stood": 0,
+   "pts": 51.6,
+   "top": {
+    "type": "Running Into the Kicker",
+    "team": "DAL",
+    "player": "S.Revel",
+    "yards": 5,
+    "pts": 13.0,
+    "tier": "rare",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "10:28"
    }
   },
   {
@@ -21022,6 +21069,177 @@
     "clock": "04:59",
     "pts": 4.0
    }
+  ],
+  "2026_13_DAL_SEA": [
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "DAL",
+    "player": "O.Ogbonnia",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "12:08",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "DAL",
+    "player": "O.Ogbonnia",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "11:04",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "DAL",
+    "player": "Q.Williams",
+    "yards": 2,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "10:52",
+    "pts": 2.4
+   },
+   {
+    "k": "flag",
+    "type": "Running Into the Kicker",
+    "team": "DAL",
+    "player": "S.Revel",
+    "yards": 5,
+    "tier": "rare",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "10:28",
+    "pts": 13.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "DAL",
+    "player": "C.Downs",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "02:59",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "DAL",
+    "player": "Q.Williams",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "01:16",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "DAL",
+    "player": "R.Gary",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "07:16",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "DAL",
+    "player": "J.Bullard",
+    "yards": 0,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "04:29",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "DAL",
+    "player": "K.Clark",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "03:13",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "SEA",
+    "player": "C.Cross",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "00:49",
+    "pts": 4.5
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "DAL",
+    "player": "J.Porter",
+    "yards": 3,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "00:49",
+    "pts": 3.9
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "SEA",
+    "player": "Q.Nelson",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "12:54",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Neutral Zone Infraction",
+    "team": "SEA",
+    "player": "D.Lawrence",
+    "yards": 4,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "09:04",
+    "pts": 6.8
+   }
   ]
  },
  "teams": [
@@ -22705,7 +22923,7 @@
   },
   {
    "week": 13,
-   "final": false,
+   "final": true,
    "playoff": false,
    "games": [
     {
@@ -22737,27 +22955,7 @@
         "starter": false
        }
       ],
-      "pts": 116.8,
-      "proj": {
-       "crews": [
-        {
-         "crew": "Carl Cheffers",
-         "avg": 67.3,
-         "pts": 67.3,
-         "flag": "",
-         "captain": false
-        },
-        {
-         "crew": "Shawn Hochuli",
-         "avg": 78.7,
-         "pts": 118.1,
-         "flag": "",
-         "captain": true
-        }
-       ],
-       "pts": 185.4,
-       "assigned": true
-      }
+      "pts": 116.8
      },
      "B": {
       "crews": [
@@ -22772,9 +22970,9 @@
        },
        {
         "crew": "2012 Replacement Refs",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 59.1,
+        "game": "Weekly average of 14 crews",
+        "status": "final",
         "starter": true
        },
        {
@@ -22785,30 +22983,10 @@
         "starter": false
        }
       ],
-      "pts": 97.6,
-      "proj": {
-       "crews": [
-        {
-         "crew": "Scott Novak",
-         "avg": 96.0,
-         "pts": 144.0,
-         "flag": "",
-         "captain": true
-        },
-        {
-         "crew": "2012 Replacement Refs",
-         "avg": 74.6,
-         "pts": 74.6,
-         "flag": "",
-         "captain": false
-        }
-       ],
-       "pts": 218.6,
-       "assigned": true
-      }
+      "pts": 156.7
      },
-     "final": false,
-     "winner": null
+     "final": true,
+     "winner": "Helen Keller's School for Refs that Don't See That Good"
     },
     {
      "a": "DraftKings Employee of the Month",
@@ -22826,9 +23004,9 @@
        },
        {
         "crew": "Brad Rogers",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 51.6,
+        "game": "DAL @ SEA",
+        "status": "final",
         "starter": true
        },
        {
@@ -22839,27 +23017,7 @@
         "starter": false
        }
       ],
-      "pts": 104.7,
-      "proj": {
-       "crews": [
-        {
-         "crew": "Shawn Smith",
-         "avg": 62.1,
-         "pts": 93.2,
-         "flag": "",
-         "captain": true
-        },
-        {
-         "crew": "Brad Rogers",
-         "avg": 56.4,
-         "pts": 56.4,
-         "flag": "",
-         "captain": false
-        }
-       ],
-       "pts": 149.6,
-       "assigned": true
-      }
+      "pts": 156.3
      },
      "B": {
       "crews": [
@@ -22887,30 +23045,10 @@
         "starter": false
        }
       ],
-      "pts": 141.6,
-      "proj": {
-       "crews": [
-        {
-         "crew": "Ron Torbert",
-         "avg": 79.3,
-         "pts": 118.9,
-         "flag": "",
-         "captain": true
-        },
-        {
-         "crew": "Alan Eck",
-         "avg": 91.5,
-         "pts": 91.5,
-         "flag": "",
-         "captain": false
-        }
-       ],
-       "pts": 210.4,
-       "assigned": true
-      }
+      "pts": 141.6
      },
-     "final": false,
-     "winner": null
+     "final": true,
+     "winner": "DraftKings Employee of the Month"
     },
     {
      "a": "Zebras with Gambling Debts",
@@ -22937,31 +23075,11 @@
         "crew": "Adrian Hill",
         "pts": 0,
         "game": null,
-        "status": "pending",
+        "status": "bye",
         "starter": false
        }
       ],
-      "pts": 141.2,
-      "proj": {
-       "crews": [
-        {
-         "crew": "Bill Vinovich",
-         "avg": 59.2,
-         "pts": 88.8,
-         "flag": "",
-         "captain": true
-        },
-        {
-         "crew": "Alex Kemp",
-         "avg": 71.3,
-         "pts": 71.3,
-         "flag": "",
-         "captain": false
-        }
-       ],
-       "pts": 160.1,
-       "assigned": true
-      }
+      "pts": 141.2
      },
      "B": {
       "crews": [
@@ -22976,43 +23094,25 @@
        },
        {
         "crew": "Clete Blakeman",
-        "pts": 0,
+        "pts": 50.2,
         "game": null,
-        "status": "pending",
-        "starter": true
+        "status": "open",
+        "starter": true,
+        "avg": 59.1,
+        "pct": 85
        },
        {
         "crew": "Brad Allen",
         "pts": 0,
         "game": null,
-        "status": "pending",
+        "status": "bye",
         "starter": false
        }
       ],
-      "pts": 138.3,
-      "proj": {
-       "crews": [
-        {
-         "crew": "Craig Wrolstad",
-         "avg": 92.8,
-         "pts": 139.2,
-         "flag": "",
-         "captain": true
-        },
-        {
-         "crew": "Clete Blakeman",
-         "avg": 72.6,
-         "pts": 63.4,
-         "flag": "open",
-         "captain": false
-        }
-       ],
-       "pts": 202.6,
-       "assigned": true
-      }
+      "pts": 188.5
      },
-     "final": false,
-     "winner": null
+     "final": true,
+     "winner": "This is not Nam, there are rules"
     }
    ]
   },
@@ -23050,7 +23150,27 @@
         "starter": false
        }
       ],
-      "pts": 0.0
+      "pts": 0.0,
+      "proj": {
+       "crews": [
+        {
+         "crew": "Shawn Smith",
+         "avg": 62.1,
+         "pts": 93.2,
+         "flag": "",
+         "captain": true
+        },
+        {
+         "crew": "Brad Rogers",
+         "avg": 56.0,
+         "pts": 56.0,
+         "flag": "",
+         "captain": false
+        }
+       ],
+       "pts": 149.2,
+       "assigned": true
+      }
      },
      "B": {
       "crews": [
@@ -23078,7 +23198,27 @@
         "starter": false
        }
       ],
-      "pts": 0.0
+      "pts": 0.0,
+      "proj": {
+       "crews": [
+        {
+         "crew": "Scott Novak",
+         "avg": 96.0,
+         "pts": 144.0,
+         "flag": "",
+         "captain": true
+        },
+        {
+         "crew": "2012 Replacement Refs",
+         "avg": 73.4,
+         "pts": 73.4,
+         "flag": "",
+         "captain": false
+        }
+       ],
+       "pts": 217.4,
+       "assigned": true
+      }
      },
      "final": false,
      "winner": null
@@ -23112,7 +23252,27 @@
         "starter": false
        }
       ],
-      "pts": 0.0
+      "pts": 0.0,
+      "proj": {
+       "crews": [
+        {
+         "crew": "Bill Vinovich",
+         "avg": 59.2,
+         "pts": 88.8,
+         "flag": "",
+         "captain": true
+        },
+        {
+         "crew": "Alex Kemp",
+         "avg": 71.3,
+         "pts": 71.3,
+         "flag": "",
+         "captain": false
+        }
+       ],
+       "pts": 160.1,
+       "assigned": true
+      }
      },
      "B": {
       "crews": [
@@ -23140,7 +23300,30 @@
         "starter": false
        }
       ],
-      "pts": 0.0
+      "pts": 0.0,
+      "proj": {
+       "crews": [
+        {
+         "crew": "Carl Cheffers",
+         "avg": 67.3,
+         "pts": 62.4,
+         "flag": "open",
+         "captain": false
+        },
+        {
+         "crew": "Shawn Hochuli",
+         "avg": 78.7,
+         "pts": 0.0,
+         "flag": "off",
+         "captain": true,
+         "swap": [
+          "Clay Martin"
+         ]
+        }
+       ],
+       "pts": 62.4,
+       "assigned": true
+      }
      },
      "final": false,
      "winner": null
@@ -23174,7 +23357,27 @@
         "starter": false
        }
       ],
-      "pts": 0.0
+      "pts": 0.0,
+      "proj": {
+       "crews": [
+        {
+         "crew": "Craig Wrolstad",
+         "avg": 92.8,
+         "pts": 139.2,
+         "flag": "",
+         "captain": true
+        },
+        {
+         "crew": "Clete Blakeman",
+         "avg": 72.6,
+         "pts": 72.6,
+         "flag": "",
+         "captain": false
+        }
+       ],
+       "pts": 211.8,
+       "assigned": true
+      }
      },
      "B": {
       "crews": [
@@ -23202,7 +23405,27 @@
         "starter": false
        }
       ],
-      "pts": 0.0
+      "pts": 0.0,
+      "proj": {
+       "crews": [
+        {
+         "crew": "Ron Torbert",
+         "avg": 79.3,
+         "pts": 118.9,
+         "flag": "",
+         "captain": true
+        },
+        {
+         "crew": "Alan Eck",
+         "avg": 91.5,
+         "pts": 91.5,
+         "flag": "",
+         "captain": false
+        }
+       ],
+       "pts": 210.4,
+       "assigned": true
+      }
      },
      "final": false,
      "winner": null
@@ -23837,76 +24060,76 @@
    "team": "Zebra Crime Syndicate",
    "manager": "Danny",
    "w": 4,
-   "l": 1,
+   "l": 2,
    "t": 0,
-   "pf": 892.4,
-   "pa": 624.0,
-   "streak": "W3"
+   "pf": 1009.2,
+   "pa": 780.7,
+   "streak": "L1"
   },
   {
    "team": "Zebras with Gambling Debts",
    "manager": "Stephan",
    "w": 4,
-   "l": 1,
+   "l": 2,
    "t": 0,
-   "pf": 700.9,
-   "pa": 677.9,
-   "streak": "W2"
+   "pf": 842.1,
+   "pa": 866.4,
+   "streak": "L1"
   },
   {
    "team": "I'm Blind, I'm Deaf",
    "manager": "Matthew",
    "w": 3,
-   "l": 2,
+   "l": 3,
    "t": 0,
-   "pf": 821.1,
-   "pa": 834.2,
-   "streak": "W1"
+   "pf": 962.7,
+   "pa": 990.5,
+   "streak": "L1"
   },
   {
    "team": "Helen Keller's School for Refs that Don't See That Good",
    "manager": "Bryan",
-   "w": 2,
+   "w": 3,
    "l": 3,
    "t": 0,
-   "pf": 752.1,
-   "pa": 782.4,
-   "streak": "L2"
+   "pf": 908.8,
+   "pa": 899.2,
+   "streak": "W1"
   },
   {
    "team": "This is not Nam, there are rules",
    "manager": "Mike",
-   "w": 1,
+   "w": 2,
    "l": 4,
    "t": 0,
-   "pf": 732.7,
-   "pa": 832.2,
-   "streak": "L1"
+   "pf": 921.2,
+   "pa": 973.4,
+   "streak": "W1"
   },
   {
    "team": "DraftKings Employee of the Month",
    "manager": "Sean",
-   "w": 1,
+   "w": 2,
    "l": 4,
    "t": 0,
-   "pf": 583.5,
-   "pa": 732.0,
-   "streak": "L2"
+   "pf": 739.8,
+   "pa": 873.6,
+   "streak": "W1"
   }
  ],
  "series": {
   "Helen Keller's School for Refs that Don't See That Good|Zebra Crime Syndicate": [
-   0,
+   1,
    1,
    0
   ],
   "DraftKings Employee of the Month|I'm Blind, I'm Deaf": [
-   0,
+   1,
    1,
    0
   ],
   "This is not Nam, there are rules|Zebras with Gambling Debts": [
-   0,
+   1,
    1,
    0
   ],
@@ -24161,11 +24384,61 @@
      }
     ]
    }
+  },
+  "13": {
+   "golden_flag": {
+    "team": "Zebras with Gambling Debts",
+    "crew": "Alex Kemp",
+    "type": "Horse Collar Tackle",
+    "pts": 25.0,
+    "tier": "unicorn",
+    "nfl_team": "CHI",
+    "player": "A.Booker",
+    "game": "JAX @ CHI",
+    "status": "accepted",
+    "clutch": false
+   },
+   "overturned": {
+    "n": 3,
+    "pts": -15,
+    "teams": [
+     {
+      "team": "I'm Blind, I'm Deaf",
+      "crews": [
+       {
+        "crew": "Ron Torbert",
+        "n": 2,
+        "game": "CAR @ MIN"
+       },
+       {
+        "crew": "Alan Eck",
+        "n": 1,
+        "game": "BUF @ NE"
+       }
+      ]
+     },
+     {
+      "team": "Zebras with Gambling Debts",
+      "crews": [
+       {
+        "crew": "Bill Vinovich",
+        "n": 1,
+        "game": "DET @ ATL"
+       },
+       {
+        "crew": "Alex Kemp",
+        "n": 2,
+        "game": "JAX @ CHI"
+       }
+      ]
+     }
+    ]
+   }
   }
  },
  "sample": {
   "league_start": 1,
-  "current_week": 13,
+  "current_week": 14,
   "teams": [
    {
     "team": "Holding Pattern",
@@ -25097,8 +25370,8 @@
      "Alex Kemp"
     ],
     "Flag on the Play": [
-     "Adrian Hill",
-     "Carl Cheffers"
+     "Carl Cheffers",
+     "Scott Novak"
     ],
     "Pick Up the Flag": [
      "Craig Wrolstad",
@@ -27433,7 +27706,7 @@
    },
    {
     "week": 13,
-    "final": false,
+    "final": true,
     "playoff": false,
     "games": [
      {
@@ -27468,13 +27741,6 @@
       "B": {
        "crews": [
         {
-         "crew": "Adrian Hill",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
-         "starter": true
-        },
-        {
          "crew": "Carl Cheffers",
          "pts": 49.6,
          "game": "KC @ LA",
@@ -27486,13 +27752,20 @@
          "pts": 65.1,
          "game": "HOU @ PIT",
          "status": "final",
+         "starter": true
+        },
+        {
+         "crew": "Adrian Hill",
+         "pts": 0,
+         "game": null,
+         "status": "bye",
          "starter": false
         }
        ],
-       "pts": 49.6
+       "pts": 114.7
       },
-      "final": false,
-      "winner": null
+      "final": true,
+      "winner": "Holding Pattern"
      },
      {
       "a": "Pick Up the Flag",
@@ -27508,9 +27781,9 @@
         },
         {
          "crew": "2012 Replacement Refs",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 59.1,
+         "game": "Weekly average of 14 crews",
+         "status": "final",
          "starter": true
         },
         {
@@ -27521,7 +27794,7 @@
          "starter": false
         }
        ],
-       "pts": 92.2
+       "pts": 151.3
       },
       "B": {
        "crews": [
@@ -27543,14 +27816,14 @@
          "crew": "Clete Blakeman",
          "pts": 0,
          "game": null,
-         "status": "pending",
+         "status": "bye",
          "starter": false
         }
        ],
        "pts": 120.9
       },
-      "final": false,
-      "winner": null
+      "final": true,
+      "winner": "Pick Up the Flag"
      },
      {
       "a": "Yellow Hankies",
@@ -27566,20 +27839,20 @@
         },
         {
          "crew": "Brad Rogers",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 51.6,
+         "game": "DAL @ SEA",
+         "status": "final",
          "starter": true
         },
         {
          "crew": "Brad Allen",
          "pts": 0,
          "game": null,
-         "status": "pending",
+         "status": "bye",
          "starter": false
         }
        ],
-       "pts": 36.5
+       "pts": 88.1
       },
       "B": {
        "crews": [
@@ -27607,8 +27880,8 @@
        ],
        "pts": 150.7
       },
-      "final": false,
-      "winner": null
+      "final": true,
+      "winner": "False Start Kids"
      }
     ]
    },
@@ -28366,8 +28639,8 @@
       "winner": null
      },
      {
-      "a": "Laundry Day",
-      "b": "Holding Pattern",
+      "a": "Holding Pattern",
+      "b": "Laundry Day",
       "seeds": [
        5,
        6
@@ -28384,61 +28657,61 @@
    {
     "team": "Pick Up the Flag",
     "manager": "",
-    "w": 10,
+    "w": 11,
     "l": 2,
     "t": 0,
-    "pf": 1986.7,
-    "pa": 1501.5,
-    "streak": "W9"
+    "pf": 2138.0,
+    "pa": 1622.4,
+    "streak": "W10"
    },
    {
     "team": "False Start Kids",
     "manager": "",
-    "w": 7,
+    "w": 8,
     "l": 5,
     "t": 0,
-    "pf": 1702.3,
-    "pa": 1664.4,
-    "streak": "L2"
+    "pf": 1853.0,
+    "pa": 1752.5,
+    "streak": "W1"
    },
    {
     "team": "Flag on the Play",
     "manager": "",
     "w": 6,
-    "l": 6,
+    "l": 7,
     "t": 0,
-    "pf": 1833.7,
-    "pa": 1777.7,
-    "streak": "W2"
+    "pf": 1948.4,
+    "pa": 1899.6,
+    "streak": "L1"
    },
    {
     "team": "Yellow Hankies",
     "manager": "",
     "w": 5,
-    "l": 7,
+    "l": 8,
     "t": 0,
-    "pf": 1619.9,
-    "pa": 1820.7,
-    "streak": "L4"
+    "pf": 1708.0,
+    "pa": 1971.4,
+    "streak": "L5"
+   },
+   {
+    "team": "Holding Pattern",
+    "manager": "",
+    "w": 5,
+    "l": 8,
+    "t": 0,
+    "pf": 1570.9,
+    "pa": 1834.0,
+    "streak": "W1"
    },
    {
     "team": "Laundry Day",
     "manager": "",
     "w": 4,
-    "l": 8,
+    "l": 9,
     "t": 0,
-    "pf": 1771.6,
-    "pa": 1879.6,
-    "streak": "W1"
-   },
-   {
-    "team": "Holding Pattern",
-    "manager": "",
-    "w": 4,
-    "l": 8,
-    "t": 0,
-    "pf": 1449.0,
-    "pa": 1719.3,
+    "pf": 1892.5,
+    "pa": 2030.9,
     "streak": "L1"
    }
   ],
@@ -28475,16 +28748,16 @@
    ],
    "Flag on the Play|Holding Pattern": [
     1,
-    1,
+    2,
     0
    ],
    "Laundry Day|Pick Up the Flag": [
     1,
-    1,
+    2,
     0
    ],
    "False Start Kids|Yellow Hankies": [
-    1,
+    2,
     1,
     0
    ],
@@ -28959,6 +29232,56 @@
          "crew": "Clay Martin",
          "n": 2,
          "game": "NYJ @ MIA"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "13": {
+    "golden_flag": {
+     "team": "Laundry Day",
+     "crew": "Alex Kemp",
+     "type": "Horse Collar Tackle",
+     "pts": 25.0,
+     "tier": "unicorn",
+     "nfl_team": "CHI",
+     "player": "A.Booker",
+     "game": "JAX @ CHI",
+     "status": "accepted",
+     "clutch": false
+    },
+    "overturned": {
+     "n": 3,
+     "pts": -15,
+     "teams": [
+      {
+       "team": "False Start Kids",
+       "crews": [
+        {
+         "crew": "Alex Moore",
+         "n": 1,
+         "game": "CIN @ CLE"
+        },
+        {
+         "crew": "Shawn Smith",
+         "n": 2,
+         "game": "MIA @ DEN"
+        }
+       ]
+      },
+      {
+       "team": "Laundry Day",
+       "crews": [
+        {
+         "crew": "Shawn Hochuli",
+         "n": 1,
+         "game": "WAS @ TEN"
+        },
+        {
+         "crew": "Alex Kemp",
+         "n": 2,
+         "game": "JAX @ CHI"
         }
        ]
       }
@@ -29949,8 +30272,8 @@
    {
     "gid": "2026_13_DAL_SEA",
     "game": "DAL @ SEA",
-    "referee": "",
-    "played": false,
+    "referee": "Brad Rogers",
+    "played": true,
     "day": "Monday",
     "date": "2026-12-07",
     "time": "20:15"
@@ -30837,6 +31160,28 @@
    "off": [],
    "complete": true,
    "source": "https://www.footballzebras.com/2026/12/week-13-referee-assignments-2026/"
+  },
+  "14": {
+   "games": {
+    "2026_14_MIN_NE": "Bill Vinovich",
+    "2026_14_TB_BAL": "Scott Novak",
+    "2026_14_NO_CAR": "Land Clark",
+    "2026_14_KC_CIN": "Craig Wrolstad",
+    "2026_14_ATL_CLE": "John Hussey",
+    "2026_14_TEN_DET": "Shawn Smith",
+    "2026_14_CHI_MIA": "Clete Blakeman",
+    "2026_14_DEN_NYJ": "Alex Moore",
+    "2026_14_IND_PHI": "Brad Rogers",
+    "2026_14_HOU_WAS": "Alex Kemp",
+    "2026_14_LAC_LV": "Alan Eck",
+    "2026_14_LA_SF": "Brad Allen",
+    "2026_14_NYG_SEA": "Clay Martin",
+    "2026_14_BUF_GB": "Adrian Hill",
+    "2026_14_PIT_JAX": "Ron Torbert"
+   },
+   "off": [],
+   "complete": true,
+   "source": "https://www.footballzebras.com/2026/12/week-14-referee-assignments-2026/"
   }
  },
  "game_fixes": {

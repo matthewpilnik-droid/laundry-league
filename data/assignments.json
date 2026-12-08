@@ -198,6 +198,73 @@
    },
    "off": [],
    "complete": true
+  },
+  "14": {
+   "source": "https://www.footballzebras.com/2026/12/week-14-referee-assignments-2026/",
+   "games": {
+    "2026_14_MIN_NE": {
+     "referee": "Bill Vinovich",
+     "time": "8:15 p.m."
+    },
+    "2026_14_TB_BAL": {
+     "referee": "Scott Novak",
+     "time": "1 p.m."
+    },
+    "2026_14_NO_CAR": {
+     "referee": "Land Clark",
+     "time": "1 p.m."
+    },
+    "2026_14_KC_CIN": {
+     "referee": "Craig Wrolstad",
+     "time": "1 p.m."
+    },
+    "2026_14_ATL_CLE": {
+     "referee": "John Hussey",
+     "time": "1 p.m."
+    },
+    "2026_14_TEN_DET": {
+     "referee": "Shawn Smith",
+     "time": "1 p.m."
+    },
+    "2026_14_CHI_MIA": {
+     "referee": "Clete Blakeman",
+     "time": "1 p.m."
+    },
+    "2026_14_DEN_NYJ": {
+     "referee": "Alex Moore",
+     "time": "1 p.m."
+    },
+    "2026_14_IND_PHI": {
+     "referee": "Brad Rogers",
+     "time": "1 p.m."
+    },
+    "2026_14_HOU_WAS": {
+     "referee": "Alex Kemp",
+     "time": "1 p.m."
+    },
+    "2026_14_LAC_LV": {
+     "referee": "Alan Eck",
+     "time": "4:05 p.m."
+    },
+    "2026_14_LA_SF": {
+     "referee": "Brad Allen",
+     "time": "4:25 p.m."
+    },
+    "2026_14_NYG_SEA": {
+     "referee": "Clay Martin",
+     "time": "4:25 p.m."
+    },
+    "2026_14_BUF_GB": {
+     "referee": "Adrian Hill",
+     "time": "8:20 p.m."
+    },
+    "2026_14_PIT_JAX": {
+     "referee": "Ron Torbert",
+     "time": "8:15 p.m."
+    }
+   },
+   "off": [],
+   "complete": true
   }
  }
 }
