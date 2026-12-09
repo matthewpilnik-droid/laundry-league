@@ -16,7 +16,7 @@
  "captain_multiplier": 1.5,
  "captain_start_week": 11,
  "lineup_deadline": "Thursday kickoff",
- "generated_at": "2026-12-09T03:43Z",
+ "generated_at": "2026-12-09T20:46Z",
  "updated": "2026-12-07",
  "last_week": 13,
  "weeks_played": [
@@ -329,8 +329,8 @@
    "flags25": 16.2,
    "ppg25": 91.0,
    "g26": 11,
-   "pts26": 651.3,
-   "ppg26": 59.2,
+   "pts26": 656.3,
+   "ppg26": 59.7,
    "weeks": {
     "2": {
      "game": "LV @ LAC",
@@ -427,9 +427,9 @@
      "game": "DET @ ATL",
      "flags": 11,
      "yards": 67,
-     "overturns": 1,
+     "overturns": 0,
      "stood": 1,
-     "pts": 43.4,
+     "pts": 48.4,
      "gid": "2026_13_DET_ATL"
     }
    }
@@ -1113,8 +1113,8 @@
    "flags25": 15.2,
    "ppg25": 71.8,
    "g26": 13,
-   "pts26": 954.5,
-   "ppg26": 73.4,
+   "pts26": 954.9,
+   "ppg26": 73.5,
    "weeks": {
     "1": {
      "game": "Weekly average of 16 crews",
@@ -1192,7 +1192,7 @@
      "game": "Weekly average of 14 crews",
      "flags": null,
      "yards": null,
-     "pts": 59.1
+     "pts": 59.5
     }
    }
   },
@@ -2668,6 +2668,28 @@
    }
   },
   {
+   "referee": "Bill Vinovich",
+   "game": "DET @ ATL",
+   "day": "Sunday",
+   "flags": 11,
+   "yards": 67,
+   "overturns": 0,
+   "stood": 1,
+   "pts": 48.4,
+   "top": {
+    "type": "Illegal Block Above the Waist",
+    "team": "DET",
+    "player": "D.Reed",
+    "yards": 10,
+    "pts": 8.0,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "07:48"
+   }
+  },
+  {
    "referee": "Shawn Hochuli",
    "game": "WAS @ TEN",
    "day": "Sunday",
@@ -2687,28 +2709,6 @@
     "clutch": false,
     "qtr": "1",
     "clock": "08:13"
-   }
-  },
-  {
-   "referee": "Bill Vinovich",
-   "game": "DET @ ATL",
-   "day": "Sunday",
-   "flags": 11,
-   "yards": 67,
-   "overturns": 1,
-   "stood": 1,
-   "pts": 43.4,
-   "top": {
-    "type": "Illegal Block Above the Waist",
-    "team": "DET",
-    "player": "D.Reed",
-    "yards": 10,
-    "pts": 8.0,
-    "tier": "uncommon",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "1",
-    "clock": "07:48"
    }
   },
   {
@@ -18932,12 +18932,6 @@
     "qtr": "4",
     "clock": "03:00",
     "pts": 3.0
-   },
-   {
-    "k": "over",
-    "qtr": "4",
-    "clock": "02:25",
-    "pts": -5
    }
   ],
   "2026_13_JAX_CHI": [
@@ -22970,7 +22964,7 @@
        },
        {
         "crew": "2012 Replacement Refs",
-        "pts": 59.1,
+        "pts": 59.5,
         "game": "Weekly average of 14 crews",
         "status": "final",
         "starter": true
@@ -22983,7 +22977,7 @@
         "starter": false
        }
       ],
-      "pts": 156.7
+      "pts": 157.1
      },
      "final": true,
      "winner": "Helen Keller's School for Refs that Don't See That Good"
@@ -23057,12 +23051,12 @@
       "crews": [
        {
         "crew": "Bill Vinovich",
-        "pts": 43.4,
+        "pts": 48.4,
         "game": "DET @ ATL",
         "status": "final",
         "starter": true,
         "captain": true,
-        "bonus": 21.7
+        "bonus": 24.2
        },
        {
         "crew": "Alex Kemp",
@@ -23079,7 +23073,7 @@
         "starter": false
        }
       ],
-      "pts": 141.2
+      "pts": 148.7
      },
      "B": {
       "crews": [
@@ -23094,11 +23088,11 @@
        },
        {
         "crew": "Clete Blakeman",
-        "pts": 50.2,
+        "pts": 50.6,
         "game": null,
         "status": "open",
         "starter": true,
-        "avg": 59.1,
+        "avg": 59.5,
         "pct": 85
        },
        {
@@ -23109,7 +23103,7 @@
         "starter": false
        }
       ],
-      "pts": 188.5
+      "pts": 188.9
      },
      "final": true,
      "winner": "This is not Nam, there are rules"
@@ -23210,13 +23204,13 @@
         },
         {
          "crew": "2012 Replacement Refs",
-         "avg": 73.4,
-         "pts": 73.4,
+         "avg": 73.5,
+         "pts": 73.5,
          "flag": "",
          "captain": false
         }
        ],
-       "pts": 217.4,
+       "pts": 217.5,
        "assigned": true
       }
      },
@@ -23257,8 +23251,8 @@
        "crews": [
         {
          "crew": "Bill Vinovich",
-         "avg": 59.2,
-         "pts": 88.8,
+         "avg": 59.7,
+         "pts": 89.6,
          "flag": "",
          "captain": true
         },
@@ -23270,7 +23264,7 @@
          "captain": false
         }
        ],
-       "pts": 160.1,
+       "pts": 160.9,
        "assigned": true
       }
      },
@@ -23306,7 +23300,7 @@
         {
          "crew": "Carl Cheffers",
          "avg": 67.3,
-         "pts": 62.4,
+         "pts": 62.5,
          "flag": "open",
          "captain": false
         },
@@ -23321,7 +23315,7 @@
          ]
         }
        ],
-       "pts": 62.4,
+       "pts": 62.5,
        "assigned": true
       }
      },
@@ -24063,7 +24057,7 @@
    "l": 2,
    "t": 0,
    "pf": 1009.2,
-   "pa": 780.7,
+   "pa": 781.1,
    "streak": "L1"
   },
   {
@@ -24072,8 +24066,8 @@
    "w": 4,
    "l": 2,
    "t": 0,
-   "pf": 842.1,
-   "pa": 866.4,
+   "pf": 849.6,
+   "pa": 866.8,
    "streak": "L1"
   },
   {
@@ -24092,7 +24086,7 @@
    "w": 3,
    "l": 3,
    "t": 0,
-   "pf": 908.8,
+   "pf": 909.2,
    "pa": 899.2,
    "streak": "W1"
   },
@@ -24102,8 +24096,8 @@
    "w": 2,
    "l": 4,
    "t": 0,
-   "pf": 921.2,
-   "pa": 973.4,
+   "pf": 921.6,
+   "pa": 980.9,
    "streak": "W1"
   },
   {
@@ -24414,21 +24408,6 @@
         "crew": "Alan Eck",
         "n": 1,
         "game": "BUF @ NE"
-       }
-      ]
-     },
-     {
-      "team": "Zebras with Gambling Debts",
-      "crews": [
-       {
-        "crew": "Bill Vinovich",
-        "n": 1,
-        "game": "DET @ ATL"
-       },
-       {
-        "crew": "Alex Kemp",
-        "n": 2,
-        "game": "JAX @ CHI"
        }
       ]
      }
@@ -27716,7 +27695,7 @@
        "crews": [
         {
          "crew": "Bill Vinovich",
-         "pts": 43.4,
+         "pts": 48.4,
          "game": "DET @ ATL",
          "status": "final",
          "starter": true
@@ -27736,7 +27715,7 @@
          "starter": false
         }
        ],
-       "pts": 121.9
+       "pts": 126.9
       },
       "B": {
        "crews": [
@@ -27781,7 +27760,7 @@
         },
         {
          "crew": "2012 Replacement Refs",
-         "pts": 59.1,
+         "pts": 59.5,
          "game": "Weekly average of 14 crews",
          "status": "final",
          "starter": true
@@ -27794,7 +27773,7 @@
          "starter": false
         }
        ],
-       "pts": 151.3
+       "pts": 151.7
       },
       "B": {
        "crews": [
@@ -28660,7 +28639,7 @@
     "w": 11,
     "l": 2,
     "t": 0,
-    "pf": 2138.0,
+    "pf": 2138.4,
     "pa": 1622.4,
     "streak": "W10"
    },
@@ -28681,7 +28660,7 @@
     "l": 7,
     "t": 0,
     "pf": 1948.4,
-    "pa": 1899.6,
+    "pa": 1904.6,
     "streak": "L1"
    },
    {
@@ -28700,7 +28679,7 @@
     "w": 5,
     "l": 8,
     "t": 0,
-    "pf": 1570.9,
+    "pf": 1575.9,
     "pa": 1834.0,
     "streak": "W1"
    },
@@ -28711,7 +28690,7 @@
     "l": 9,
     "t": 0,
     "pf": 1892.5,
-    "pa": 2030.9,
+    "pa": 2031.3,
     "streak": "L1"
    }
   ],
