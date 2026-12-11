@@ -16,9 +16,9 @@
  "captain_multiplier": 1.5,
  "captain_start_week": 11,
  "lineup_deadline": "Thursday kickoff",
- "generated_at": "2026-12-10T14:23Z",
- "updated": "2026-12-07",
- "last_week": 13,
+ "generated_at": "2026-12-11T09:11Z",
+ "updated": "2026-12-10",
+ "last_week": 14,
  "weeks_played": [
   1,
   2,
@@ -32,7 +32,8 @@
   10,
   11,
   12,
-  13
+  13,
+  14
  ],
  "current_week": 14,
  "calibration_games": 272,
@@ -320,7 +321,8 @@
   "401873105",
   "401873106",
   "401873107",
-  "401873108"
+  "401873108",
+  "401873109"
  ],
  "crews": [
   {
@@ -328,9 +330,9 @@
    "g25": 17,
    "flags25": 16.2,
    "ppg25": 91.0,
-   "g26": 11,
-   "pts26": 656.3,
-   "ppg26": 59.7,
+   "g26": 12,
+   "pts26": 714.6,
+   "ppg26": 59.6,
    "weeks": {
     "2": {
      "game": "LV @ LAC",
@@ -431,6 +433,15 @@
      "stood": 1,
      "pts": 48.4,
      "gid": "2026_13_DET_ATL"
+    },
+    "14": {
+     "game": "MIN @ NE",
+     "flags": 13,
+     "yards": 94,
+     "overturns": 1,
+     "stood": 0,
+     "pts": 58.3,
+     "gid": "2026_14_MIN_NE"
     }
    }
   },
@@ -2470,311 +2481,25 @@
  },
  "week_games": [
   {
-   "referee": "Craig Wrolstad",
-   "game": "GB @ NO",
-   "day": "Sunday",
-   "flags": 14,
-   "yards": 101,
-   "overturns": 0,
-   "stood": 0,
-   "pts": 92.2,
-   "top": {
-    "type": "Ineligible Downfield Kick",
-    "team": "GB",
-    "player": "K.Oladapo",
-    "yards": 5,
-    "pts": 23.0,
-    "tier": "unicorn",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "4",
-    "clock": "08:24"
-   }
-  },
-  {
-   "referee": "Alan Eck",
-   "game": "BUF @ NE",
-   "day": "Sunday",
-   "flags": 17,
-   "yards": 117,
-   "overturns": 1,
-   "stood": 0,
-   "pts": 86.9,
-   "top": {
-    "type": "Chop Block",
-    "team": "NE",
-    "player": "C.Kiner",
-    "yards": 15,
-    "pts": 15.0,
-    "tier": "rare",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "1",
-    "clock": "00:34"
-   }
-  },
-  {
-   "referee": "Alex Moore",
-   "game": "CIN @ CLE",
-   "day": "Sunday",
-   "flags": 19,
-   "yards": 118,
-   "overturns": 1,
-   "stood": 0,
-   "pts": 80.9,
-   "top": {
-    "type": "Chop Block",
-    "team": "CLE",
-    "player": "Q.Judkins",
-    "yards": 15,
-    "pts": 15.0,
-    "tier": "rare",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "3",
-    "clock": "02:16"
-   }
-  },
-  {
-   "referee": "Land Clark",
-   "game": "SF @ NYG",
-   "day": "Sunday",
-   "flags": 17,
-   "yards": 125,
-   "overturns": 1,
-   "stood": 1,
-   "pts": 78.5,
-   "top": {
-    "type": "Defensive Pass Interference",
-    "team": "NYG",
-    "player": "P.Adebo",
-    "yards": 33,
-    "pts": 8.6,
-    "tier": "common",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "1",
-    "clock": "09:32"
-   }
-  },
-  {
-   "referee": "Alex Kemp",
-   "game": "JAX @ CHI",
-   "day": "Sunday",
-   "flags": 15,
-   "yards": 108,
-   "overturns": 2,
-   "stood": 1,
-   "pts": 76.1,
-   "top": {
-    "type": "Horse Collar Tackle",
-    "team": "CHI",
-    "player": "A.Booker",
-    "yards": 15,
-    "pts": 25.0,
-    "tier": "unicorn",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "3",
-    "clock": "14:21"
-   }
-  },
-  {
-   "referee": "Shawn Smith",
-   "game": "MIA @ DEN",
-   "day": "Sunday",
-   "flags": 14,
-   "yards": 126,
-   "overturns": 2,
-   "stood": 0,
-   "pts": 69.8,
-   "top": {
-    "type": "Illegal Motion",
-    "team": "DEN",
-    "player": "N.Adkins",
-    "yards": 5,
-    "pts": 13.0,
-    "tier": "rare",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "4",
-    "clock": "13:08"
-   }
-  },
-  {
-   "referee": "Scott Novak",
-   "game": "HOU @ PIT",
-   "day": "Sunday",
-   "flags": 18,
-   "yards": 93,
-   "overturns": 0,
-   "stood": 0,
-   "pts": 65.1,
-   "top": {
-    "type": "Kickoff Short of Landing Zone",
-    "team": "PIT",
-    "player": "C.Boswell",
-    "yards": 0,
-    "pts": 6.0,
-    "tier": "uncommon",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "3",
-    "clock": "02:11"
-   }
-  },
-  {
-   "referee": "Brad Rogers",
-   "game": "DAL @ SEA",
-   "day": "Monday",
-   "flags": 13,
-   "yards": 44,
-   "overturns": 0,
-   "stood": 0,
-   "pts": 51.6,
-   "top": {
-    "type": "Running Into the Kicker",
-    "team": "DAL",
-    "player": "S.Revel",
-    "yards": 5,
-    "pts": 13.0,
-    "tier": "rare",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "1",
-    "clock": "10:28"
-   }
-  },
-  {
-   "referee": "Carl Cheffers",
-   "game": "KC @ LA",
+   "referee": "Bill Vinovich",
+   "game": "MIN @ NE",
    "day": "Thursday",
    "flags": 13,
-   "yards": 118,
+   "yards": 94,
    "overturns": 1,
    "stood": 0,
-   "pts": 49.6,
-   "top": {
-    "type": "Defensive Pass Interference",
-    "team": "KC",
-    "player": "N.Williams",
-    "yards": 33,
-    "pts": 8.6,
-    "tier": "common",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "1",
-    "clock": "01:57"
-   }
-  },
-  {
-   "referee": "Bill Vinovich",
-   "game": "DET @ ATL",
-   "day": "Sunday",
-   "flags": 11,
-   "yards": 67,
-   "overturns": 0,
-   "stood": 1,
-   "pts": 48.4,
+   "pts": 58.3,
    "top": {
     "type": "Illegal Block Above the Waist",
-    "team": "DET",
-    "player": "D.Reed",
-    "yards": 10,
-    "pts": 8.0,
-    "tier": "uncommon",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "1",
-    "clock": "07:48"
-   }
-  },
-  {
-   "referee": "Shawn Hochuli",
-   "game": "WAS @ TEN",
-   "day": "Sunday",
-   "flags": 10,
-   "yards": 69,
-   "overturns": 1,
-   "stood": 2,
-   "pts": 44.8,
-   "top": {
-    "type": "Tripping",
-    "team": "WAS",
-    "player": "D.Wise",
-    "yards": 14,
-    "pts": 14.8,
-    "tier": "rare",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "1",
-    "clock": "08:13"
-   }
-  },
-  {
-   "referee": "John Hussey",
-   "game": "PHI @ ARI",
-   "day": "Sunday",
-   "flags": 9,
-   "yards": 49,
-   "overturns": 0,
-   "stood": 1,
-   "pts": 39.8,
-   "top": {
-    "type": "Neutral Zone Infraction",
-    "team": "ARI",
-    "player": "D.Robinson",
-    "yards": 5,
-    "pts": 7.0,
-    "tier": "uncommon",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "3",
-    "clock": "06:57"
-   }
-  },
-  {
-   "referee": "Ron Torbert",
-   "game": "CAR @ MIN",
-   "day": "Sunday",
-   "flags": 11,
-   "yards": 65,
-   "overturns": 2,
-   "stood": 0,
-   "pts": 36.5,
-   "top": {
-    "type": "Illegal Motion",
-    "team": "CAR",
-    "player": "J.Metchie",
-    "yards": 5,
-    "pts": 13.0,
-    "tier": "rare",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "1",
-    "clock": "08:06"
-   }
-  },
-  {
-   "referee": "Clay Martin",
-   "game": "LAC @ TB",
-   "day": "Sunday",
-   "flags": 8,
-   "yards": 35,
-   "overturns": 4,
-   "stood": 0,
-   "pts": 12.5,
-   "top": {
-    "type": "Illegal Use of Hands",
-    "team": "LAC",
-    "player": "A.Smith",
+    "team": "NE",
+    "player": "L.Larison",
     "yards": 5,
     "pts": 10.5,
     "tier": "uncommon",
     "status": "accepted",
     "clutch": true,
     "qtr": "2",
-    "clock": "01:22"
+    "clock": "01:49"
    }
   }
  ],
@@ -21234,6 +20959,183 @@
     "clock": "09:04",
     "pts": 6.8
    }
+  ],
+  "2026_14_MIN_NE": [
+   {
+    "k": "flag",
+    "type": "Illegal Block Above the Waist",
+    "team": "MIN",
+    "player": "B.Murphy",
+    "yards": 9,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "12:18",
+    "pts": 7.8
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "MIN",
+    "player": "W.Fries",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "08:52",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "NE",
+    "player": "E.Hunter",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "02:41",
+    "pts": 5.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Block Above the Waist",
+    "team": "NE",
+    "player": "L.Larison",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "01:49",
+    "pts": 10.5
+   },
+   {
+    "k": "flag",
+    "type": "Ineligible Downfield Pass",
+    "team": "MIN",
+    "player": "B.Brandel",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "00:29",
+    "pts": 4.5
+   },
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "MIN",
+    "player": "C.Demmings",
+    "yards": 11,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "13:37",
+    "pts": 4.2
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Use of Hands",
+    "team": "MIN",
+    "player": "D.Turner",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "11:01",
+    "pts": 7.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "NE",
+    "player": "M.Jones",
+    "yards": 14,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "14:01",
+    "pts": 4.8
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Formation",
+    "team": "MIN",
+    "player": "C.Darrisaw",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "12:01",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "MIN",
+    "player": "I.Pace",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "08:19",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "MIN",
+    "player": "D.Turner",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "08:19",
+    "pts": 2.0
+   },
+   {
+    "k": "over",
+    "qtr": "4",
+    "clock": "04:04",
+    "pts": -5
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "MIN",
+    "player": "K.Van Noy",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "03:58",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Contact",
+    "team": "MIN",
+    "player": "B.Murphy",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "4",
+    "clock": "01:18",
+    "pts": 4.5
+   }
   ]
  },
  "teams": [
@@ -23224,12 +23126,12 @@
       "crews": [
        {
         "crew": "Bill Vinovich",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 58.3,
+        "game": "MIN @ NE",
+        "status": "final",
         "starter": true,
         "captain": true,
-        "bonus": 0.0
+        "bonus": 29.1
        },
        {
         "crew": "Alex Kemp",
@@ -23246,13 +23148,13 @@
         "starter": false
        }
       ],
-      "pts": 0.0,
+      "pts": 87.4,
       "proj": {
        "crews": [
         {
          "crew": "Bill Vinovich",
-         "avg": 59.7,
-         "pts": 89.6,
+         "avg": 59.6,
+         "pts": 89.4,
          "flag": "",
          "captain": true
         },
@@ -23264,7 +23166,7 @@
          "captain": false
         }
        ],
-       "pts": 160.9,
+       "pts": 160.7,
        "assigned": true
       }
      },
@@ -27876,9 +27778,9 @@
        "crews": [
         {
          "crew": "Bill Vinovich",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 58.3,
+         "game": "MIN @ NE",
+         "status": "final",
          "starter": true
         },
         {
@@ -27896,7 +27798,7 @@
          "starter": false
         }
        ],
-       "pts": 0
+       "pts": 58.3
       },
       "B": {
        "crews": [
@@ -30433,8 +30335,8 @@
    {
     "gid": "2026_14_MIN_NE",
     "game": "MIN @ NE",
-    "referee": "",
-    "played": false,
+    "referee": "Bill Vinovich",
+    "played": true,
     "day": "Thursday",
     "date": "2026-12-10",
     "time": "20:15"
