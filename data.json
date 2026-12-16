@@ -16,7 +16,7 @@
  "captain_multiplier": 1.5,
  "captain_start_week": 11,
  "lineup_deadline": "Thursday kickoff",
- "generated_at": "2026-12-15T10:00Z",
+ "generated_at": "2026-12-16T05:54Z",
  "updated": "2026-12-14",
  "last_week": 14,
  "weeks_played": [
@@ -2594,6 +2594,9 @@
   "14": [
    "Carl Cheffers",
    "Shawn Hochuli"
+  ],
+  "15": [
+   "Brad Rogers"
   ]
  },
  "off_source": {
@@ -2603,7 +2606,8 @@
   "11": "commissioner",
   "12": "commissioner",
   "13": "commissioner",
-  "14": "assignments"
+  "14": "assignments",
+  "15": "assignments"
  },
  "off_derived": {
   "11": [
@@ -2623,6 +2627,9 @@
   "14": [
    "Carl Cheffers",
    "Shawn Hochuli"
+  ],
+  "15": [
+   "Brad Rogers"
   ]
  },
  "week_games": [
@@ -26723,7 +26730,7 @@
         }
        ],
        "pts": 160.3,
-       "assigned": false
+       "assigned": true
       }
      },
      "B": {
@@ -26771,7 +26778,7 @@
         }
        ],
        "pts": 214.0,
-       "assigned": false
+       "assigned": true
       }
      },
      "final": false,
@@ -26825,7 +26832,7 @@
         }
        ],
        "pts": 219.7,
-       "assigned": false
+       "assigned": true
       }
      },
      "B": {
@@ -26867,13 +26874,16 @@
         {
          "crew": "Brad Rogers",
          "avg": 54.3,
-         "pts": 54.3,
-         "flag": "",
-         "captain": false
+         "pts": 0,
+         "flag": "off",
+         "captain": false,
+         "swap": [
+          "Land Clark"
+         ]
         }
        ],
-       "pts": 153.0,
-       "assigned": false
+       "pts": 98.7,
+       "assigned": true
       }
      },
      "final": false,
@@ -26927,7 +26937,7 @@
         }
        ],
        "pts": 208.2,
-       "assigned": false
+       "assigned": true
       }
      },
      "B": {
@@ -26975,7 +26985,7 @@
         }
        ],
        "pts": 185.4,
-       "assigned": false
+       "assigned": true
       }
      },
      "final": false,
@@ -34620,6 +34630,29 @@
    "off": [],
    "complete": true,
    "source": "https://www.footballzebras.com/2026/12/week-14-referee-assignments-2026/"
+  },
+  "15": {
+   "games": {
+    "2026_15_SF_LAC": "Adrian Hill",
+    "2026_15_SEA_PHI": "Brad Allen",
+    "2026_15_CHI_BUF": "Carl Cheffers",
+    "2026_15_CIN_CAR": "John Hussey",
+    "2026_15_MIA_GB": "Ron Torbert",
+    "2026_15_JAX_HOU": "Clay Martin",
+    "2026_15_CLE_NYG": "Clete Blakeman",
+    "2026_15_BAL_PIT": "Alex Moore",
+    "2026_15_NO_TB": "Shawn Hochuli",
+    "2026_15_IND_TEN": "Alan Eck",
+    "2026_15_ATL_WAS": "Craig Wrolstad",
+    "2026_15_NYJ_ARI": "Scott Novak",
+    "2026_15_DEN_LV": "Bill Vinovich",
+    "2026_15_DAL_LA": "Land Clark",
+    "2026_15_DET_MIN": "Alex Kemp",
+    "2026_15_NE_KC": "Shawn Smith"
+   },
+   "off": [],
+   "complete": true,
+   "source": "https://www.footballzebras.com/2026/12/week-15-referee-assignments-2026/"
   }
  },
  "game_fixes": {
