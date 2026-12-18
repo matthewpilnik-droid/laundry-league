@@ -16,7 +16,7 @@
  "captain_multiplier": 1.5,
  "captain_start_week": 11,
  "lineup_deadline": "Thursday kickoff",
- "generated_at": "2026-12-17T21:59Z",
+ "generated_at": "2026-12-18T05:13Z",
  "updated": "2026-12-14",
  "last_week": 14,
  "weeks_played": [
@@ -34093,7 +34093,7 @@
    {
     "gid": "2026_15_SF_LAC",
     "game": "SF @ LAC",
-    "referee": "",
+    "referee": "Adrian Hill",
     "played": false,
     "day": "Thursday",
     "date": "2026-12-17",
