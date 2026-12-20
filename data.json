@@ -16,8 +16,8 @@
  "captain_multiplier": 1.5,
  "captain_start_week": 11,
  "lineup_deadline": "Thursday kickoff",
- "generated_at": "2026-12-20T04:53Z",
- "updated": "2026-12-17",
+ "generated_at": "2026-12-20T12:04Z",
+ "updated": "2026-12-19",
  "last_week": 15,
  "weeks_played": [
   1,
@@ -338,7 +338,9 @@
   "401873121",
   "401873122",
   "401873123",
-  "401873124"
+  "401873124",
+  "401873125",
+  "401873126"
  ],
  "crews": [
   {
@@ -1288,9 +1290,9 @@
    "g25": 16,
    "flags25": 17.2,
    "ppg25": 71.5,
-   "g26": 12,
-   "pts26": 807.7,
-   "ppg26": 67.3,
+   "g26": 13,
+   "pts26": 864.3,
+   "ppg26": 66.5,
    "weeks": {
     "1": {
      "game": "DAL @ NYG",
@@ -1400,6 +1402,15 @@
      "stood": 0,
      "pts": 49.6,
      "gid": "2026_13_KC_LA"
+    },
+    "15": {
+     "game": "CHI @ BUF",
+     "flags": 13,
+     "yards": 90,
+     "overturns": 3,
+     "stood": 0,
+     "pts": 56.6,
+     "gid": "2026_15_CHI_BUF"
     }
    }
   },
@@ -2401,9 +2412,9 @@
    "g25": 15,
    "flags25": 12.9,
    "ppg25": 57.9,
-   "g26": 12,
-   "pts26": 757.3,
-   "ppg26": 63.1,
+   "g26": 13,
+   "pts26": 788.3,
+   "ppg26": 60.6,
    "weeks": {
     "1": {
      "game": "CHI @ CAR",
@@ -2513,6 +2524,15 @@
      "stood": 0,
      "pts": 62.5,
      "gid": "2026_14_LA_SF"
+    },
+    "15": {
+     "game": "SEA @ PHI",
+     "flags": 9,
+     "yards": 50,
+     "overturns": 1,
+     "stood": 0,
+     "pts": 31.0,
+     "gid": "2026_15_SEA_PHI"
     }
    }
   }
@@ -2664,6 +2684,50 @@
     "clutch": false,
     "qtr": "3",
     "clock": "06:29"
+   }
+  },
+  {
+   "referee": "Carl Cheffers",
+   "game": "CHI @ BUF",
+   "day": "Saturday",
+   "flags": 13,
+   "yards": 90,
+   "overturns": 3,
+   "stood": 0,
+   "pts": 56.6,
+   "top": {
+    "type": "Taunting",
+    "team": "BUF",
+    "player": "T.Johnson",
+    "yards": 15,
+    "pts": 15.0,
+    "tier": "rare",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "13:05"
+   }
+  },
+  {
+   "referee": "Brad Allen",
+   "game": "SEA @ PHI",
+   "day": "Saturday",
+   "flags": 9,
+   "yards": 50,
+   "overturns": 1,
+   "stood": 0,
+   "pts": 31.0,
+   "top": {
+    "type": "Defensive Too Many Men on Field",
+    "team": "SEA",
+    "player": "",
+    "yards": 5,
+    "pts": 7.0,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "14:18"
    }
   }
  ],
@@ -24560,6 +24624,326 @@
     "clock": "02:20",
     "pts": 5.2
    }
+  ],
+  "2026_15_SEA_PHI": [
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "PHI",
+    "player": "W.Lampkin",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "10:35",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Too Many Men on Field",
+    "team": "SEA",
+    "player": "",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "14:18",
+    "pts": 7.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "PHI",
+    "player": "T.Steen",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "12:21",
+    "pts": 3.0
+   },
+   {
+    "k": "over",
+    "qtr": "2",
+    "clock": "01:07",
+    "pts": -5
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "PHI",
+    "player": "B.Young",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "14:54",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Contact",
+    "team": "PHI",
+    "player": "J.Jones",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "13:03",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Pass Interference",
+    "team": "SEA",
+    "player": "A.Barner",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "09:12",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Kickoff Short of Landing Zone",
+    "team": "PHI",
+    "player": "J.Elliott",
+    "yards": 0,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "07:14",
+    "pts": 6.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "SEA",
+    "player": "G.Zabel",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "06:34",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "PHI",
+    "player": "M.Bell",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "15:00",
+    "pts": 4.0
+   }
+  ],
+  "2026_15_CHI_BUF": [
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "BUF",
+    "player": "D.Dawkins",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "10:00",
+    "pts": 5.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Block Above the Waist",
+    "team": "CHI",
+    "player": "D.Wright",
+    "yards": 10,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "08:20",
+    "pts": 8.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Contact",
+    "team": "BUF",
+    "player": "C.Benford",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "08:01",
+    "pts": 2.0
+   },
+   {
+    "k": "over",
+    "qtr": "1",
+    "clock": "01:56",
+    "pts": -5
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "BUF",
+    "player": "K.Shakir",
+    "yards": 4,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "11:44",
+    "pts": 2.8
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Contact",
+    "team": "BUF",
+    "player": "T.Couch",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "09:11",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Neutral Zone Infraction",
+    "team": "BUF",
+    "player": "E.Oliver",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "09:04",
+    "pts": 7.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "CHI",
+    "player": "G.Bradbury",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "01:08",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Taunting",
+    "team": "BUF",
+    "player": "T.Johnson",
+    "yards": 15,
+    "tier": "rare",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "13:05",
+    "pts": 15.0
+   },
+   {
+    "k": "over",
+    "qtr": "4",
+    "clock": "11:48",
+    "pts": -5
+   },
+   {
+    "k": "over",
+    "qtr": "4",
+    "clock": "11:14",
+    "pts": -5
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Formation",
+    "team": "BUF",
+    "player": "",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "07:50",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "BUF",
+    "player": "T.Parker",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "03:58",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Shift",
+    "team": "CHI",
+    "player": "",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "02:53",
+    "pts": 3.0
+   },
+   {
+    "k": "wipe",
+    "qtr": "4",
+    "clock": "02:53",
+    "pts": 6
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "BUF",
+    "player": "D.Igbinosun",
+    "yards": 16,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "4",
+    "clock": "00:14",
+    "pts": 7.8
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Formation",
+    "team": "CHI",
+    "player": "",
+    "yards": 0,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "4",
+    "clock": "00:04",
+    "pts": 3.0
+   }
   ]
  },
  "teams": [
@@ -26761,9 +27145,9 @@
        },
        {
         "crew": "Brad Allen",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 31.0,
+        "game": "SEA @ PHI",
+        "status": "final",
         "starter": false
        }
       ],
@@ -26898,9 +27282,9 @@
       "crews": [
        {
         "crew": "Carl Cheffers",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 56.6,
+        "game": "CHI @ BUF",
+        "status": "final",
         "starter": true
        },
        {
@@ -26920,13 +27304,13 @@
         "starter": false
        }
       ],
-      "pts": 0.0,
+      "pts": 56.6,
       "proj": {
        "crews": [
         {
          "crew": "Carl Cheffers",
-         "avg": 67.3,
-         "pts": 67.3,
+         "avg": 66.5,
+         "pts": 66.5,
          "flag": "",
          "captain": false
         },
@@ -26938,7 +27322,7 @@
          "captain": true
         }
        ],
-       "pts": 185.4,
+       "pts": 184.6,
        "assigned": true
       }
      },
@@ -31518,9 +31902,9 @@
         },
         {
          "crew": "Brad Allen",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 31.0,
+         "game": "SEA @ PHI",
+         "status": "final",
          "starter": false
         }
        ],
@@ -31543,9 +31927,9 @@
         },
         {
          "crew": "Carl Cheffers",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 56.6,
+         "game": "CHI @ BUF",
+         "status": "final",
          "starter": true
         },
         {
@@ -31556,7 +31940,7 @@
          "starter": false
         }
        ],
-       "pts": 87.6
+       "pts": 144.2
       },
       "B": {
        "crews": [
@@ -33931,7 +34315,7 @@
     "gid": "2026_15_CHI_BUF",
     "game": "CHI @ BUF",
     "referee": "Carl Cheffers",
-    "played": false,
+    "played": true,
     "day": "Saturday",
     "date": "2026-12-19",
     "time": "20:20"
@@ -34039,7 +34423,7 @@
     "gid": "2026_15_SEA_PHI",
     "game": "SEA @ PHI",
     "referee": "Brad Allen",
-    "played": false,
+    "played": true,
     "day": "Saturday",
     "date": "2026-12-19",
     "time": "17:00"
