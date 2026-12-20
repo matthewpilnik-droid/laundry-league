@@ -16,7 +16,7 @@
  "captain_multiplier": 1.5,
  "captain_start_week": 11,
  "lineup_deadline": "Thursday kickoff",
- "generated_at": "2026-12-20T17:16Z",
+ "generated_at": "2026-12-20T21:30Z",
  "updated": "2026-12-19",
  "last_week": 15,
  "weeks_played": [
@@ -34296,7 +34296,7 @@
    {
     "gid": "2026_15_ATL_WAS",
     "game": "ATL @ WAS",
-    "referee": "",
+    "referee": "Craig Wrolstad",
     "played": false,
     "day": "Sunday",
     "date": "2026-12-20",
@@ -34323,7 +34323,7 @@
    {
     "gid": "2026_15_CIN_CAR",
     "game": "CIN @ CAR",
-    "referee": "",
+    "referee": "John Hussey",
     "played": false,
     "day": "Sunday",
     "date": "2026-12-20",
@@ -34332,7 +34332,7 @@
    {
     "gid": "2026_15_CLE_NYG",
     "game": "CLE @ NYG",
-    "referee": "",
+    "referee": "Clete Blakeman",
     "played": false,
     "day": "Sunday",
     "date": "2026-12-20",
@@ -34368,7 +34368,7 @@
    {
     "gid": "2026_15_IND_TEN",
     "game": "IND @ TEN",
-    "referee": "",
+    "referee": "Alan Eck",
     "played": false,
     "day": "Sunday",
     "date": "2026-12-20",
@@ -34377,7 +34377,7 @@
    {
     "gid": "2026_15_JAX_HOU",
     "game": "JAX @ HOU",
-    "referee": "",
+    "referee": "Clay Martin",
     "played": false,
     "day": "Sunday",
     "date": "2026-12-20",
@@ -34386,7 +34386,7 @@
    {
     "gid": "2026_15_MIA_GB",
     "game": "MIA @ GB",
-    "referee": "",
+    "referee": "Ron Torbert",
     "played": false,
     "day": "Sunday",
     "date": "2026-12-20",
@@ -34404,7 +34404,7 @@
    {
     "gid": "2026_15_NO_TB",
     "game": "NO @ TB",
-    "referee": "",
+    "referee": "Shawn Hochuli",
     "played": false,
     "day": "Sunday",
     "date": "2026-12-20",
