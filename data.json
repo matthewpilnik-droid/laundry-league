@@ -16,7 +16,7 @@
  "captain_multiplier": 1.5,
  "captain_start_week": 11,
  "lineup_deadline": "Thursday kickoff",
- "generated_at": "2026-12-21T05:28Z",
+ "generated_at": "2026-12-21T15:01Z",
  "updated": "2026-12-20",
  "last_week": 15,
  "weeks_played": [
@@ -351,7 +351,8 @@
   "401873134",
   "401873135",
   "401873136",
-  "401873137"
+  "401873137",
+  "401873138"
  ],
  "crews": [
   {
@@ -1475,9 +1476,9 @@
    "g25": 17,
    "flags25": 14.5,
    "ppg25": 70.3,
-   "g26": 12,
-   "pts26": 850.4,
-   "ppg26": 70.9,
+   "g26": 13,
+   "pts26": 889.0,
+   "ppg26": 68.4,
    "weeks": {
     "1": {
      "game": "SF @ LA",
@@ -1586,6 +1587,15 @@
      "stood": 0,
      "pts": 65.6,
      "gid": "2026_14_HOU_WAS"
+    },
+    "15": {
+     "game": "DET @ MIN",
+     "flags": 9,
+     "yards": 58,
+     "overturns": 1,
+     "stood": 0,
+     "pts": 38.6,
+     "gid": "2026_15_DET_MIN"
     }
    }
   },
@@ -3058,6 +3068,28 @@
     "clutch": false,
     "qtr": "3",
     "clock": "09:00"
+   }
+  },
+  {
+   "referee": "Alex Kemp",
+   "game": "DET @ MIN",
+   "day": "Sunday",
+   "flags": 9,
+   "yards": 58,
+   "overturns": 1,
+   "stood": 0,
+   "pts": 38.6,
+   "top": {
+    "type": "Roughing the Kicker",
+    "team": "MIN",
+    "player": "C.White",
+    "yards": 15,
+    "pts": 15.0,
+    "tier": "rare",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "11:28"
    }
   },
   {
@@ -27421,6 +27453,131 @@
     "clock": "10:38",
     "pts": 24.4
    }
+  ],
+  "2026_15_DET_MIN": [
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "MIN",
+    "player": "J.Metellus",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "00:46",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Delay of Game",
+    "team": "MIN",
+    "player": "",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "12:33",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "DET",
+    "player": "T.Ratledge",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "12:24",
+    "pts": 4.0
+   },
+   {
+    "k": "over",
+    "qtr": "2",
+    "clock": "11:34",
+    "pts": -5
+   },
+   {
+    "k": "flag",
+    "type": "Roughing the Kicker",
+    "team": "MIN",
+    "player": "C.White",
+    "yards": 15,
+    "tier": "rare",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "11:28",
+    "pts": 15.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "DET",
+    "player": "R.Ya-Sin",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "02:00",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Contact",
+    "team": "DET",
+    "player": "R.McCreary",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "00:25",
+    "pts": 4.5
+   },
+   {
+    "k": "flag",
+    "type": "Face Mask",
+    "team": "MIN",
+    "player": "T.Ingram-Dawkins",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "08:00",
+    "pts": 5.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "DET",
+    "player": "R.Ya-Sin",
+    "yards": 3,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "02:12",
+    "pts": 2.6
+   },
+   {
+    "k": "flag",
+    "type": "Delay of Game",
+    "team": "MIN",
+    "player": "",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "4",
+    "clock": "00:39",
+    "pts": 4.5
+   }
   ]
  },
  "teams": [
@@ -29513,9 +29670,9 @@
        },
        {
         "crew": "Alex Kemp",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 38.6,
+        "game": "DET @ MIN",
+        "status": "final",
         "starter": true
        },
        {
@@ -29526,7 +29683,7 @@
         "starter": false
        }
       ],
-      "pts": 124.2,
+      "pts": 162.8,
       "proj": {
        "crews": [
         {
@@ -29538,13 +29695,13 @@
         },
         {
          "crew": "Alex Kemp",
-         "avg": 70.9,
-         "pts": 70.9,
+         "avg": 68.4,
+         "pts": 68.4,
          "flag": "",
          "captain": false
         }
        ],
-       "pts": 162.8,
+       "pts": 160.3,
        "assigned": true
       }
      },
@@ -34346,9 +34503,9 @@
         },
         {
          "crew": "Alex Kemp",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 38.6,
+         "game": "DET @ MIN",
+         "status": "final",
          "starter": true
         },
         {
@@ -34359,7 +34516,7 @@
          "starter": false
         }
        ],
-       "pts": 88.2
+       "pts": 126.8
       },
       "B": {
        "crews": [
@@ -36837,7 +36994,7 @@
     "gid": "2026_15_DET_MIN",
     "game": "DET @ MIN",
     "referee": "Alex Kemp",
-    "played": false,
+    "played": true,
     "day": "Sunday",
     "date": "2026-12-20",
     "time": "20:20"
