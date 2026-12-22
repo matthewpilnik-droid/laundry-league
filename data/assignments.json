@@ -336,6 +336,77 @@
    },
    "off": [],
    "complete": true
+  },
+  "16": {
+   "source": "https://www.footballzebras.com/2026/12/week-16-referee-assignments-2026/",
+   "games": {
+    "2026_16_HOU_PHI": {
+     "referee": "Carl Cheffers",
+     "time": "8:15 p.m."
+    },
+    "2026_16_GB_CHI": {
+     "referee": "Clay Martin",
+     "time": "1 p.m."
+    },
+    "2026_16_BUF_DEN": {
+     "referee": "Craig Wrolstad",
+     "time": "4:30 p.m."
+    },
+    "2026_16_LA_SEA": {
+     "referee": "Adrian Hill",
+     "time": "8:15 p.m."
+    },
+    "2026_16_CIN_IND": {
+     "referee": "Alex Kemp",
+     "time": "4:30 p.m."
+    },
+    "2026_16_WAS_MIN": {
+     "referee": "Clete Blakeman",
+     "time": "8 p.m."
+    },
+    "2026_16_TB_ATL": {
+     "referee": "Alex Moore",
+     "time": "1 p.m."
+    },
+    "2026_16_CLE_BAL": {
+     "referee": "Shawn Smith",
+     "time": "1 p.m."
+    },
+    "2026_16_LAC_MIA": {
+     "referee": "Brad Allen",
+     "time": "1 p.m."
+    },
+    "2026_16_ARI_NO": {
+     "referee": "Brad Rogers",
+     "time": "1 p.m."
+    },
+    "2026_16_NE_NYJ": {
+     "referee": "Shawn Hochuli",
+     "time": "1 p.m."
+    },
+    "2026_16_CAR_PIT": {
+     "referee": "Bill Vinovich",
+     "time": "1 p.m."
+    },
+    "2026_16_TEN_LV": {
+     "referee": "John Hussey",
+     "time": "4:05 p.m."
+    },
+    "2026_16_SF_KC": {
+     "referee": "Ron Torbert",
+     "time": "4:25 p.m."
+    },
+    "2026_16_JAX_DAL": {
+     "referee": "Alan Eck",
+     "time": "8:20 p.m."
+    },
+    "2026_16_NYG_DET": {
+     "referee": "Scott Novak",
+     "time": "8:15 p.m."
+    }
+   },
+   "off": [],
+   "complete": true
   }
  }
 }
