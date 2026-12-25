@@ -16,9 +16,9 @@
  "captain_multiplier": 1.5,
  "captain_start_week": 11,
  "lineup_deadline": "Thursday kickoff",
- "generated_at": "2026-12-24T22:48Z",
- "updated": "2026-12-21",
- "last_week": 15,
+ "generated_at": "2026-12-25T05:53Z",
+ "updated": "2026-12-24",
+ "last_week": 16,
  "weeks_played": [
   1,
   2,
@@ -34,7 +34,8 @@
   12,
   13,
   14,
-  15
+  15,
+  16
  ],
  "current_week": 16,
  "calibration_games": 272,
@@ -353,7 +354,8 @@
   "401873136",
   "401873137",
   "401873138",
-  "401873139"
+  "401873139",
+  "401873140"
  ],
  "crews": [
   {
@@ -1354,9 +1356,9 @@
    "g25": 16,
    "flags25": 17.2,
    "ppg25": 71.5,
-   "g26": 13,
-   "pts26": 864.3,
-   "ppg26": 66.5,
+   "g26": 14,
+   "pts26": 940.6,
+   "ppg26": 67.2,
    "weeks": {
     "1": {
      "game": "DAL @ NYG",
@@ -1475,6 +1477,15 @@
      "stood": 0,
      "pts": 56.6,
      "gid": "2026_15_CHI_BUF"
+    },
+    "16": {
+     "game": "HOU @ PHI",
+     "flags": 12,
+     "yards": 104,
+     "overturns": 0,
+     "stood": 0,
+     "pts": 76.3,
+     "gid": "2026_16_HOU_PHI"
     }
    }
   },
@@ -2808,355 +2819,25 @@
  },
  "week_games": [
   {
-   "referee": "Alan Eck",
-   "game": "IND @ TEN",
-   "day": "Sunday",
-   "flags": 16,
-   "yards": 92,
-   "overturns": 0,
-   "stood": 0,
-   "pts": 110.5,
-   "top": {
-    "type": "Invalid Fair Catch Signal",
-    "team": "TEN",
-    "player": "K.Osborn",
-    "yards": 0,
-    "pts": 44.0,
-    "tier": "unicorn",
-    "status": "offsetting",
-    "clutch": false,
-    "qtr": "2",
-    "clock": "12:53"
-   }
-  },
-  {
-   "referee": "Scott Novak",
-   "game": "NYJ @ ARI",
-   "day": "Sunday",
-   "flags": 16,
-   "yards": 119,
-   "overturns": 0,
-   "stood": 2,
-   "pts": 105.8,
-   "top": {
-    "type": "Illegal Crackback",
-    "team": "NYJ",
-    "player": "I.Williams",
-    "yards": 15,
-    "pts": 25.0,
-    "tier": "unicorn",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "1",
-    "clock": "02:17"
-   }
-  },
-  {
-   "referee": "Clete Blakeman",
-   "game": "CLE @ NYG",
-   "day": "Sunday",
-   "flags": 15,
-   "yards": 145,
-   "overturns": 0,
-   "stood": 1,
-   "pts": 96.0,
-   "top": {
-    "type": "Illegal Motion",
-    "team": "NYG",
-    "player": "M.Fields",
-    "yards": 5,
-    "pts": 13.0,
-    "tier": "rare",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "2",
-    "clock": "07:44"
-   }
-  },
-  {
-   "referee": "Alex Moore",
-   "game": "BAL @ PIT",
-   "day": "Sunday",
-   "flags": 17,
-   "yards": 125,
-   "overturns": 3,
-   "stood": 1,
-   "pts": 95.0,
-   "top": {
-    "type": "Fair Catch Interference",
-    "team": "BAL",
-    "player": "C.Rivers",
-    "yards": 15,
-    "pts": 25.0,
-    "tier": "unicorn",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "2",
-    "clock": "12:37"
-   }
-  },
-  {
-   "referee": "Shawn Hochuli",
-   "game": "NO @ TB",
-   "day": "Sunday",
-   "flags": 14,
-   "yards": 101,
-   "overturns": 2,
-   "stood": 0,
-   "pts": 88.2,
-   "top": {
-    "type": "Tripping",
-    "team": "TB",
-    "player": "J.Williams",
-    "yards": 0,
-    "pts": 24.0,
-    "tier": "rare",
-    "status": "offsetting",
-    "clutch": false,
-    "qtr": "3",
-    "clock": "02:31"
-   }
-  },
-  {
-   "referee": "Adrian Hill",
-   "game": "SF @ LAC",
-   "day": "Thursday",
-   "flags": 18,
-   "yards": 88,
-   "overturns": 0,
-   "stood": 0,
-   "pts": 87.6,
-   "top": {
-    "type": "Illegal Touch Kick",
-    "team": "LAC",
-    "player": "G.Smith",
-    "yards": 5,
-    "pts": 23.0,
-    "tier": "unicorn",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "3",
-    "clock": "06:29"
-   }
-  },
-  {
-   "referee": "Bill Vinovich",
-   "game": "DEN @ LV",
-   "day": "Sunday",
-   "flags": 14,
-   "yards": 84,
-   "overturns": 0,
-   "stood": 0,
-   "pts": 82.8,
-   "top": {
-    "type": "Illegal Double-Team Block",
-    "team": "DEN",
-    "player": "M.Mims",
-    "yards": 12,
-    "pts": 24.4,
-    "tier": "unicorn",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "4",
-    "clock": "10:38"
-   }
-  },
-  {
-   "referee": "Land Clark",
-   "game": "DAL @ LA",
-   "day": "Sunday",
-   "flags": 12,
-   "yards": 119,
-   "overturns": 1,
-   "stood": 0,
-   "pts": 66.8,
-   "top": {
-    "type": "Taunting",
-    "team": "LA",
-    "player": "J.McCollough",
-    "yards": 13,
-    "pts": 14.6,
-    "tier": "rare",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "2",
-    "clock": "13:08"
-   }
-  },
-  {
-   "referee": "Clay Martin",
-   "game": "JAX @ HOU",
-   "day": "Sunday",
-   "flags": 9,
-   "yards": 75,
-   "overturns": 1,
-   "stood": 0,
-   "pts": 66.0,
-   "top": {
-    "type": "Taunting",
-    "team": "JAX",
-    "player": "B.Tuten",
-    "yards": 15,
-    "pts": 15.0,
-    "tier": "rare",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "2",
-    "clock": "11:59"
-   }
-  },
-  {
-   "referee": "Shawn Smith",
-   "game": "NE @ KC",
-   "day": "Monday",
-   "flags": 11,
-   "yards": 80,
-   "overturns": 1,
-   "stood": 0,
-   "pts": 60.5,
-   "top": {
-    "type": "Illegal Block Above the Waist",
-    "team": "KC",
-    "player": "K.Benson",
-    "yards": 10,
-    "pts": 8.0,
-    "tier": "uncommon",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "2",
-    "clock": "05:01"
-   }
-  },
-  {
-   "referee": "Ron Torbert",
-   "game": "MIA @ GB",
-   "day": "Sunday",
-   "flags": 10,
-   "yards": 60,
-   "overturns": 0,
-   "stood": 0,
-   "pts": 60.0,
-   "top": {
-    "type": "Taunting",
-    "team": "GB",
-    "player": "C.Valentine",
-    "yards": 0,
-    "pts": 24.0,
-    "tier": "rare",
-    "status": "offsetting",
-    "clutch": false,
-    "qtr": "4",
-    "clock": "04:12"
-   }
-  },
-  {
    "referee": "Carl Cheffers",
-   "game": "CHI @ BUF",
-   "day": "Saturday",
-   "flags": 13,
-   "yards": 90,
-   "overturns": 3,
-   "stood": 0,
-   "pts": 56.6,
-   "top": {
-    "type": "Taunting",
-    "team": "BUF",
-    "player": "T.Johnson",
-    "yards": 15,
-    "pts": 15.0,
-    "tier": "rare",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "4",
-    "clock": "13:05"
-   }
-  },
-  {
-   "referee": "John Hussey",
-   "game": "CIN @ CAR",
-   "day": "Sunday",
-   "flags": 15,
-   "yards": 68,
-   "overturns": 1,
-   "stood": 0,
-   "pts": 44.1,
-   "top": {
-    "type": "Roughing the Passer",
-    "team": "CIN",
-    "player": "D.Lawrence",
-    "yards": 15,
-    "pts": 5.0,
-    "tier": "common",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "1",
-    "clock": "05:29"
-   }
-  },
-  {
-   "referee": "Craig Wrolstad",
-   "game": "ATL @ WAS",
-   "day": "Sunday",
+   "game": "HOU @ PHI",
+   "day": "Thursday",
    "flags": 12,
-   "yards": 72,
+   "yards": 104,
    "overturns": 0,
    "stood": 0,
-   "pts": 42.4,
+   "pts": 76.3,
    "top": {
-    "type": "Encroachment",
-    "team": "WAS",
-    "player": "F.Luvu",
-    "yards": 5,
-    "pts": 7.0,
-    "tier": "uncommon",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "3",
-    "clock": "09:00"
-   }
-  },
-  {
-   "referee": "Alex Kemp",
-   "game": "DET @ MIN",
-   "day": "Sunday",
-   "flags": 9,
-   "yards": 58,
-   "overturns": 1,
-   "stood": 0,
-   "pts": 38.6,
-   "top": {
-    "type": "Roughing the Kicker",
-    "team": "MIN",
-    "player": "C.White",
+    "type": "Horse Collar Tackle",
+    "team": "HOU",
+    "player": "W.Woodaz",
     "yards": 15,
-    "pts": 15.0,
-    "tier": "rare",
+    "pts": 25.0,
+    "tier": "unicorn",
     "status": "accepted",
     "clutch": false,
     "qtr": "2",
-    "clock": "11:28"
-   }
-  },
-  {
-   "referee": "Brad Allen",
-   "game": "SEA @ PHI",
-   "day": "Saturday",
-   "flags": 9,
-   "yards": 50,
-   "overturns": 1,
-   "stood": 0,
-   "pts": 31.0,
-   "top": {
-    "type": "Defensive Too Many Men on Field",
-    "team": "SEA",
-    "player": "",
-    "yards": 5,
-    "pts": 7.0,
-    "tier": "uncommon",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "2",
-    "clock": "14:18"
+    "clock": "09:38"
    }
   }
  ],
@@ -4182,6 +3863,21 @@
    "week": 15,
    "referee": "Bill Vinovich",
    "game": "DEN @ LV"
+  },
+  {
+   "type": "Horse Collar Tackle",
+   "team": "HOU",
+   "player": "W.Woodaz",
+   "yards": 15,
+   "pts": 25.0,
+   "tier": "unicorn",
+   "status": "accepted",
+   "clutch": false,
+   "qtr": "2",
+   "clock": "09:38",
+   "week": 16,
+   "referee": "Carl Cheffers",
+   "game": "HOU @ PHI"
   }
  ],
  "ledger": {
@@ -27780,6 +27476,164 @@
     "clock": "00:05",
     "pts": 7.5
    }
+  ],
+  "2026_16_HOU_PHI": [
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "HOU",
+    "player": "F.Nwaiwu",
+    "yards": 9,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "12:56",
+    "pts": 3.8
+   },
+   {
+    "k": "flag",
+    "type": "Horse Collar Tackle",
+    "team": "HOU",
+    "player": "W.Woodaz",
+    "yards": 15,
+    "tier": "unicorn",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "09:38",
+    "pts": 25.0
+   },
+   {
+    "k": "flag",
+    "type": "Face Mask",
+    "team": "PHI",
+    "player": "J.Campbell",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "02:56",
+    "pts": 5.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "HOU",
+    "player": "B.Jordan",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "02:30",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "PHI",
+    "player": "J.Carter",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "00:02",
+    "pts": 7.5
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "HOU",
+    "player": "A.Ersery",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "11:53",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "HOU",
+    "player": "T.Brown",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "11:29",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "HOU",
+    "player": "C.Barmore",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "07:58",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "PHI",
+    "player": "E.Ezukanma",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "07:11",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "HOU",
+    "player": "B.Smith",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "11:17",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Encroachment",
+    "team": "PHI",
+    "player": "M.Ojomo",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "4",
+    "clock": "00:55",
+    "pts": 10.5
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "PHI",
+    "player": "M.Bell",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "4",
+    "clock": "00:33",
+    "pts": 4.5
+   }
   ]
  },
  "teams": [
@@ -30260,9 +30114,9 @@
       "crews": [
        {
         "crew": "Carl Cheffers",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 76.3,
+        "game": "HOU @ PHI",
+        "status": "final",
         "starter": true
        },
        {
@@ -30282,13 +30136,13 @@
         "starter": false
        }
       ],
-      "pts": 0.0,
+      "pts": 76.3,
       "proj": {
        "crews": [
         {
          "crew": "Carl Cheffers",
-         "avg": 66.5,
-         "pts": 66.5,
+         "avg": 67.2,
+         "pts": 67.2,
          "flag": "",
          "captain": false
         },
@@ -30300,7 +30154,7 @@
          "captain": true
         }
        ],
-       "pts": 185.6,
+       "pts": 186.3,
        "assigned": true
       }
      },
@@ -34976,9 +34830,9 @@
         },
         {
          "crew": "Carl Cheffers",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 76.3,
+         "game": "HOU @ PHI",
+         "status": "final",
          "starter": true
         },
         {
@@ -34989,7 +34843,7 @@
          "starter": false
         }
        ],
-       "pts": 0
+       "pts": 76.3
       },
       "B": {
        "crews": [
@@ -37399,8 +37253,8 @@
    {
     "gid": "2026_16_HOU_PHI",
     "game": "HOU @ PHI",
-    "referee": "",
-    "played": false,
+    "referee": "Carl Cheffers",
+    "played": true,
     "day": "Thursday",
     "date": "2026-12-24",
     "time": "20:15"
@@ -37547,7 +37401,7 @@
     "game": "KC @ LAC",
     "referee": "",
     "played": false,
-    "day": "Sunday",
+    "day": "Saturday",
     "date": "2027-01-02",
     "time": "20:00"
    },
@@ -37628,7 +37482,7 @@
     "game": "WAS @ JAX",
     "referee": "",
     "played": false,
-    "day": "Sunday",
+    "day": "Saturday",
     "date": "2027-01-02",
     "time": "16:30"
    }
