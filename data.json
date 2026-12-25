@@ -16,7 +16,7 @@
  "captain_multiplier": 1.5,
  "captain_start_week": 11,
  "lineup_deadline": "Thursday kickoff",
- "generated_at": "2026-12-25T13:38Z",
+ "generated_at": "2026-12-25T22:48Z",
  "updated": "2026-12-24",
  "last_week": 16,
  "weeks_played": [
@@ -37244,7 +37244,7 @@
    {
     "gid": "2026_16_GB_CHI",
     "game": "GB @ CHI",
-    "referee": "",
+    "referee": "Clay Martin",
     "played": false,
     "day": "Friday",
     "date": "2026-12-25",
