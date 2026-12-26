@@ -16,8 +16,8 @@
  "captain_multiplier": 1.5,
  "captain_start_week": 11,
  "lineup_deadline": "Thursday kickoff",
- "generated_at": "2026-12-26T05:45Z",
- "updated": "2026-12-24",
+ "generated_at": "2026-12-26T12:55Z",
+ "updated": "2026-12-25",
  "last_week": 16,
  "weeks_played": [
   1,
@@ -355,7 +355,10 @@
   "401873137",
   "401873138",
   "401873139",
-  "401873140"
+  "401873140",
+  "401873141",
+  "401873142",
+  "401873143"
  ],
  "crews": [
   {
@@ -750,9 +753,9 @@
    "g25": 14,
    "flags25": 17.9,
    "ppg25": 79.2,
-   "g26": 12,
-   "pts26": 1082.1,
-   "ppg26": 90.2,
+   "g26": 13,
+   "pts26": 1158.5,
+   "ppg26": 89.1,
    "weeks": {
     "1": {
      "game": "NE @ SEA",
@@ -862,6 +865,15 @@
      "stood": 0,
      "pts": 87.6,
      "gid": "2026_15_SF_LAC"
+    },
+    "16": {
+     "game": "LA @ SEA",
+     "flags": 15,
+     "yards": 110,
+     "overturns": 1,
+     "stood": 0,
+     "pts": 76.4,
+     "gid": "2026_16_LA_SEA"
     }
    }
   },
@@ -870,9 +882,9 @@
    "g25": 17,
    "flags25": 14.1,
    "ppg25": 76.5,
-   "g26": 13,
-   "pts26": 1208.6,
-   "ppg26": 93.0,
+   "g26": 14,
+   "pts26": 1300.5,
+   "ppg26": 92.9,
    "weeks": {
     "1": {
      "game": "CLE @ JAX",
@@ -990,6 +1002,15 @@
      "stood": 0,
      "pts": 42.4,
      "gid": "2026_15_ATL_WAS"
+    },
+    "16": {
+     "game": "BUF @ DEN",
+     "flags": 16,
+     "yards": 120,
+     "overturns": 1,
+     "stood": 0,
+     "pts": 91.9,
+     "gid": "2026_16_BUF_DEN"
     }
    }
   },
@@ -2027,9 +2048,9 @@
    "g25": 16,
    "flags25": 14.4,
    "ppg25": 64.7,
-   "g26": 14,
-   "pts26": 956.4,
-   "ppg26": 68.3,
+   "g26": 15,
+   "pts26": 1076.6,
+   "ppg26": 71.8,
    "weeks": {
     "1": {
      "game": "DEN @ KC",
@@ -2156,6 +2177,15 @@
      "stood": 0,
      "pts": 66.0,
      "gid": "2026_15_JAX_HOU"
+    },
+    "16": {
+     "game": "GB @ CHI",
+     "flags": 22,
+     "yards": 166,
+     "overturns": 0,
+     "stood": 1,
+     "pts": 120.2,
+     "gid": "2026_16_GB_CHI"
     }
    }
   },
@@ -2818,6 +2848,72 @@
   ]
  },
  "week_games": [
+  {
+   "referee": "Clay Martin",
+   "game": "GB @ CHI",
+   "day": "Friday",
+   "flags": 22,
+   "yards": 166,
+   "overturns": 0,
+   "stood": 1,
+   "pts": 120.2,
+   "top": {
+    "type": "Roughing the Kicker",
+    "team": "GB",
+    "player": "N.Niemann",
+    "yards": 15,
+    "pts": 15.0,
+    "tier": "rare",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "07:03"
+   }
+  },
+  {
+   "referee": "Craig Wrolstad",
+   "game": "BUF @ DEN",
+   "day": "Friday",
+   "flags": 16,
+   "yards": 120,
+   "overturns": 1,
+   "stood": 0,
+   "pts": 91.9,
+   "top": {
+    "type": "Running Into the Kicker",
+    "team": "DEN",
+    "player": "J.Jackson",
+    "yards": 5,
+    "pts": 19.5,
+    "tier": "rare",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "00:21"
+   }
+  },
+  {
+   "referee": "Adrian Hill",
+   "game": "LA @ SEA",
+   "day": "Friday",
+   "flags": 15,
+   "yards": 110,
+   "overturns": 1,
+   "stood": 0,
+   "pts": 76.4,
+   "top": {
+    "type": "Roughing the Kicker",
+    "team": "LA",
+    "player": "C.Lampkin",
+    "yards": 15,
+    "pts": 22.5,
+    "tier": "rare",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "01:57"
+   }
+  },
   {
    "referee": "Carl Cheffers",
    "game": "HOU @ PHI",
@@ -27634,6 +27730,719 @@
     "clock": "00:33",
     "pts": 4.5
    }
+  ],
+  "2026_16_GB_CHI": [
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "CHI",
+    "player": "I.Yiadom",
+    "yards": 6,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "12:21",
+    "pts": 3.2
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "CHI",
+    "player": "Q.Ismail",
+    "yards": 3,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "12:10",
+    "pts": 2.6
+   },
+   {
+    "k": "stood",
+    "qtr": "1",
+    "clock": "07:57",
+    "pts": 3
+   },
+   {
+    "k": "flag",
+    "type": "Roughing the Kicker",
+    "team": "GB",
+    "player": "N.Niemann",
+    "yards": 15,
+    "tier": "rare",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "07:03",
+    "pts": 15.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "GB",
+    "player": "E.Williams",
+    "yards": 12,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "03:36",
+    "pts": 4.4
+   },
+   {
+    "k": "flag",
+    "type": "Unsportsmanlike Conduct",
+    "team": "GB",
+    "player": "X.McKinney",
+    "yards": 8,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "03:27",
+    "pts": 7.6
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Block Above the Waist",
+    "team": "GB",
+    "player": "J.Morgan",
+    "yards": 10,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "00:02",
+    "pts": 8.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "GB",
+    "player": "M.Redman",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "15:00",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Shift",
+    "team": "GB",
+    "player": "S.Williams",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "08:37",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "CHI",
+    "player": "D.Wright",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "06:16",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "CHI",
+    "player": "J.Simmons",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "05:38",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "CHI",
+    "player": "K.Elliott",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "05:00",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Kickoff Short of Landing Zone",
+    "team": "GB",
+    "player": "T.Smack",
+    "yards": 0,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "15:00",
+    "pts": 6.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "CHI",
+    "player": "T.Benedet",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "10:57",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Neutral Zone Infraction",
+    "team": "GB",
+    "player": "D.Dennis-Sutton",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "09:12",
+    "pts": 7.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "GB",
+    "player": "E.Williams",
+    "yards": 4,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "06:58",
+    "pts": 2.8
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Use of Hands",
+    "team": "GB",
+    "player": "L.Tomlinson",
+    "yards": 10,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "02:32",
+    "pts": 8.0
+   },
+   {
+    "k": "flag",
+    "type": "Ineligible Downfield Pass",
+    "team": "GB",
+    "player": "L.Tomlinson",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "02:01",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "CHI",
+    "player": "A.Booker",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "08:48",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "CHI",
+    "player": "J.Johnson",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "07:43",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "GB",
+    "player": "L.Van Ness",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "03:08",
+    "pts": 5.0
+   },
+   {
+    "k": "flag",
+    "type": "Tripping",
+    "team": "GB",
+    "player": "D.Dennis-Sutton",
+    "yards": 10,
+    "tier": "rare",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "02:37",
+    "pts": 14.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "CHI",
+    "player": "E.Jones",
+    "yards": 23,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "02:22",
+    "pts": 6.6
+   }
+  ],
+  "2026_16_BUF_DEN": [
+   {
+    "k": "flag",
+    "type": "Offensive Pass Interference",
+    "team": "DEN",
+    "player": "P.Bryant",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "00:58",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Ineligible Downfield Pass",
+    "team": "DEN",
+    "player": "Q.Meinerz",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "00:58",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "BUF",
+    "player": "A.Anderson",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "14:45",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Tripping",
+    "team": "DEN",
+    "player": "R.Moss",
+    "yards": 15,
+    "tier": "rare",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "09:00",
+    "pts": 15.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "DEN",
+    "player": "P.Surtain",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "06:17",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "DEN",
+    "player": "G.Bolles",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "02:37",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "DEN",
+    "player": "G.Bolles",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "01:29",
+    "pts": 4.5
+   },
+   {
+    "k": "over",
+    "qtr": "2",
+    "clock": "01:18",
+    "pts": -5
+   },
+   {
+    "k": "flag",
+    "type": "Running Into the Kicker",
+    "team": "DEN",
+    "player": "J.Jackson",
+    "yards": 5,
+    "tier": "rare",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "00:21",
+    "pts": 19.5
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "BUF",
+    "player": "A.Anderson",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "00:06",
+    "pts": 6.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "BUF",
+    "player": "M.Hoecht",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "15:00",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Delay of Game",
+    "team": "DEN",
+    "player": "",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "03:42",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "BUF",
+    "player": "S.Brown",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "02:30",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "BUF",
+    "player": "C.Benford",
+    "yards": 16,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "11:30",
+    "pts": 5.2
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "BUF",
+    "player": "D.Hamlin",
+    "yards": 14,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "4",
+    "clock": "01:56",
+    "pts": 7.2
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "DEN",
+    "player": "G.Bolles",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": true,
+    "qtr": "4",
+    "clock": "01:38",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Neutral Zone Infraction",
+    "team": "DEN",
+    "player": "N.Bonitto",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "4",
+    "clock": "01:17",
+    "pts": 10.5
+   }
+  ],
+  "2026_16_LA_SEA": [
+   {
+    "k": "flag",
+    "type": "Defensive Too Many Men on Field",
+    "team": "SEA",
+    "player": "",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "13:32",
+    "pts": 7.0
+   },
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "SEA",
+    "player": "U.Nwosu",
+    "yards": 11,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "10:05",
+    "pts": 4.2
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "LA",
+    "player": "T.Hamilton",
+    "yards": 6,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "06:58",
+    "pts": 3.2
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "SEA",
+    "player": "C.Cross",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "04:37",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Neutral Zone Infraction",
+    "team": "LA",
+    "player": "M.Garrett",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "03:05",
+    "pts": 7.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "LA",
+    "player": "C.Parkinson",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "01:04",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "SEA",
+    "player": "Q.Nelson",
+    "yards": 4,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "10:21",
+    "pts": 2.8
+   },
+   {
+    "k": "flag",
+    "type": "Roughing the Passer",
+    "team": "SEA",
+    "player": "J.Reed",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "09:25",
+    "pts": 5.0
+   },
+   {
+    "k": "flag",
+    "type": "Roughing the Kicker",
+    "team": "LA",
+    "player": "C.Lampkin",
+    "yards": 15,
+    "tier": "rare",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "01:57",
+    "pts": 22.5
+   },
+   {
+    "k": "over",
+    "qtr": "2",
+    "clock": "01:19",
+    "pts": -5
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "SEA",
+    "player": "N.Pritchett",
+    "yards": 14,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "00:33",
+    "pts": 7.2
+   },
+   {
+    "k": "flag",
+    "type": "Delay of Game",
+    "team": "LA",
+    "player": "",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "00:24",
+    "pts": 4.5
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "SEA",
+    "player": "Q.Nelson",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "11:40",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "LA",
+    "player": "M.Garrett",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "07:31",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Delay of Game",
+    "team": "SEA",
+    "player": "",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "02:35",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "LA",
+    "player": "S.Dolac",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "10:56",
+    "pts": 3.0
+   }
   ]
  },
  "teams": [
@@ -29910,12 +30719,12 @@
       "crews": [
        {
         "crew": "Craig Wrolstad",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 91.9,
+        "game": "BUF @ DEN",
+        "status": "final",
         "starter": true,
         "captain": true,
-        "bonus": 0.0
+        "bonus": 46.0
        },
        {
         "crew": "Clete Blakeman",
@@ -29932,13 +30741,13 @@
         "starter": false
        }
       ],
-      "pts": 0.0,
+      "pts": 137.9,
       "proj": {
        "crews": [
         {
          "crew": "Craig Wrolstad",
-         "avg": 93.0,
-         "pts": 139.5,
+         "avg": 92.9,
+         "pts": 139.4,
          "flag": "",
          "captain": true
         },
@@ -29950,7 +30759,7 @@
          "captain": false
         }
        ],
-       "pts": 215.1,
+       "pts": 215.0,
        "assigned": true
       }
      },
@@ -30076,9 +30885,9 @@
        },
        {
         "crew": "Adrian Hill",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 76.4,
+        "game": "LA @ SEA",
+        "status": "final",
         "starter": false
        }
       ],
@@ -30130,9 +30939,9 @@
        },
        {
         "crew": "Clay Martin",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 120.2,
+        "game": "GB @ CHI",
+        "status": "final",
         "starter": false
        }
       ],
@@ -34765,9 +35574,9 @@
        "crews": [
         {
          "crew": "Craig Wrolstad",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 91.9,
+         "game": "BUF @ DEN",
+         "status": "final",
          "starter": true
         },
         {
@@ -34785,7 +35594,7 @@
          "starter": false
         }
        ],
-       "pts": 0
+       "pts": 91.9
       },
       "B": {
        "crews": [
@@ -34805,9 +35614,9 @@
         },
         {
          "crew": "Clay Martin",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 120.2,
+         "game": "GB @ CHI",
+         "status": "final",
          "starter": false
         }
        ],
@@ -34823,9 +35632,9 @@
        "crews": [
         {
          "crew": "Adrian Hill",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 76.4,
+         "game": "LA @ SEA",
+         "status": "final",
          "starter": true
         },
         {
@@ -34843,7 +35652,7 @@
          "starter": false
         }
        ],
-       "pts": 76.3
+       "pts": 152.7
       },
       "B": {
        "crews": [
@@ -37209,7 +38018,7 @@
     "gid": "2026_16_BUF_DEN",
     "game": "BUF @ DEN",
     "referee": "Craig Wrolstad",
-    "played": false,
+    "played": true,
     "day": "Friday",
     "date": "2026-12-25",
     "time": "16:30"
@@ -37245,7 +38054,7 @@
     "gid": "2026_16_GB_CHI",
     "game": "GB @ CHI",
     "referee": "Clay Martin",
-    "played": false,
+    "played": true,
     "day": "Friday",
     "date": "2026-12-25",
     "time": "13:00"
@@ -37281,7 +38090,7 @@
     "gid": "2026_16_LA_SEA",
     "game": "LA @ SEA",
     "referee": "Adrian Hill",
-    "played": false,
+    "played": true,
     "day": "Friday",
     "date": "2026-12-25",
     "time": "20:15"
