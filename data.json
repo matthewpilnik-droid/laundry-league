@@ -16,8 +16,8 @@
  "captain_multiplier": 1.5,
  "captain_start_week": 11,
  "lineup_deadline": "Thursday kickoff",
- "generated_at": "2026-12-27T13:06Z",
- "updated": "2026-12-26",
+ "generated_at": "2026-12-27T22:10Z",
+ "updated": "2026-12-27",
  "last_week": 16,
  "weeks_played": [
   1,
@@ -359,8 +359,14 @@
   "401873141",
   "401873142",
   "401873143",
+  "401873144",
   "401873145",
-  "401873147"
+  "401873146",
+  "401873147",
+  "401873148",
+  "401873149",
+  "401873150",
+  "401873151"
  ],
  "crews": [
   {
@@ -368,9 +374,9 @@
    "g25": 17,
    "flags25": 16.2,
    "ppg25": 91.0,
-   "g26": 13,
-   "pts26": 797.4,
-   "ppg26": 61.3,
+   "g26": 14,
+   "pts26": 922.6,
+   "ppg26": 65.9,
    "weeks": {
     "2": {
      "game": "LV @ LAC",
@@ -489,6 +495,15 @@
      "stood": 0,
      "pts": 82.8,
      "gid": "2026_15_DEN_LV"
+    },
+    "16": {
+     "game": "CAR @ PIT",
+     "flags": 18,
+     "yards": 106,
+     "overturns": 0,
+     "stood": 0,
+     "pts": 125.2,
+     "gid": "2026_16_CAR_PIT"
     }
    }
   },
@@ -497,9 +512,9 @@
    "g25": 16,
    "flags25": 19.4,
    "ppg25": 90.7,
-   "g26": 13,
-   "pts26": 1024.6,
-   "ppg26": 78.8,
+   "g26": 14,
+   "pts26": 1150.8,
+   "ppg26": 82.2,
    "weeks": {
     "1": {
      "game": "BUF @ HOU",
@@ -618,6 +633,15 @@
      "stood": 1,
      "pts": 95.0,
      "gid": "2026_15_BAL_PIT"
+    },
+    "16": {
+     "game": "TB @ ATL",
+     "flags": 18,
+     "yards": 176,
+     "overturns": 0,
+     "stood": 0,
+     "pts": 126.2,
+     "gid": "2026_16_TB_ATL"
     }
    }
   },
@@ -626,9 +650,9 @@
    "g25": 16,
    "flags25": 17.9,
    "ppg25": 79.3,
-   "g26": 13,
-   "pts26": 1032.8,
-   "ppg26": 79.4,
+   "g26": 14,
+   "pts26": 1115.3,
+   "ppg26": 79.7,
    "weeks": {
     "1": {
      "game": "GB @ MIN",
@@ -747,6 +771,15 @@
      "stood": 0,
      "pts": 88.2,
      "gid": "2026_15_NO_TB"
+    },
+    "16": {
+     "game": "NE @ NYJ",
+     "flags": 19,
+     "yards": 115,
+     "overturns": 3,
+     "stood": 0,
+     "pts": 82.5,
+     "gid": "2026_16_NE_NYJ"
     }
    }
   },
@@ -1149,9 +1182,9 @@
    "g25": 16,
    "flags25": 15.4,
    "ppg25": 74.2,
-   "g26": 13,
-   "pts26": 705.4,
-   "ppg26": 54.3,
+   "g26": 14,
+   "pts26": 761.9,
+   "ppg26": 54.4,
    "weeks": {
     "1": {
      "game": "ATL @ PIT",
@@ -1269,6 +1302,15 @@
      "stood": 0,
      "pts": 33.5,
      "gid": "2026_14_IND_PHI"
+    },
+    "16": {
+     "game": "ARI @ NO",
+     "flags": 11,
+     "yards": 55,
+     "overturns": 1,
+     "stood": 1,
+     "pts": 56.5,
+     "gid": "2026_16_ARI_NO"
     }
    }
   },
@@ -1654,9 +1696,9 @@
    "g25": 15,
    "flags25": 14.6,
    "ppg25": 68.2,
-   "g26": 14,
-   "pts26": 915.4,
-   "ppg26": 65.4,
+   "g26": 15,
+   "pts26": 956.7,
+   "ppg26": 63.8,
    "weeks": {
     "1": {
      "game": "WAS @ PHI",
@@ -1784,6 +1826,15 @@
      "stood": 0,
      "pts": 60.5,
      "gid": "2026_15_NE_KC"
+    },
+    "16": {
+     "game": "CLE @ BAL",
+     "flags": 12,
+     "yards": 73,
+     "overturns": 0,
+     "stood": 0,
+     "pts": 41.3,
+     "gid": "2026_16_CLE_BAL"
     }
    }
   },
@@ -2609,9 +2660,9 @@
    "g25": 15,
    "flags25": 12.9,
    "ppg25": 57.9,
-   "g26": 13,
-   "pts26": 788.3,
-   "ppg26": 60.6,
+   "g26": 14,
+   "pts26": 867.2,
+   "ppg26": 61.9,
    "weeks": {
     "1": {
      "game": "CHI @ CAR",
@@ -2730,6 +2781,15 @@
      "stood": 0,
      "pts": 31.0,
      "gid": "2026_15_SEA_PHI"
+    },
+    "16": {
+     "game": "LAC @ MIA",
+     "flags": 16,
+     "yards": 97,
+     "overturns": 0,
+     "stood": 0,
+     "pts": 78.9,
+     "gid": "2026_16_LAC_MIA"
     }
    }
   }
@@ -2869,6 +2929,50 @@
  },
  "week_games": [
   {
+   "referee": "Alex Moore",
+   "game": "TB @ ATL",
+   "day": "Sunday",
+   "flags": 18,
+   "yards": 176,
+   "overturns": 0,
+   "stood": 0,
+   "pts": 126.2,
+   "top": {
+    "type": "Player Out of Bounds on Kick",
+    "team": "TB",
+    "player": "K.Knowles",
+    "yards": 0,
+    "pts": 24.0,
+    "tier": "rare",
+    "status": "offsetting",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "14:50"
+   }
+  },
+  {
+   "referee": "Bill Vinovich",
+   "game": "CAR @ PIT",
+   "day": "Sunday",
+   "flags": 18,
+   "yards": 106,
+   "overturns": 0,
+   "stood": 0,
+   "pts": 125.2,
+   "top": {
+    "type": "Taunting",
+    "team": "PIT",
+    "player": "B.Hoffman",
+    "yards": 0,
+    "pts": 24.0,
+    "tier": "rare",
+    "status": "offsetting",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "05:03"
+   }
+  },
+  {
    "referee": "Clay Martin",
    "game": "GB @ CHI",
    "day": "Friday",
@@ -2910,6 +3014,50 @@
     "clutch": true,
     "qtr": "2",
     "clock": "00:21"
+   }
+  },
+  {
+   "referee": "Shawn Hochuli",
+   "game": "NE @ NYJ",
+   "day": "Sunday",
+   "flags": 19,
+   "yards": 115,
+   "overturns": 3,
+   "stood": 0,
+   "pts": 82.5,
+   "top": {
+    "type": "Illegal Use of Hands",
+    "team": "NE",
+    "player": "Dr.Jones",
+    "yards": 0,
+    "pts": 12.0,
+    "tier": "uncommon",
+    "status": "offsetting",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "05:16"
+   }
+  },
+  {
+   "referee": "Brad Allen",
+   "game": "LAC @ MIA",
+   "day": "Sunday",
+   "flags": 16,
+   "yards": 97,
+   "overturns": 0,
+   "stood": 0,
+   "pts": 78.9,
+   "top": {
+    "type": "Unsportsmanlike Conduct",
+    "team": "LAC",
+    "player": "L.Grimm",
+    "yards": 15,
+    "pts": 9.0,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "02:51"
    }
   },
   {
@@ -2957,6 +3105,28 @@
    }
   },
   {
+   "referee": "Brad Rogers",
+   "game": "ARI @ NO",
+   "day": "Sunday",
+   "flags": 11,
+   "yards": 55,
+   "overturns": 1,
+   "stood": 1,
+   "pts": 56.5,
+   "top": {
+    "type": "Invalid Fair Catch Signal",
+    "team": "NO",
+    "player": "J.Moreno-Cropper",
+    "yards": 5,
+    "pts": 23.0,
+    "tier": "unicorn",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "13:03"
+   }
+  },
+  {
    "referee": "Alex Kemp",
    "game": "CIN @ IND",
    "day": "Saturday",
@@ -2998,6 +3168,28 @@
     "clutch": false,
     "qtr": "4",
     "clock": "12:21"
+   }
+  },
+  {
+   "referee": "Shawn Smith",
+   "game": "CLE @ BAL",
+   "day": "Sunday",
+   "flags": 12,
+   "yards": 73,
+   "overturns": 0,
+   "stood": 0,
+   "pts": 41.3,
+   "top": {
+    "type": "Defensive Pass Interference",
+    "team": "CLE",
+    "player": "M.Harden",
+    "yards": 17,
+    "pts": 8.1,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "4",
+    "clock": "01:54"
    }
   }
  ],
@@ -4038,6 +4230,21 @@
    "week": 16,
    "referee": "Carl Cheffers",
    "game": "HOU @ PHI"
+  },
+  {
+   "type": "Invalid Fair Catch Signal",
+   "team": "NO",
+   "player": "J.Moreno-Cropper",
+   "yards": 5,
+   "pts": 23.0,
+   "tier": "unicorn",
+   "status": "accepted",
+   "clutch": false,
+   "qtr": "4",
+   "clock": "13:03",
+   "week": 16,
+   "referee": "Brad Rogers",
+   "game": "ARI @ NO"
   }
  ],
  "ledger": {
@@ -28867,6 +29074,1276 @@
     "clock": "01:57",
     "pts": -5
    }
+  ],
+  "2026_16_TB_ATL": [
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "TB",
+    "player": "B.Chukwuma",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "02:19",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "ATL",
+    "player": "Z.Branch",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "10:20",
+    "pts": 5.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "ATL",
+    "player": "J.Taylor",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "10:20",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "ATL",
+    "player": "Av.Terrell",
+    "yards": 46,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "09:35",
+    "pts": 11.2
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "ATL",
+    "player": "N.Muse",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "07:43",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "TB",
+    "player": "Z.McCollum",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "06:56",
+    "pts": 5.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "ATL",
+    "player": "M.Bergeron",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "06:09",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Formation",
+    "team": "ATL",
+    "player": "S.Brown",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "01:03",
+    "pts": 4.5
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "TB",
+    "player": "D.Walker",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "00:56",
+    "pts": 4.5
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "TB",
+    "player": "B.Bredeson",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "11:57",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "ATL",
+    "player": "K.Pitts",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "04:40",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Chop Block",
+    "team": "TB",
+    "player": "J.Williams",
+    "yards": 15,
+    "tier": "rare",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "00:40",
+    "pts": 15.0
+   },
+   {
+    "k": "flag",
+    "type": "Player Out of Bounds on Kick",
+    "team": "TB",
+    "player": "K.Knowles",
+    "yards": 0,
+    "tier": "rare",
+    "status": "offsetting",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "14:50",
+    "pts": 24.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Block Above the Waist",
+    "team": "ATL",
+    "player": "M.Ford",
+    "yards": 0,
+    "tier": "uncommon",
+    "status": "offsetting",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "14:50",
+    "pts": 12.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "ATL",
+    "player": "M.Bergeron",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "13:10",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "TB",
+    "player": "A.Garnes",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "10:41",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "TB",
+    "player": "G.Barton",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "04:48",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Taunting",
+    "team": "ATL",
+    "player": "M.Smith",
+    "yards": 15,
+    "tier": "rare",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "03:56",
+    "pts": 15.0
+   }
+  ],
+  "2026_16_CLE_BAL": [
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "BAL",
+    "player": "C.Campbell",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "06:07",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "CLE",
+    "player": "S.Fano",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "03:53",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "BAL",
+    "player": "R.Rosengarten",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "04:37",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Formation",
+    "team": "BAL",
+    "player": "",
+    "yards": 6,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "09:40",
+    "pts": 3.2
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Contact",
+    "team": "CLE",
+    "player": "M.Blackmon",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "09:14",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "CLE",
+    "player": "M.Blackmon",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "13:45",
+    "pts": 5.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "BAL",
+    "player": "N.Vannett",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "12:45",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "CLE",
+    "player": "T.Howard",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "11:16",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Pass Interference",
+    "team": "CLE",
+    "player": "D.Boston",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "04:15",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "CLE",
+    "player": "M.Harden",
+    "yards": 17,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "4",
+    "clock": "01:54",
+    "pts": 8.1
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "BAL",
+    "player": "O.Ioane",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "5",
+    "clock": "00:58",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "CLE",
+    "player": "D.Ward",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "5",
+    "clock": "00:10",
+    "pts": 2.0
+   }
+  ],
+  "2026_16_LAC_MIA": [
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "MIA",
+    "player": "D.Baker",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "10:40",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "LAC",
+    "player": "T.Pipkins",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "08:50",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Formation",
+    "team": "LAC",
+    "player": "",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "07:44",
+    "pts": 3.0
+   },
+   {
+    "k": "wipe",
+    "qtr": "1",
+    "clock": "07:44",
+    "pts": 6
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Use of Hands",
+    "team": "LAC",
+    "player": "T.Tart",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "06:58",
+    "pts": 7.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Contact",
+    "team": "LAC",
+    "player": "T.Still",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "06:13",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Unsportsmanlike Conduct",
+    "team": "LAC",
+    "player": "L.Grimm",
+    "yards": 15,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "02:51",
+    "pts": 9.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "LAC",
+    "player": "T.Tart",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "13:26",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "LAC",
+    "player": "T.Pipkins",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "08:25",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "MIA",
+    "player": "M.Dial",
+    "yards": 12,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "06:54",
+    "pts": 4.4
+   },
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "MIA",
+    "player": "D.Trader",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "00:30",
+    "pts": 7.5
+   },
+   {
+    "k": "flag",
+    "type": "Neutral Zone Infraction",
+    "team": "LAC",
+    "player": "T.Dye",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "13:38",
+    "pts": 7.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "MIA",
+    "player": "J.Simpson",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "06:28",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "MIA",
+    "player": "K.Coleman",
+    "yards": 0,
+    "tier": "common",
+    "status": "offsetting",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "08:49",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "LAC",
+    "player": "I.Waxter",
+    "yards": 0,
+    "tier": "common",
+    "status": "offsetting",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "08:49",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Delay of Game",
+    "team": "LAC",
+    "player": "",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "4",
+    "clock": "01:38",
+    "pts": 4.5
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "LAC",
+    "player": "C.Hart",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "4",
+    "clock": "00:44",
+    "pts": 4.5
+   }
+  ],
+  "2026_16_ARI_NO": [
+   {
+    "k": "stood",
+    "qtr": "1",
+    "clock": "13:01",
+    "pts": 3
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "NO",
+    "player": "E.McCoy",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "07:36",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "ARI",
+    "player": "T.McBride",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "05:27",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "ARI",
+    "player": "M.Melton",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "14:19",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "ARI",
+    "player": "J.Wills",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "14:06",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Neutral Zone Infraction",
+    "team": "NO",
+    "player": "C.Granderson",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "13:24",
+    "pts": 7.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "ARI",
+    "player": "T.McBride",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "13:07",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Formation",
+    "team": "NO",
+    "player": "T.Wilson",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "00:33",
+    "pts": 4.5
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "ARI",
+    "player": "I.Adams",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "10:30",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "NO",
+    "player": "D.Edwards",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "05:48",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "ARI",
+    "player": "Z.Knight",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "01:15",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Invalid Fair Catch Signal",
+    "team": "NO",
+    "player": "J.Moreno-Cropper",
+    "yards": 5,
+    "tier": "unicorn",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "13:03",
+    "pts": 23.0
+   },
+   {
+    "k": "over",
+    "qtr": "4",
+    "clock": "11:42",
+    "pts": -5
+   }
+  ],
+  "2026_16_NE_NYJ": [
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "NE",
+    "player": "M.Williams",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "10:58",
+    "pts": 5.0
+   },
+   {
+    "k": "flag",
+    "type": "Face Mask",
+    "team": "NE",
+    "player": "M.Williams",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "09:55",
+    "pts": 5.0
+   },
+   {
+    "k": "flag",
+    "type": "Roughing the Passer",
+    "team": "NE",
+    "player": "M.Williams",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "01:27",
+    "pts": 5.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Use of Hands",
+    "team": "NE",
+    "player": "Dr.Jones",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "15:00",
+    "pts": 7.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "NYJ",
+    "player": "J.Meredith",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "14:36",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "NYJ",
+    "player": "M.Taylor",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "09:33",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Contact",
+    "team": "NE",
+    "player": "J.Reed",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "09:05",
+    "pts": 3.0
+   },
+   {
+    "k": "over",
+    "qtr": "2",
+    "clock": "06:08",
+    "pts": -5
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "NYJ",
+    "player": "O.Fashanu",
+    "yards": 0,
+    "tier": "common",
+    "status": "offsetting",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "05:16",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Use of Hands",
+    "team": "NE",
+    "player": "Dr.Jones",
+    "yards": 0,
+    "tier": "uncommon",
+    "status": "offsetting",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "05:16",
+    "pts": 12.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "NE",
+    "player": "C.Gonzalez",
+    "yards": 0,
+    "tier": "common",
+    "status": "offsetting",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "05:16",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "NYJ",
+    "player": "K.Levao",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "01:37",
+    "pts": 4.5
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Pass Interference",
+    "team": "NYJ",
+    "player": "A.Mitchell",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "01:37",
+    "pts": 6.0
+   },
+   {
+    "k": "over",
+    "qtr": "2",
+    "clock": "01:16",
+    "pts": -5
+   },
+   {
+    "k": "over",
+    "qtr": "2",
+    "clock": "00:50",
+    "pts": -5
+   },
+   {
+    "k": "flag",
+    "type": "Kickoff Short of Landing Zone",
+    "team": "NYJ",
+    "player": "J.Sanders",
+    "yards": 0,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "00:03",
+    "pts": 9.0
+   },
+   {
+    "k": "flag",
+    "type": "Kickoff Out of Bounds",
+    "team": "NE",
+    "player": "A.Borregales",
+    "yards": 0,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "15:00",
+    "pts": 6.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "NE",
+    "player": "K.Williams",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "10:28",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Encroachment",
+    "team": "NE",
+    "player": "L.Taylor",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "09:45",
+    "pts": 7.0
+   },
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "NYJ",
+    "player": "T.Reeder",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "11:27",
+    "pts": 5.0
+   },
+   {
+    "k": "flag",
+    "type": "Delay of Game",
+    "team": "NYJ",
+    "player": "",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "09:49",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Formation",
+    "team": "NYJ",
+    "player": "",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "07:55",
+    "pts": 2.0
+   }
+  ],
+  "2026_16_CAR_PIT": [
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "PIT",
+    "player": "M.Iheanachor",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "13:45",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "PIT",
+    "player": "J.Dean",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "11:59",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "CAR",
+    "player": "T.Wharton",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "08:10",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "CAR",
+    "player": "W.Lee",
+    "yards": 20,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "06:26",
+    "pts": 6.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "PIT",
+    "player": "M.Iheanachor",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "03:40",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "PIT",
+    "player": "D.Washington",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "00:41",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "PIT",
+    "player": "L.Nichols",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "03:57",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "PIT",
+    "player": "J.Brisker",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "14:32",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Delay of Game",
+    "team": "CAR",
+    "player": "",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "11:42",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "PIT",
+    "player": "M.Pittman",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "04:05",
+    "pts": 5.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "CAR",
+    "player": "M.Freeling",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "12:58",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Taunting",
+    "team": "CAR",
+    "player": "T.Moehrig",
+    "yards": 1,
+    "tier": "rare",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "05:09",
+    "pts": 12.2
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "PIT",
+    "player": "D.Washington",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "05:03",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Taunting",
+    "team": "PIT",
+    "player": "B.Hoffman",
+    "yards": 0,
+    "tier": "rare",
+    "status": "offsetting",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "05:03",
+    "pts": 24.0
+   },
+   {
+    "k": "flag",
+    "type": "Taunting",
+    "team": "CAR",
+    "player": "T.Wharton",
+    "yards": 0,
+    "tier": "rare",
+    "status": "offsetting",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "05:03",
+    "pts": 24.0
+   },
+   {
+    "k": "flag",
+    "type": "Neutral Zone Infraction",
+    "team": "PIT",
+    "player": "R.Spears-Jennings",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "02:29",
+    "pts": 7.0
+   },
+   {
+    "k": "flag",
+    "type": "Delay of Game",
+    "team": "CAR",
+    "player": "",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "4",
+    "clock": "00:31",
+    "pts": 4.5
+   },
+   {
+    "k": "flag",
+    "type": "Unsportsmanlike Conduct",
+    "team": "CAR",
+    "player": "P.Umanmielen",
+    "yards": 15,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "4",
+    "clock": "00:25",
+    "pts": 13.5
+   }
   ]
  },
  "teams": [
@@ -31159,9 +32636,9 @@
        },
        {
         "crew": "Brad Allen",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 78.9,
+        "game": "LAC @ MIA",
+        "status": "final",
         "starter": false
        }
       ],
@@ -31261,9 +32738,9 @@
        },
        {
         "crew": "Alex Moore",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 126.2,
+        "game": "TB @ ATL",
+        "status": "final",
         "starter": false
        }
       ],
@@ -31293,12 +32770,12 @@
       "crews": [
        {
         "crew": "Bill Vinovich",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 125.2,
+        "game": "CAR @ PIT",
+        "status": "final",
         "starter": true,
         "captain": true,
-        "bonus": 0.0
+        "bonus": 62.6
        },
        {
         "crew": "Alex Kemp",
@@ -31315,13 +32792,13 @@
         "starter": false
        }
       ],
-      "pts": 55.1,
+      "pts": 242.9,
       "proj": {
        "crews": [
         {
          "crew": "Bill Vinovich",
-         "avg": 61.3,
-         "pts": 91.9,
+         "avg": 65.9,
+         "pts": 98.9,
          "flag": "",
          "captain": true
         },
@@ -31333,7 +32810,7 @@
          "captain": false
         }
        ],
-       "pts": 159.3,
+       "pts": 166.3,
        "assigned": true
       }
      },
@@ -31354,12 +32831,12 @@
        },
        {
         "crew": "Shawn Hochuli",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 82.5,
+        "game": "NE @ NYJ",
+        "status": "final",
         "starter": true,
         "captain": true,
-        "bonus": 0.0
+        "bonus": 41.2
        },
        {
         "crew": "Clay Martin",
@@ -31369,7 +32846,7 @@
         "starter": false
        }
       ],
-      "pts": 76.3,
+      "pts": 200.0,
       "proj": {
        "crews": [
         {
@@ -31381,13 +32858,13 @@
         },
         {
          "crew": "Shawn Hochuli",
-         "avg": 79.4,
-         "pts": 119.1,
+         "avg": 79.7,
+         "pts": 119.6,
          "flag": "",
          "captain": true
         }
        ],
-       "pts": 186.3,
+       "pts": 186.8,
        "assigned": true
       }
      },
@@ -31395,18 +32872,18 @@
       "crews": [
        {
         "crew": "Shawn Smith",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 41.3,
+        "game": "CLE @ BAL",
+        "status": "final",
         "starter": true,
         "captain": true,
-        "bonus": 0.0
+        "bonus": 20.6
        },
        {
         "crew": "Brad Rogers",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 56.5,
+        "game": "ARI @ NO",
+        "status": "final",
         "starter": true
        },
        {
@@ -31417,25 +32894,25 @@
         "starter": false
        }
       ],
-      "pts": 0.0,
+      "pts": 118.4,
       "proj": {
        "crews": [
         {
          "crew": "Shawn Smith",
-         "avg": 65.4,
-         "pts": 98.1,
+         "avg": 63.8,
+         "pts": 95.7,
          "flag": "",
          "captain": true
         },
         {
          "crew": "Brad Rogers",
-         "avg": 54.3,
-         "pts": 54.3,
+         "avg": 54.4,
+         "pts": 54.4,
          "flag": "",
          "captain": false
         }
        ],
-       "pts": 152.4,
+       "pts": 150.1,
        "assigned": true
       }
      },
@@ -35947,28 +37424,28 @@
         },
         {
          "crew": "Brad Rogers",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 56.5,
+         "game": "ARI @ NO",
+         "status": "final",
          "starter": true
         },
         {
          "crew": "Brad Allen",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 78.9,
+         "game": "LAC @ MIA",
+         "status": "final",
          "starter": false
         }
        ],
-       "pts": 0
+       "pts": 56.5
       },
       "B": {
        "crews": [
         {
          "crew": "Bill Vinovich",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 125.2,
+         "game": "CAR @ PIT",
+         "status": "final",
          "starter": true
         },
         {
@@ -35986,7 +37463,7 @@
          "starter": false
         }
        ],
-       "pts": 0
+       "pts": 125.2
       },
       "final": false,
       "winner": null
@@ -36024,16 +37501,16 @@
        "crews": [
         {
          "crew": "Alex Moore",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 126.2,
+         "game": "TB @ ATL",
+         "status": "final",
          "starter": true
         },
         {
          "crew": "Shawn Smith",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 41.3,
+         "game": "CLE @ BAL",
+         "status": "final",
          "starter": true
         },
         {
@@ -36044,7 +37521,7 @@
          "starter": false
         }
        ],
-       "pts": 0
+       "pts": 167.5
       },
       "final": false,
       "winner": null
@@ -36082,9 +37559,9 @@
        "crews": [
         {
          "crew": "Shawn Hochuli",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 82.5,
+         "game": "NE @ NYJ",
+         "status": "final",
          "starter": true
         },
         {
@@ -36102,7 +37579,7 @@
          "starter": false
         }
        ],
-       "pts": 55.1
+       "pts": 137.6
       },
       "final": false,
       "winner": null
@@ -38432,8 +39909,8 @@
    {
     "gid": "2026_16_ARI_NO",
     "game": "ARI @ NO",
-    "referee": "",
-    "played": false,
+    "referee": "Brad Rogers",
+    "played": true,
     "day": "Sunday",
     "date": "2026-12-27",
     "time": "13:00"
@@ -38450,8 +39927,8 @@
    {
     "gid": "2026_16_CAR_PIT",
     "game": "CAR @ PIT",
-    "referee": "",
-    "played": false,
+    "referee": "Bill Vinovich",
+    "played": true,
     "day": "Sunday",
     "date": "2026-12-27",
     "time": "13:00"
@@ -38468,8 +39945,8 @@
    {
     "gid": "2026_16_CLE_BAL",
     "game": "CLE @ BAL",
-    "referee": "",
-    "played": false,
+    "referee": "Shawn Smith",
+    "played": true,
     "day": "Sunday",
     "date": "2026-12-27",
     "time": "13:00"
@@ -38504,8 +39981,8 @@
    {
     "gid": "2026_16_LAC_MIA",
     "game": "LAC @ MIA",
-    "referee": "",
-    "played": false,
+    "referee": "Brad Allen",
+    "played": true,
     "day": "Sunday",
     "date": "2026-12-27",
     "time": "13:00"
@@ -38522,8 +39999,8 @@
    {
     "gid": "2026_16_NE_NYJ",
     "game": "NE @ NYJ",
-    "referee": "",
-    "played": false,
+    "referee": "Shawn Hochuli",
+    "played": true,
     "day": "Sunday",
     "date": "2026-12-27",
     "time": "13:00"
@@ -38549,8 +40026,8 @@
    {
     "gid": "2026_16_TB_ATL",
     "game": "TB @ ATL",
-    "referee": "",
-    "played": false,
+    "referee": "Alex Moore",
+    "played": true,
     "day": "Sunday",
     "date": "2026-12-27",
     "time": "13:00"
