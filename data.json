@@ -16,8 +16,8 @@
  "captain_multiplier": 1.5,
  "captain_start_week": 11,
  "lineup_deadline": "Thursday kickoff",
- "generated_at": "2026-12-26T21:44Z",
- "updated": "2026-12-25",
+ "generated_at": "2026-12-27T05:37Z",
+ "updated": "2026-12-26",
  "last_week": 16,
  "weeks_played": [
   1,
@@ -358,7 +358,9 @@
   "401873140",
   "401873141",
   "401873142",
-  "401873143"
+  "401873143",
+  "401873145",
+  "401873147"
  ],
  "crews": [
   {
@@ -1515,9 +1517,9 @@
    "g25": 17,
    "flags25": 14.5,
    "ppg25": 70.3,
-   "g26": 13,
-   "pts26": 889.0,
-   "ppg26": 68.4,
+   "g26": 14,
+   "pts26": 944.1,
+   "ppg26": 67.4,
    "weeks": {
     "1": {
      "game": "SF @ LA",
@@ -1635,6 +1637,15 @@
      "stood": 0,
      "pts": 38.6,
      "gid": "2026_15_DET_MIN"
+    },
+    "16": {
+     "game": "CIN @ IND",
+     "flags": 13,
+     "yards": 138,
+     "overturns": 1,
+     "stood": 1,
+     "pts": 55.1,
+     "gid": "2026_16_CIN_IND"
     }
    }
   },
@@ -2194,9 +2205,9 @@
    "g25": 16,
    "flags25": 14.4,
    "ppg25": 62.8,
-   "g26": 13,
-   "pts26": 983.3,
-   "ppg26": 75.6,
+   "g26": 14,
+   "pts26": 1034.1,
+   "ppg26": 73.9,
    "weeks": {
     "1": {
      "game": "MIA @ LV",
@@ -2315,6 +2326,15 @@
      "stood": 1,
      "pts": 96.0,
      "gid": "2026_15_CLE_NYG"
+    },
+    "16": {
+     "game": "WAS @ MIN",
+     "flags": 13,
+     "yards": 89,
+     "overturns": 1,
+     "stood": 0,
+     "pts": 50.8,
+     "gid": "2026_16_WAS_MIN"
     }
    }
   },
@@ -2934,6 +2954,50 @@
     "clutch": false,
     "qtr": "2",
     "clock": "09:38"
+   }
+  },
+  {
+   "referee": "Alex Kemp",
+   "game": "CIN @ IND",
+   "day": "Saturday",
+   "flags": 13,
+   "yards": 138,
+   "overturns": 1,
+   "stood": 1,
+   "pts": 55.1,
+   "top": {
+    "type": "Defensive Pass Interference",
+    "team": "IND",
+    "player": "C.Ward",
+    "yards": 41,
+    "pts": 10.2,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "10:19"
+   }
+  },
+  {
+   "referee": "Clete Blakeman",
+   "game": "WAS @ MIN",
+   "day": "Saturday",
+   "flags": 13,
+   "yards": 89,
+   "overturns": 1,
+   "stood": 0,
+   "pts": 50.8,
+   "top": {
+    "type": "Illegal Block Above the Waist",
+    "team": "WAS",
+    "player": "J.Bradley",
+    "yards": 10,
+    "pts": 8.0,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "12:21"
    }
   }
  ],
@@ -28443,6 +28507,366 @@
     "clock": "10:56",
     "pts": 3.0
    }
+  ],
+  "2026_16_CIN_IND": [
+   {
+    "k": "flag",
+    "type": "Illegal Formation",
+    "team": "IND",
+    "player": "J.Travis",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "10:19",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "IND",
+    "player": "C.Taylor-Britt",
+    "yards": 3,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "12:56",
+    "pts": 2.6
+   },
+   {
+    "k": "flag",
+    "type": "Face Mask",
+    "team": "CIN",
+    "player": "B.Mafe",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "08:19",
+    "pts": 5.0
+   },
+   {
+    "k": "stood",
+    "qtr": "2",
+    "clock": "02:55",
+    "pts": 3
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "IND",
+    "player": "B.Raimann",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "02:00",
+    "pts": 4.5
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "CIN",
+    "player": "D.Fairchild",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "01:14",
+    "pts": 6.0
+   },
+   {
+    "k": "over",
+    "qtr": "2",
+    "clock": "00:45",
+    "pts": -5
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "IND",
+    "player": "T.Bortolini",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "10:40",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Delay of Game",
+    "team": "CIN",
+    "player": "",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "06:22",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "CIN",
+    "player": "D.Turner",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "04:44",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "IND",
+    "player": "L.Tenuta",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "02:31",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "CIN",
+    "player": "D.Turner",
+    "yards": 19,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "00:14",
+    "pts": 5.8
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "IND",
+    "player": "C.Ward",
+    "yards": 41,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "10:19",
+    "pts": 10.2
+   },
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "IND",
+    "player": "T.Smith",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "07:51",
+    "pts": 5.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Contact",
+    "team": "CIN",
+    "player": "O.Burks",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "04:30",
+    "pts": 3.0
+   }
+  ],
+  "2026_16_WAS_MIN": [
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "WAS",
+    "player": "D.Armstrong",
+    "yards": 0,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "07:50",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "WAS",
+    "player": "R.Douglas",
+    "yards": 12,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "03:48",
+    "pts": 4.4
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "WAS",
+    "player": "M.Sainristil",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "02:12",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "MIN",
+    "player": "D.Culp",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "13:01",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "WAS",
+    "player": "L.Patrick",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "06:51",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Roughing the Passer",
+    "team": "MIN",
+    "player": "J.Redmond",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "12:43",
+    "pts": 5.0
+   },
+   {
+    "k": "flag",
+    "type": "Kickoff Short of Landing Zone",
+    "team": "WAS",
+    "player": "R.Patterson",
+    "yards": 0,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "10:46",
+    "pts": 6.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "MIN",
+    "player": "I.Pace",
+    "yards": 7,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "00:29",
+    "pts": 3.4
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Block Above the Waist",
+    "team": "MIN",
+    "player": "C.Demmings",
+    "yards": 0,
+    "tier": "uncommon",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "00:29",
+    "pts": 6.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "MIN",
+    "player": "J.Golday",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "12:21",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Block Above the Waist",
+    "team": "WAS",
+    "player": "J.Bradley",
+    "yards": 10,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "12:21",
+    "pts": 8.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "MIN",
+    "player": "H.Smith",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "09:22",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "MIN",
+    "player": "M.Bredeson",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "06:25",
+    "pts": 4.0
+   },
+   {
+    "k": "over",
+    "qtr": "4",
+    "clock": "01:57",
+    "pts": -5
+   }
   ]
  },
  "teams": [
@@ -30728,9 +31152,9 @@
        },
        {
         "crew": "Clete Blakeman",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 50.8,
+        "game": "WAS @ MIN",
+        "status": "final",
         "starter": true
        },
        {
@@ -30741,7 +31165,7 @@
         "starter": false
        }
       ],
-      "pts": 137.9,
+      "pts": 188.7,
       "proj": {
        "crews": [
         {
@@ -30753,13 +31177,13 @@
         },
         {
          "crew": "Clete Blakeman",
-         "avg": 75.6,
-         "pts": 75.6,
+         "avg": 73.9,
+         "pts": 73.9,
          "flag": "",
          "captain": false
         }
        ],
-       "pts": 215.0,
+       "pts": 213.3,
        "assigned": true
       }
      },
@@ -30878,9 +31302,9 @@
        },
        {
         "crew": "Alex Kemp",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 55.1,
+        "game": "CIN @ IND",
+        "status": "final",
         "starter": true
        },
        {
@@ -30891,7 +31315,7 @@
         "starter": false
        }
       ],
-      "pts": 0.0,
+      "pts": 55.1,
       "proj": {
        "crews": [
         {
@@ -30903,13 +31327,13 @@
         },
         {
          "crew": "Alex Kemp",
-         "avg": 68.4,
-         "pts": 68.4,
+         "avg": 67.4,
+         "pts": 67.4,
          "flag": "",
          "captain": false
         }
        ],
-       "pts": 160.3,
+       "pts": 159.3,
        "assigned": true
       }
      },
@@ -35665,20 +36089,20 @@
         },
         {
          "crew": "Alex Kemp",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 55.1,
+         "game": "CIN @ IND",
+         "status": "final",
          "starter": true
         },
         {
          "crew": "Clete Blakeman",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 50.8,
+         "game": "WAS @ MIN",
+         "status": "final",
          "starter": false
         }
        ],
-       "pts": 0
+       "pts": 55.1
       },
       "final": false,
       "winner": null
@@ -38035,8 +38459,8 @@
    {
     "gid": "2026_16_CIN_IND",
     "game": "CIN @ IND",
-    "referee": "",
-    "played": false,
+    "referee": "Alex Kemp",
+    "played": true,
     "day": "Saturday",
     "date": "2026-12-26",
     "time": "16:30"
@@ -38143,8 +38567,8 @@
    {
     "gid": "2026_16_WAS_MIN",
     "game": "WAS @ MIN",
-    "referee": "",
-    "played": false,
+    "referee": "Clete Blakeman",
+    "played": true,
     "day": "Saturday",
     "date": "2026-12-26",
     "time": "20:00"
