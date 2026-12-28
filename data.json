@@ -16,7 +16,7 @@
  "captain_multiplier": 1.5,
  "captain_start_week": 11,
  "lineup_deadline": "Thursday kickoff",
- "generated_at": "2026-12-27T22:10Z",
+ "generated_at": "2026-12-28T06:14Z",
  "updated": "2026-12-27",
  "last_week": 16,
  "weeks_played": [
@@ -366,7 +366,10 @@
   "401873148",
   "401873149",
   "401873150",
-  "401873151"
+  "401873151",
+  "401873152",
+  "401873153",
+  "401873154"
  ],
  "crews": [
   {
@@ -1054,9 +1057,9 @@
    "g25": 16,
    "flags25": 15.8,
    "ppg25": 75.6,
-   "g26": 13,
-   "pts26": 1006.3,
-   "ppg26": 77.4,
+   "g26": 14,
+   "pts26": 1113.0,
+   "ppg26": 79.5,
    "weeks": {
     "1": {
      "game": "ARI @ LAC",
@@ -1174,6 +1177,15 @@
      "stood": 0,
      "pts": 60.0,
      "gid": "2026_15_MIA_GB"
+    },
+    "16": {
+     "game": "SF @ KC",
+     "flags": 17,
+     "yards": 106,
+     "overturns": 2,
+     "stood": 1,
+     "pts": 106.7,
+     "gid": "2026_16_SF_KC"
     }
    }
   },
@@ -1981,9 +1993,9 @@
    "g25": 16,
    "flags25": 13.3,
    "ppg25": 65.3,
-   "g26": 13,
-   "pts26": 1187.8,
-   "ppg26": 91.4,
+   "g26": 14,
+   "pts26": 1293.4,
+   "ppg26": 92.4,
    "weeks": {
     "1": {
      "game": "NO @ DET",
@@ -2102,6 +2114,15 @@
      "stood": 0,
      "pts": 110.5,
      "gid": "2026_15_IND_TEN"
+    },
+    "16": {
+     "game": "JAX @ DAL",
+     "flags": 24,
+     "yards": 131,
+     "overturns": 1,
+     "stood": 0,
+     "pts": 105.6,
+     "gid": "2026_16_JAX_DAL"
     }
    }
   },
@@ -2531,9 +2552,9 @@
    "g25": 16,
    "flags25": 13.7,
    "ppg25": 61.3,
-   "g26": 13,
-   "pts26": 932.2,
-   "ppg26": 71.7,
+   "g26": 14,
+   "pts26": 982.2,
+   "ppg26": 70.2,
    "weeks": {
     "1": {
      "game": "TB @ CIN",
@@ -2652,6 +2673,15 @@
      "stood": 0,
      "pts": 44.1,
      "gid": "2026_15_CIN_CAR"
+    },
+    "16": {
+     "game": "TEN @ LV",
+     "flags": 8,
+     "yards": 40,
+     "overturns": 0,
+     "stood": 0,
+     "pts": 50.0,
+     "gid": "2026_16_TEN_LV"
     }
    }
   },
@@ -2995,6 +3025,50 @@
    }
   },
   {
+   "referee": "Ron Torbert",
+   "game": "SF @ KC",
+   "day": "Sunday",
+   "flags": 17,
+   "yards": 106,
+   "overturns": 2,
+   "stood": 1,
+   "pts": 106.7,
+   "top": {
+    "type": "Tripping",
+    "team": "KC",
+    "player": "C.Roland-Wallace",
+    "yards": 0,
+    "pts": 24.0,
+    "tier": "rare",
+    "status": "offsetting",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "02:08"
+   }
+  },
+  {
+   "referee": "Alan Eck",
+   "game": "JAX @ DAL",
+   "day": "Sunday",
+   "flags": 24,
+   "yards": 131,
+   "overturns": 1,
+   "stood": 0,
+   "pts": 105.6,
+   "top": {
+    "type": "Encroachment",
+    "team": "DAL",
+    "player": "K.Clark",
+    "yards": 5,
+    "pts": 10.5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "02:00"
+   }
+  },
+  {
    "referee": "Craig Wrolstad",
    "game": "BUF @ DEN",
    "day": "Friday",
@@ -3168,6 +3242,28 @@
     "clutch": false,
     "qtr": "4",
     "clock": "12:21"
+   }
+  },
+  {
+   "referee": "John Hussey",
+   "game": "TEN @ LV",
+   "day": "Sunday",
+   "flags": 8,
+   "yards": 40,
+   "overturns": 0,
+   "stood": 0,
+   "pts": 50.0,
+   "top": {
+    "type": "Horse Collar Tackle",
+    "team": "LV",
+    "player": "P.Johnson",
+    "yards": 15,
+    "pts": 25.0,
+    "tier": "unicorn",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "03:19"
    }
   },
   {
@@ -4245,6 +4341,21 @@
    "week": 16,
    "referee": "Brad Rogers",
    "game": "ARI @ NO"
+  },
+  {
+   "type": "Horse Collar Tackle",
+   "team": "LV",
+   "player": "P.Johnson",
+   "yards": 15,
+   "pts": 25.0,
+   "tier": "unicorn",
+   "status": "accepted",
+   "clutch": false,
+   "qtr": "2",
+   "clock": "03:19",
+   "week": 16,
+   "referee": "John Hussey",
+   "game": "TEN @ LV"
   }
  ],
  "ledger": {
@@ -30344,6 +30455,679 @@
     "clock": "00:25",
     "pts": 13.5
    }
+  ],
+  "2026_16_TEN_LV": [
+   {
+    "k": "flag",
+    "type": "Offensive Pass Interference",
+    "team": "TEN",
+    "player": "G.Helm",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "01:01",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Horse Collar Tackle",
+    "team": "LV",
+    "player": "P.Johnson",
+    "yards": 15,
+    "tier": "unicorn",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "03:19",
+    "pts": 25.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "LV",
+    "player": "T.Stukes",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "03:19",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "LV",
+    "player": "T.Zuhn",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "10:08",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "LV",
+    "player": "C.Runyon",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "10:02",
+    "pts": 4.0
+   },
+   {
+    "k": "wipe",
+    "qtr": "3",
+    "clock": "10:02",
+    "pts": 6
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "LV",
+    "player": "T.Stukes",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "03:48",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "TEN",
+    "player": "D.Bellinger",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "15:00",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "LV",
+    "player": "T.Zuhn",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "02:51",
+    "pts": 3.0
+   }
+  ],
+  "2026_16_SF_KC": [
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "KC",
+    "player": "K.Suamataia",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "07:03",
+    "pts": 2.0
+   },
+   {
+    "k": "over",
+    "qtr": "1",
+    "clock": "04:54",
+    "pts": -5
+   },
+   {
+    "k": "flag",
+    "type": "Neutral Zone Infraction",
+    "team": "SF",
+    "player": "M.Jackson",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "01:17",
+    "pts": 7.0
+   },
+   {
+    "k": "flag",
+    "type": "Taunting",
+    "team": "SF",
+    "player": "F.Warner",
+    "yards": 15,
+    "tier": "rare",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "15:00",
+    "pts": 15.0
+   },
+   {
+    "k": "flag",
+    "type": "Kickoff Out of Bounds",
+    "team": "SF",
+    "player": "C.Waitman",
+    "yards": 0,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "08:12",
+    "pts": 6.0
+   },
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "SF",
+    "player": "F.Warner",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "01:57",
+    "pts": 7.5
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "KC",
+    "player": "J.Hicks",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "15:00",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "SF",
+    "player": "V.Lowe",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "07:50",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Pass Interference",
+    "team": "SF",
+    "player": "D.Robinson",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "03:10",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Tripping",
+    "team": "KC",
+    "player": "C.Roland-Wallace",
+    "yards": 0,
+    "tier": "rare",
+    "status": "offsetting",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "02:08",
+    "pts": 24.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Pass Interference",
+    "team": "SF",
+    "player": "K.Juszczyk",
+    "yards": 0,
+    "tier": "common",
+    "status": "offsetting",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "02:08",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Intentional Grounding",
+    "team": "SF",
+    "player": "B.Purdy",
+    "yards": 11,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "00:19",
+    "pts": 8.2
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "KC",
+    "player": "K.Suamataia",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "00:05",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Player Out of Bounds on Kick",
+    "team": "KC",
+    "player": "J.Canady",
+    "yards": 5,
+    "tier": "rare",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "00:01",
+    "pts": 13.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "SF",
+    "player": "L.Farrell",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "11:26",
+    "pts": 3.0
+   },
+   {
+    "k": "stood",
+    "qtr": "4",
+    "clock": "03:40",
+    "pts": 3
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "SF",
+    "player": "A.Pleasants",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "03:28",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Pass Interference",
+    "team": "SF",
+    "player": "D.Robinson",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "03:02",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Pass Interference",
+    "team": "SF",
+    "player": "D.Robinson",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "02:06",
+    "pts": 4.0
+   },
+   {
+    "k": "over",
+    "qtr": "4",
+    "clock": "01:56",
+    "pts": -5
+   }
+  ],
+  "2026_16_JAX_DAL": [
+   {
+    "k": "flag",
+    "type": "Illegal Formation",
+    "team": "DAL",
+    "player": "J.Barham",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "15:00",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "DAL",
+    "player": "C.Downs",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "13:48",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Neutral Zone Infraction",
+    "team": "DAL",
+    "player": "M.Lawrence",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "12:28",
+    "pts": 7.0
+   },
+   {
+    "k": "over",
+    "qtr": "1",
+    "clock": "12:13",
+    "pts": -5
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "JAX",
+    "player": "P.Mekari",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "07:13",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Neutral Zone Infraction",
+    "team": "DAL",
+    "player": "J.Houston",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "00:44",
+    "pts": 7.0
+   },
+   {
+    "k": "flag",
+    "type": "Neutral Zone Infraction",
+    "team": "JAX",
+    "player": "A.Armstead",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "14:08",
+    "pts": 7.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "JAX",
+    "player": "K.Taylor",
+    "yards": 3,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "08:25",
+    "pts": 2.6
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "JAX",
+    "player": "J.Lewis",
+    "yards": 2,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "07:45",
+    "pts": 2.4
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "DAL",
+    "player": "T.Steele",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "07:42",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "JAX",
+    "player": "J.Meyers",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "2",
+    "clock": "04:54",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Encroachment",
+    "team": "DAL",
+    "player": "K.Clark",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "02:00",
+    "pts": 10.5
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "JAX",
+    "player": "K.Taylor",
+    "yards": 9,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "01:02",
+    "pts": 5.7
+   },
+   {
+    "k": "flag",
+    "type": "Kickoff Short of Landing Zone",
+    "team": "DAL",
+    "player": "B.Aubrey",
+    "yards": 0,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "00:23",
+    "pts": 9.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Formation",
+    "team": "DAL",
+    "player": "",
+    "yards": 0,
+    "tier": "common",
+    "status": "offsetting",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "13:44",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "JAX",
+    "player": "J.Lewis",
+    "yards": 0,
+    "tier": "common",
+    "status": "offsetting",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "13:44",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Offside",
+    "team": "JAX",
+    "player": "T.Walker",
+    "yards": 4,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "11:11",
+    "pts": 2.8
+   },
+   {
+    "k": "flag",
+    "type": "Delay of Game",
+    "team": "JAX",
+    "player": "",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "06:39",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Holding",
+    "team": "JAX",
+    "player": "T.Walker",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "04:38",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Encroachment",
+    "team": "DAL",
+    "player": "E.Garcia",
+    "yards": 5,
+    "tier": "uncommon",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "04:30",
+    "pts": 7.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "JAX",
+    "player": "W.Milum",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "04:26",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "DAL",
+    "player": "T.Smith",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "04:20",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Face Mask",
+    "team": "DAL",
+    "player": "T.Dunn",
+    "yards": 15,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "01:20",
+    "pts": 5.0
+   },
+   {
+    "k": "flag",
+    "type": "Unnecessary Roughness",
+    "team": "DAL",
+    "player": "K.Turpin",
+    "yards": 13,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "11:58",
+    "pts": 4.6
+   },
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "DAL",
+    "player": "T.Steele",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "10:23",
+    "pts": 3.0
+   }
   ]
  },
  "teams": [
@@ -32684,9 +33468,9 @@
        },
        {
         "crew": "John Hussey",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 50.0,
+        "game": "TEN @ LV",
+        "status": "final",
         "starter": false
        }
       ],
@@ -32722,18 +33506,18 @@
       "crews": [
        {
         "crew": "Ron Torbert",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 106.7,
+        "game": "SF @ KC",
+        "status": "final",
         "starter": true,
         "captain": true,
-        "bonus": 0.0
+        "bonus": 53.4
        },
        {
         "crew": "Alan Eck",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 105.6,
+        "game": "JAX @ DAL",
+        "status": "final",
         "starter": true
        },
        {
@@ -32744,25 +33528,25 @@
         "starter": false
        }
       ],
-      "pts": 0.0,
+      "pts": 265.7,
       "proj": {
        "crews": [
         {
          "crew": "Ron Torbert",
-         "avg": 77.4,
-         "pts": 116.1,
+         "avg": 79.5,
+         "pts": 119.2,
          "flag": "",
          "captain": true
         },
         {
          "crew": "Alan Eck",
-         "avg": 91.4,
-         "pts": 91.4,
+         "avg": 92.4,
+         "pts": 92.4,
          "flag": "",
          "captain": false
         }
        ],
-       "pts": 207.5,
+       "pts": 211.6,
        "assigned": true
       }
      },
@@ -37417,9 +38201,9 @@
        "crews": [
         {
          "crew": "Ron Torbert",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 106.7,
+         "game": "SF @ KC",
+         "status": "final",
          "starter": true
         },
         {
@@ -37437,7 +38221,7 @@
          "starter": false
         }
        ],
-       "pts": 56.5
+       "pts": 163.2
       },
       "B": {
        "crews": [
@@ -37457,9 +38241,9 @@
         },
         {
          "crew": "Alan Eck",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 105.6,
+         "game": "JAX @ DAL",
+         "status": "final",
          "starter": false
         }
        ],
@@ -37489,9 +38273,9 @@
         },
         {
          "crew": "John Hussey",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 50.0,
+         "game": "TEN @ LV",
+         "status": "final",
          "starter": false
         }
        ],
@@ -39972,8 +40756,8 @@
    {
     "gid": "2026_16_JAX_DAL",
     "game": "JAX @ DAL",
-    "referee": "",
-    "played": false,
+    "referee": "Alan Eck",
+    "played": true,
     "day": "Sunday",
     "date": "2026-12-27",
     "time": "20:20"
@@ -40017,8 +40801,8 @@
    {
     "gid": "2026_16_SF_KC",
     "game": "SF @ KC",
-    "referee": "",
-    "played": false,
+    "referee": "Ron Torbert",
+    "played": true,
     "day": "Sunday",
     "date": "2026-12-27",
     "time": "16:25"
@@ -40035,8 +40819,8 @@
    {
     "gid": "2026_16_TEN_LV",
     "game": "TEN @ LV",
-    "referee": "",
-    "played": false,
+    "referee": "John Hussey",
+    "played": true,
     "day": "Sunday",
     "date": "2026-12-27",
     "time": "16:05"
