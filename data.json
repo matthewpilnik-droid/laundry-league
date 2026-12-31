@@ -16,7 +16,7 @@
  "captain_multiplier": 1.5,
  "captain_start_week": 11,
  "lineup_deadline": "Thursday kickoff",
- "generated_at": "2026-12-31T06:10Z",
+ "generated_at": "2026-12-31T14:25Z",
  "updated": "2026-12-28",
  "last_week": 16,
  "weeks_played": [
@@ -517,8 +517,8 @@
    "flags25": 19.4,
    "ppg25": 90.7,
    "g26": 14,
-   "pts26": 1150.8,
-   "ppg26": 82.2,
+   "pts26": 1146.8,
+   "ppg26": 81.9,
    "weeks": {
     "1": {
      "game": "BUF @ HOU",
@@ -598,7 +598,7 @@
      "yards": 47,
      "overturns": 0,
      "stood": 1,
-     "pts": 37.9,
+     "pts": 33.9,
      "gid": "2026_10_JAX_TEN",
      "note": "Ground stop: emergency ref Barry Anderson worked it; counts for its original crew"
     },
@@ -1334,8 +1334,8 @@
    "flags25": 15.2,
    "ppg25": 71.8,
    "g26": 16,
-   "pts26": 1184.5,
-   "ppg26": 74.0,
+   "pts26": 1182.6,
+   "ppg26": 73.9,
    "weeks": {
     "1": {
      "game": "Weekly average of 16 crews",
@@ -1383,7 +1383,7 @@
      "game": "Weekly average of 14 crews",
      "flags": null,
      "yards": null,
-     "pts": 66.7
+     "pts": 66.5
     },
     "9": {
      "game": "Weekly average of 15 crews",
@@ -1395,7 +1395,7 @@
      "game": "Weekly average of 14 crews",
      "flags": null,
      "yards": null,
-     "pts": 71.7
+     "pts": 70.7
     },
     "11": {
      "game": "Weekly average of 13 crews",
@@ -1413,13 +1413,13 @@
      "game": "Weekly average of 14 crews",
      "flags": null,
      "yards": null,
-     "pts": 59.5
+     "pts": 59.1
     },
     "14": {
      "game": "Weekly average of 15 crews",
      "flags": null,
      "yards": null,
-     "pts": 79.4
+     "pts": 79.1
     },
     "15": {
      "game": "Weekly average of 16 crews",
@@ -1441,8 +1441,8 @@
    "flags25": 17.2,
    "ppg25": 71.5,
    "g26": 14,
-   "pts26": 940.6,
-   "ppg26": 67.2,
+   "pts26": 935.6,
+   "ppg26": 66.8,
    "weeks": {
     "1": {
      "game": "DAL @ NYG",
@@ -1548,9 +1548,9 @@
      "game": "KC @ LA",
      "flags": 13,
      "yards": 118,
-     "overturns": 1,
+     "overturns": 2,
      "stood": 0,
-     "pts": 49.6,
+     "pts": 44.6,
      "gid": "2026_13_KC_LA"
     },
     "15": {
@@ -1716,8 +1716,8 @@
    "flags25": 14.6,
    "ppg25": 68.2,
    "g26": 15,
-   "pts26": 956.7,
-   "ppg26": 63.8,
+   "pts26": 951.7,
+   "ppg26": 63.4,
    "weeks": {
     "1": {
      "game": "WAS @ PHI",
@@ -1795,9 +1795,9 @@
      "game": "HOU @ CLE",
      "flags": 15,
      "yards": 159,
-     "overturns": 0,
+     "overturns": 1,
      "stood": 0,
-     "pts": 96.8,
+     "pts": 91.8,
      "gid": "2026_10_HOU_CLE",
      "note": "Ground stop: moved from CAR @ NO"
     },
@@ -2139,8 +2139,8 @@
    "flags25": 14.4,
    "ppg25": 64.7,
    "g26": 15,
-   "pts26": 1076.6,
-   "ppg26": 71.8,
+   "pts26": 1071.6,
+   "ppg26": 71.4,
    "weeks": {
     "1": {
      "game": "DEN @ KC",
@@ -2227,9 +2227,9 @@
      "game": "NE @ DET",
      "flags": 16,
      "yards": 120,
-     "overturns": 0,
+     "overturns": 1,
      "stood": 0,
-     "pts": 82.0,
+     "pts": 77.0,
      "gid": "2026_10_NE_DET"
     },
     "12": {
@@ -2285,8 +2285,8 @@
    "flags25": 14.4,
    "ppg25": 62.8,
    "g26": 14,
-   "pts26": 1034.1,
-   "ppg26": 73.9,
+   "pts26": 1032.1,
+   "ppg26": 73.7,
    "weeks": {
     "1": {
      "game": "MIA @ LV",
@@ -2344,11 +2344,11 @@
     },
     "8": {
      "game": "KC @ DEN",
-     "flags": 21,
+     "flags": 20,
      "yards": 150,
      "overturns": 0,
      "stood": 0,
-     "pts": 81.5,
+     "pts": 79.5,
      "gid": "2026_08_KC_DEN"
     },
     "9": {
@@ -2423,8 +2423,8 @@
    "flags25": 13.6,
    "ppg25": 62.7,
    "g26": 15,
-   "pts26": 1349.3,
-   "ppg26": 90.0,
+   "pts26": 1344.3,
+   "ppg26": 89.6,
    "weeks": {
     "1": {
      "game": "BAL @ IND",
@@ -2538,9 +2538,9 @@
      "game": "TB @ BAL",
      "flags": 16,
      "yards": 96,
-     "overturns": 0,
+     "overturns": 1,
      "stood": 0,
-     "pts": 62.7,
+     "pts": 57.7,
      "gid": "2026_14_TB_BAL"
     },
     "15": {
@@ -3450,7 +3450,7 @@
    "status": "offsetting",
    "clutch": false,
    "qtr": "2",
-   "clock": "12:53",
+   "clock": "12:55",
    "week": 15,
    "referee": "Alan Eck",
    "game": "IND @ TEN"
@@ -3647,7 +3647,7 @@
    "status": "accepted",
    "clutch": false,
    "qtr": "3",
-   "clock": "02:53",
+   "clock": "02:54",
    "week": 4,
    "referee": "Scott Novak",
    "game": "LAC @ SEA"
@@ -4307,7 +4307,7 @@
    "status": "offsetting",
    "clutch": false,
    "qtr": "2",
-   "clock": "12:53",
+   "clock": "12:55",
    "week": 15,
    "referee": "Alan Eck",
    "game": "IND @ TEN"
@@ -6775,19 +6775,6 @@
     "qtr": "3",
     "clock": "01:18",
     "pts": 4.0
-   },
-   {
-    "k": "flag",
-    "type": "Offensive Holding",
-    "team": "KC",
-    "player": "X.Nwankpa",
-    "yards": 0,
-    "tier": "common",
-    "status": "declined",
-    "clutch": false,
-    "qtr": "3",
-    "clock": "01:18",
-    "pts": 2.0
    },
    {
     "k": "flag",
@@ -11383,6 +11370,12 @@
     "pts": 3.0
    },
    {
+    "k": "over",
+    "qtr": "2",
+    "clock": "03:44",
+    "pts": -5
+   },
+   {
     "k": "flag",
     "type": "Kickoff Out of Bounds",
     "team": "DET",
@@ -11621,7 +11614,7 @@
     "status": "accepted",
     "clutch": false,
     "qtr": "2",
-    "clock": "09:54",
+    "clock": "09:55",
     "pts": 4.0
    },
    {
@@ -11781,6 +11774,12 @@
     "qtr": "1",
     "clock": "10:43",
     "pts": 3.0
+   },
+   {
+    "k": "over",
+    "qtr": "1",
+    "clock": "06:15",
+    "pts": -5
    },
    {
     "k": "flag",
@@ -12961,16 +12960,16 @@
    },
    {
     "k": "flag",
-    "type": "Neutral Zone Infraction",
+    "type": "Defensive Offside",
     "team": "TEN",
     "player": "O.Oladejo",
     "yards": 0,
-    "tier": "uncommon",
+    "tier": "common",
     "status": "declined",
     "clutch": false,
     "qtr": "2",
     "clock": "10:27",
-    "pts": 6.0
+    "pts": 2.0
    },
    {
     "k": "flag",
@@ -19551,6 +19550,12 @@
     "pts": 4.0
    },
    {
+    "k": "over",
+    "qtr": "3",
+    "clock": "01:38",
+    "pts": -5
+   },
+   {
     "k": "flag",
     "type": "False Start",
     "team": "LA",
@@ -21070,7 +21075,7 @@
     "status": "accepted",
     "clutch": false,
     "qtr": "2",
-    "clock": "10:23",
+    "clock": "10:21",
     "pts": 3.0
    },
    {
@@ -22401,6 +22406,12 @@
     "qtr": "4",
     "clock": "03:51",
     "pts": 3.0
+   },
+   {
+    "k": "over",
+    "qtr": "4",
+    "clock": "02:04",
+    "pts": -5
    }
   ],
   "2026_14_NO_CAR": [
@@ -25593,7 +25604,7 @@
    {
     "k": "over",
     "qtr": "4",
-    "clock": "11:14",
+    "clock": "11:15",
     "pts": -5
    },
    {
@@ -26869,7 +26880,7 @@
     "status": "offsetting",
     "clutch": false,
     "qtr": "2",
-    "clock": "12:53",
+    "clock": "12:55",
     "pts": 4.0
    },
    {
@@ -26882,7 +26893,7 @@
     "status": "offsetting",
     "clutch": false,
     "qtr": "2",
-    "clock": "12:53",
+    "clock": "12:55",
     "pts": 44.0
    },
    {
@@ -26941,7 +26952,7 @@
     "k": "flag",
     "type": "Ineligible Downfield Pass",
     "team": "TEN",
-    "player": "",
+    "player": "D.Moore",
     "yards": 0,
     "tier": "common",
     "status": "declined",
@@ -27172,7 +27183,7 @@
     "status": "accepted",
     "clutch": false,
     "qtr": "1",
-    "clock": "11:50",
+    "clock": "11:49",
     "pts": 3.0
    },
    {
@@ -31185,7 +31196,7 @@
     "status": "accepted",
     "clutch": false,
     "qtr": "1",
-    "clock": "13:48",
+    "clock": "13:49",
     "pts": 6.8
    },
    {
@@ -32072,7 +32083,7 @@
        },
        {
         "crew": "2012 Replacement Refs",
-        "pts": 66.7,
+        "pts": 66.5,
         "game": "Weekly average of 14 crews",
         "status": "final",
         "starter": true
@@ -32085,7 +32096,7 @@
         "starter": false
        }
       ],
-      "pts": 116.4
+      "pts": 116.2
      },
      "B": {
       "crews": [
@@ -32195,7 +32206,7 @@
        },
        {
         "crew": "Clete Blakeman",
-        "pts": 81.5,
+        "pts": 79.5,
         "game": "KC @ DEN",
         "status": "final",
         "starter": false
@@ -32437,7 +32448,7 @@
        },
        {
         "crew": "2012 Replacement Refs",
-        "pts": 71.7,
+        "pts": 70.7,
         "game": "Weekly average of 14 crews",
         "status": "final",
         "starter": true
@@ -32450,7 +32461,7 @@
         "starter": false
        }
       ],
-      "pts": 159.1
+      "pts": 158.1
      },
      "B": {
       "crews": [
@@ -32490,7 +32501,7 @@
       "crews": [
        {
         "crew": "Shawn Smith",
-        "pts": 96.8,
+        "pts": 91.8,
         "game": "HOU @ CLE",
         "status": "final",
         "note": "Ground stop: moved from CAR @ NO",
@@ -32512,7 +32523,7 @@
         "starter": false
        }
       ],
-      "pts": 131.4
+      "pts": 126.4
      },
      "B": {
       "crews": [
@@ -32560,7 +32571,7 @@
        },
        {
         "crew": "Clay Martin",
-        "pts": 82.0,
+        "pts": 77.0,
         "game": "NE @ DET",
         "status": "final",
         "starter": true
@@ -32574,7 +32585,7 @@
         "starter": false
        }
       ],
-      "pts": 219.1
+      "pts": 214.1
      },
      "B": {
       "crews": [
@@ -32595,7 +32606,7 @@
        },
        {
         "crew": "Alex Moore",
-        "pts": 37.9,
+        "pts": 33.9,
         "game": "JAX @ TEN",
         "status": "final",
         "note": "Ground stop: emergency ref Barry Anderson worked it; counts for its original crew",
@@ -33009,7 +33020,7 @@
       "crews": [
        {
         "crew": "Carl Cheffers",
-        "pts": 49.6,
+        "pts": 44.6,
         "game": "KC @ LA",
         "status": "final",
         "starter": true
@@ -33031,7 +33042,7 @@
         "starter": false
        }
       ],
-      "pts": 116.8
+      "pts": 111.8
      },
      "B": {
       "crews": [
@@ -33046,7 +33057,7 @@
        },
        {
         "crew": "2012 Replacement Refs",
-        "pts": 59.5,
+        "pts": 59.1,
         "game": "Weekly average of 14 crews",
         "status": "final",
         "starter": true
@@ -33059,7 +33070,7 @@
         "starter": false
        }
       ],
-      "pts": 157.1
+      "pts": 156.7
      },
      "final": true,
      "winner": "Helen Keller's School for Refs that Don't See That Good"
@@ -33170,11 +33181,11 @@
        },
        {
         "crew": "Clete Blakeman",
-        "pts": 50.6,
+        "pts": 50.2,
         "game": null,
         "status": "open",
         "starter": true,
-        "avg": 59.5,
+        "avg": 59.1,
         "pct": 85
        },
        {
@@ -33185,7 +33196,7 @@
         "starter": false
        }
       ],
-      "pts": 188.9
+      "pts": 188.5
      },
      "final": true,
      "winner": "This is not Nam, there are rules"
@@ -33232,16 +33243,16 @@
       "crews": [
        {
         "crew": "Scott Novak",
-        "pts": 62.7,
+        "pts": 57.7,
         "game": "TB @ BAL",
         "status": "final",
         "starter": true,
         "captain": true,
-        "bonus": 31.4
+        "bonus": 28.9
        },
        {
         "crew": "2012 Replacement Refs",
-        "pts": 79.4,
+        "pts": 79.1,
         "game": "Weekly average of 15 crews",
         "status": "final",
         "starter": true
@@ -33254,7 +33265,7 @@
         "starter": false
        }
       ],
-      "pts": 173.5
+      "pts": 165.7
      },
      "final": true,
      "winner": "DraftKings Employee of the Month"
@@ -33294,11 +33305,11 @@
       "crews": [
        {
         "crew": "Carl Cheffers",
-        "pts": 67.5,
+        "pts": 67.2,
         "game": null,
         "status": "open",
         "starter": true,
-        "avg": 79.4,
+        "avg": 79.1,
         "pct": 85
        },
        {
@@ -33318,7 +33329,7 @@
         "starter": false
        }
       ],
-      "pts": 67.5
+      "pts": 67.2
      },
      "final": true,
      "winner": "Zebras with Gambling Debts"
@@ -33860,20 +33871,20 @@
        "crews": [
         {
          "crew": "Scott Novak",
-         "avg": 90.0,
-         "pts": 135.0,
+         "avg": 89.6,
+         "pts": 134.4,
          "flag": "",
          "captain": true
         },
         {
          "crew": "2012 Replacement Refs",
-         "avg": 74.0,
-         "pts": 74.0,
+         "avg": 73.9,
+         "pts": 73.9,
          "flag": "",
          "captain": false
         }
        ],
-       "pts": 209.0,
+       "pts": 208.3,
        "assigned": true
       }
      },
@@ -33914,8 +33925,8 @@
        "crews": [
         {
          "crew": "Carl Cheffers",
-         "avg": 67.2,
-         "pts": 67.2,
+         "avg": 66.8,
+         "pts": 66.8,
          "flag": "",
          "captain": false
         },
@@ -33927,7 +33938,7 @@
          "captain": true
         }
        ],
-       "pts": 186.8,
+       "pts": 186.4,
        "assigned": true
       }
      },
@@ -33969,13 +33980,13 @@
         },
         {
          "crew": "Clete Blakeman",
-         "avg": 73.9,
-         "pts": 73.9,
+         "avg": 73.7,
+         "pts": 73.7,
          "flag": "",
          "captain": false
         }
        ],
-       "pts": 213.3,
+       "pts": 213.1,
        "assigned": true
       }
      },
@@ -34016,7 +34027,7 @@
        "crews": [
         {
          "crew": "Shawn Smith",
-         "avg": 63.8,
+         "avg": 63.4,
          "pts": 0.0,
          "flag": "off",
          "captain": true,
@@ -34141,7 +34152,7 @@
    "l": 4,
    "t": 0,
    "pf": 1611.0,
-   "pa": 1729.2,
+   "pa": 1724.2,
    "streak": "W2"
   },
   {
@@ -34150,8 +34161,8 @@
    "w": 5,
    "l": 4,
    "t": 0,
-   "pf": 1576.8,
-   "pa": 1376.4,
+   "pf": 1576.4,
+   "pa": 1371.4,
    "streak": "W4"
   },
   {
@@ -34160,8 +34171,8 @@
    "w": 5,
    "l": 4,
    "t": 0,
-   "pf": 1465.6,
-   "pa": 1253.0,
+   "pf": 1455.3,
+   "pa": 1252.4,
    "streak": "W1"
   },
   {
@@ -34171,7 +34182,7 @@
    "l": 4,
    "t": 0,
    "pf": 1408.3,
-   "pa": 1429.4,
+   "pa": 1427.7,
    "streak": "L2"
   },
   {
@@ -34180,8 +34191,8 @@
    "w": 4,
    "l": 5,
    "t": 0,
-   "pf": 1434.8,
-   "pa": 1448.3,
+   "pf": 1425.4,
+   "pa": 1443.3,
    "streak": "L1"
   },
   {
@@ -34190,8 +34201,8 @@
    "w": 3,
    "l": 6,
    "t": 0,
-   "pf": 1146.5,
-   "pa": 1406.7,
+   "pf": 1141.5,
+   "pa": 1398.9,
    "streak": "L2"
   }
  ],
@@ -34492,6 +34503,21 @@
         "crew": "Alan Eck",
         "n": 1,
         "game": "BUF @ NE"
+       }
+      ]
+     },
+     {
+      "team": "Zebra Crime Syndicate",
+      "crews": [
+       {
+        "crew": "Carl Cheffers",
+        "n": 2,
+        "game": "KC @ LA"
+       },
+       {
+        "crew": "Shawn Hochuli",
+        "n": 1,
+        "game": "WAS @ TEN"
        }
       ]
      }
@@ -37012,11 +37038,11 @@
        "crews": [
         {
          "crew": "Bill Vinovich",
-         "pts": 56.7,
+         "pts": 56.5,
          "game": null,
          "status": "open",
          "starter": true,
-         "avg": 66.7,
+         "avg": 66.5,
          "pct": 85
         },
         {
@@ -37034,7 +37060,7 @@
          "starter": false
         }
        ],
-       "pts": 84.7
+       "pts": 84.5
       },
       "final": true,
       "winner": "Flag on the Play"
@@ -37060,7 +37086,7 @@
         },
         {
          "crew": "Clete Blakeman",
-         "pts": 81.5,
+         "pts": 79.5,
          "game": "KC @ DEN",
          "status": "final",
          "starter": false
@@ -37079,7 +37105,7 @@
         },
         {
          "crew": "2012 Replacement Refs",
-         "pts": 66.7,
+         "pts": 66.5,
          "game": "Weekly average of 14 crews",
          "status": "final",
          "starter": true
@@ -37092,7 +37118,7 @@
          "starter": false
         }
        ],
-       "pts": 146.4
+       "pts": 146.2
       },
       "final": true,
       "winner": "Pick Up the Flag"
@@ -37350,7 +37376,7 @@
        "crews": [
         {
          "crew": "Alex Moore",
-         "pts": 37.9,
+         "pts": 33.9,
          "game": "JAX @ TEN",
          "status": "final",
          "note": "Ground stop: emergency ref Barry Anderson worked it; counts for its original crew",
@@ -37358,7 +37384,7 @@
         },
         {
          "crew": "Shawn Smith",
-         "pts": 96.8,
+         "pts": 91.8,
          "game": "HOU @ CLE",
          "status": "final",
          "note": "Ground stop: moved from CAR @ NO",
@@ -37366,13 +37392,13 @@
         },
         {
          "crew": "Clay Martin",
-         "pts": 82.0,
+         "pts": 77.0,
          "game": "NE @ DET",
          "status": "final",
          "starter": false
         }
        ],
-       "pts": 134.7
+       "pts": 125.7
       },
       "B": {
        "crews": [
@@ -37474,7 +37500,7 @@
        "crews": [
         {
          "crew": "2012 Replacement Refs",
-         "pts": 71.7,
+         "pts": 70.7,
          "game": "Weekly average of 14 crews",
          "status": "final",
          "starter": true
@@ -37495,7 +37521,7 @@
          "starter": false
         }
        ],
-       "pts": 159.1
+       "pts": 158.1
       },
       "B": {
        "crews": [
@@ -37930,7 +37956,7 @@
        "crews": [
         {
          "crew": "Carl Cheffers",
-         "pts": 49.6,
+         "pts": 44.6,
          "game": "KC @ LA",
          "status": "final",
          "starter": true
@@ -37950,7 +37976,7 @@
          "starter": false
         }
        ],
-       "pts": 114.7
+       "pts": 109.7
       },
       "final": true,
       "winner": "Holding Pattern"
@@ -37969,7 +37995,7 @@
         },
         {
          "crew": "2012 Replacement Refs",
-         "pts": 59.5,
+         "pts": 59.1,
          "game": "Weekly average of 14 crews",
          "status": "final",
          "starter": true
@@ -37982,7 +38008,7 @@
          "starter": false
         }
        ],
-       "pts": 151.7
+       "pts": 151.3
       },
       "B": {
        "crews": [
@@ -38150,7 +38176,7 @@
         },
         {
          "crew": "Scott Novak",
-         "pts": 62.7,
+         "pts": 57.7,
          "game": "TB @ BAL",
          "status": "final",
          "starter": true
@@ -38163,7 +38189,7 @@
          "starter": false
         }
        ],
-       "pts": 166.6
+       "pts": 161.6
       },
       "B": {
        "crews": [
@@ -38192,7 +38218,7 @@
        "pts": 165.2
       },
       "final": true,
-      "winner": "Flag on the Play"
+      "winner": "False Start Kids"
      },
      {
       "a": "Pick Up the Flag",
@@ -38208,7 +38234,7 @@
         },
         {
          "crew": "2012 Replacement Refs",
-         "pts": 79.4,
+         "pts": 79.1,
          "game": "Weekly average of 15 crews",
          "status": "final",
          "starter": true
@@ -38221,7 +38247,7 @@
          "starter": false
         }
        ],
-       "pts": 225.2
+       "pts": 224.9
       },
       "B": {
        "crews": [
@@ -38804,7 +38830,7 @@
     "games": [
      {
       "a": "Pick Up the Flag",
-      "b": "Flag on the Play",
+      "b": "False Start Kids",
       "seeds": [
        1,
        2
@@ -38815,7 +38841,7 @@
       "winner": null
      },
      {
-      "a": "False Start Kids",
+      "a": "Flag on the Play",
       "b": "Laundry Day",
       "seeds": [
        3,
@@ -38848,29 +38874,29 @@
     "w": 13,
     "l": 3,
     "t": 0,
-    "pf": 2648.1,
+    "pf": 2646.2,
     "pa": 2042.0,
     "streak": "W1"
    },
    {
-    "team": "Flag on the Play",
-    "manager": "",
-    "w": 9,
-    "l": 7,
-    "t": 0,
-    "pf": 2411.9,
-    "pa": 2320.5,
-    "streak": "W3"
-   },
-   {
     "team": "False Start Kids",
     "manager": "",
-    "w": 9,
-    "l": 7,
+    "w": 10,
+    "l": 6,
     "t": 0,
-    "pf": 2341.2,
-    "pa": 2240.1,
+    "pf": 2332.2,
+    "pa": 2235.1,
     "streak": "L1"
+   },
+   {
+    "team": "Flag on the Play",
+    "manager": "",
+    "w": 8,
+    "l": 8,
+    "t": 0,
+    "pf": 2401.9,
+    "pa": 2319.3,
+    "streak": "W2"
    },
    {
     "team": "Laundry Day",
@@ -38879,7 +38905,7 @@
     "l": 10,
     "t": 0,
     "pf": 2310.7,
-    "pa": 2370.8,
+    "pa": 2370.2,
     "streak": "L1"
    },
    {
@@ -38888,8 +38914,8 @@
     "w": 6,
     "l": 10,
     "t": 0,
-    "pf": 2052.1,
-    "pa": 2306.5,
+    "pf": 2051.9,
+    "pa": 2292.5,
     "streak": "W1"
    },
    {
@@ -38899,7 +38925,7 @@
     "l": 11,
     "t": 0,
     "pf": 2070.1,
-    "pa": 2554.2,
+    "pa": 2553.9,
     "streak": "L8"
    }
   ],
@@ -38955,8 +38981,8 @@
     0
    ],
    "False Start Kids|Flag on the Play": [
-    2,
-    1,
+    3,
+    0,
     0
    ],
    "Pick Up the Flag|Yellow Hankies": [
