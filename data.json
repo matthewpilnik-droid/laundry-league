@@ -16,9 +16,9 @@
  "captain_multiplier": 1.5,
  "captain_start_week": 11,
  "lineup_deadline": "Thursday kickoff",
- "generated_at": "2026-12-31T23:30Z",
- "updated": "2026-12-28",
- "last_week": 16,
+ "generated_at": "2027-01-01T06:44Z",
+ "updated": "2026-12-31",
+ "last_week": 17,
  "weeks_played": [
   1,
   2,
@@ -35,7 +35,8 @@
   13,
   14,
   15,
-  16
+  16,
+  17
  ],
  "current_week": 17,
  "calibration_games": 272,
@@ -370,7 +371,8 @@
   "401873152",
   "401873153",
   "401873154",
-  "401873155"
+  "401873155",
+  "401873156"
  ],
  "crews": [
   {
@@ -378,9 +380,9 @@
    "g25": 17,
    "flags25": 16.2,
    "ppg25": 91.0,
-   "g26": 14,
-   "pts26": 922.6,
-   "ppg26": 65.9,
+   "g26": 15,
+   "pts26": 946.0,
+   "ppg26": 63.1,
    "weeks": {
     "2": {
      "game": "LV @ LAC",
@@ -508,6 +510,15 @@
      "stood": 0,
      "pts": 125.2,
      "gid": "2026_16_CAR_PIT"
+    },
+    "17": {
+     "game": "BAL @ CIN",
+     "flags": 8,
+     "yards": 72,
+     "overturns": 2,
+     "stood": 0,
+     "pts": 23.4,
+     "gid": "2026_17_BAL_CIN"
     }
    }
   },
@@ -2982,355 +2993,25 @@
  },
  "week_games": [
   {
-   "referee": "Alex Moore",
-   "game": "TB @ ATL",
-   "day": "Sunday",
-   "flags": 18,
-   "yards": 176,
-   "overturns": 0,
-   "stood": 0,
-   "pts": 126.2,
-   "top": {
-    "type": "Player Out of Bounds on Kick",
-    "team": "TB",
-    "player": "K.Knowles",
-    "yards": 0,
-    "pts": 24.0,
-    "tier": "rare",
-    "status": "offsetting",
-    "clutch": false,
-    "qtr": "4",
-    "clock": "14:50"
-   }
-  },
-  {
    "referee": "Bill Vinovich",
-   "game": "CAR @ PIT",
-   "day": "Sunday",
-   "flags": 18,
-   "yards": 106,
-   "overturns": 0,
-   "stood": 0,
-   "pts": 125.2,
-   "top": {
-    "type": "Taunting",
-    "team": "PIT",
-    "player": "B.Hoffman",
-    "yards": 0,
-    "pts": 24.0,
-    "tier": "rare",
-    "status": "offsetting",
-    "clutch": false,
-    "qtr": "4",
-    "clock": "05:03"
-   }
-  },
-  {
-   "referee": "Clay Martin",
-   "game": "GB @ CHI",
-   "day": "Friday",
-   "flags": 22,
-   "yards": 166,
-   "overturns": 0,
-   "stood": 1,
-   "pts": 120.2,
-   "top": {
-    "type": "Roughing the Kicker",
-    "team": "GB",
-    "player": "N.Niemann",
-    "yards": 15,
-    "pts": 15.0,
-    "tier": "rare",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "1",
-    "clock": "07:03"
-   }
-  },
-  {
-   "referee": "Ron Torbert",
-   "game": "SF @ KC",
-   "day": "Sunday",
-   "flags": 17,
-   "yards": 106,
-   "overturns": 2,
-   "stood": 1,
-   "pts": 106.7,
-   "top": {
-    "type": "Tripping",
-    "team": "KC",
-    "player": "C.Roland-Wallace",
-    "yards": 0,
-    "pts": 24.0,
-    "tier": "rare",
-    "status": "offsetting",
-    "clutch": false,
-    "qtr": "3",
-    "clock": "02:08"
-   }
-  },
-  {
-   "referee": "Alan Eck",
-   "game": "JAX @ DAL",
-   "day": "Sunday",
-   "flags": 24,
-   "yards": 131,
-   "overturns": 1,
-   "stood": 0,
-   "pts": 105.6,
-   "top": {
-    "type": "Encroachment",
-    "team": "DAL",
-    "player": "K.Clark",
-    "yards": 5,
-    "pts": 10.5,
-    "tier": "uncommon",
-    "status": "accepted",
-    "clutch": true,
-    "qtr": "2",
-    "clock": "02:00"
-   }
-  },
-  {
-   "referee": "Craig Wrolstad",
-   "game": "BUF @ DEN",
-   "day": "Friday",
-   "flags": 16,
-   "yards": 120,
-   "overturns": 1,
-   "stood": 0,
-   "pts": 91.9,
-   "top": {
-    "type": "Running Into the Kicker",
-    "team": "DEN",
-    "player": "J.Jackson",
-    "yards": 5,
-    "pts": 19.5,
-    "tier": "rare",
-    "status": "accepted",
-    "clutch": true,
-    "qtr": "2",
-    "clock": "00:21"
-   }
-  },
-  {
-   "referee": "Shawn Hochuli",
-   "game": "NE @ NYJ",
-   "day": "Sunday",
-   "flags": 19,
-   "yards": 115,
-   "overturns": 3,
-   "stood": 0,
-   "pts": 82.5,
-   "top": {
-    "type": "Illegal Use of Hands",
-    "team": "NE",
-    "player": "Dr.Jones",
-    "yards": 0,
-    "pts": 12.0,
-    "tier": "uncommon",
-    "status": "offsetting",
-    "clutch": false,
-    "qtr": "2",
-    "clock": "05:16"
-   }
-  },
-  {
-   "referee": "Brad Allen",
-   "game": "LAC @ MIA",
-   "day": "Sunday",
-   "flags": 16,
-   "yards": 97,
-   "overturns": 0,
-   "stood": 0,
-   "pts": 78.9,
-   "top": {
-    "type": "Unsportsmanlike Conduct",
-    "team": "LAC",
-    "player": "L.Grimm",
-    "yards": 15,
-    "pts": 9.0,
-    "tier": "uncommon",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "1",
-    "clock": "02:51"
-   }
-  },
-  {
-   "referee": "Adrian Hill",
-   "game": "LA @ SEA",
-   "day": "Friday",
-   "flags": 15,
-   "yards": 110,
-   "overturns": 1,
-   "stood": 0,
-   "pts": 76.4,
-   "top": {
-    "type": "Roughing the Kicker",
-    "team": "LA",
-    "player": "C.Lampkin",
-    "yards": 15,
-    "pts": 22.5,
-    "tier": "rare",
-    "status": "accepted",
-    "clutch": true,
-    "qtr": "2",
-    "clock": "01:57"
-   }
-  },
-  {
-   "referee": "Carl Cheffers",
-   "game": "HOU @ PHI",
+   "game": "BAL @ CIN",
    "day": "Thursday",
-   "flags": 12,
-   "yards": 104,
-   "overturns": 0,
-   "stood": 0,
-   "pts": 76.3,
-   "top": {
-    "type": "Horse Collar Tackle",
-    "team": "HOU",
-    "player": "W.Woodaz",
-    "yards": 15,
-    "pts": 25.0,
-    "tier": "unicorn",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "2",
-    "clock": "09:38"
-   }
-  },
-  {
-   "referee": "Brad Rogers",
-   "game": "ARI @ NO",
-   "day": "Sunday",
-   "flags": 11,
-   "yards": 55,
-   "overturns": 1,
-   "stood": 1,
-   "pts": 56.5,
-   "top": {
-    "type": "Invalid Fair Catch Signal",
-    "team": "NO",
-    "player": "J.Moreno-Cropper",
-    "yards": 5,
-    "pts": 23.0,
-    "tier": "unicorn",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "4",
-    "clock": "13:03"
-   }
-  },
-  {
-   "referee": "Alex Kemp",
-   "game": "CIN @ IND",
-   "day": "Saturday",
-   "flags": 13,
-   "yards": 138,
-   "overturns": 1,
-   "stood": 1,
-   "pts": 55.1,
-   "top": {
-    "type": "Defensive Pass Interference",
-    "team": "IND",
-    "player": "C.Ward",
-    "yards": 41,
-    "pts": 10.2,
-    "tier": "common",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "4",
-    "clock": "10:19"
-   }
-  },
-  {
-   "referee": "Clete Blakeman",
-   "game": "WAS @ MIN",
-   "day": "Saturday",
-   "flags": 13,
-   "yards": 89,
-   "overturns": 1,
-   "stood": 0,
-   "pts": 50.8,
-   "top": {
-    "type": "Illegal Block Above the Waist",
-    "team": "WAS",
-    "player": "J.Bradley",
-    "yards": 10,
-    "pts": 8.0,
-    "tier": "uncommon",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "4",
-    "clock": "12:21"
-   }
-  },
-  {
-   "referee": "John Hussey",
-   "game": "TEN @ LV",
-   "day": "Sunday",
    "flags": 8,
-   "yards": 40,
-   "overturns": 0,
+   "yards": 72,
+   "overturns": 2,
    "stood": 0,
-   "pts": 50.0,
-   "top": {
-    "type": "Horse Collar Tackle",
-    "team": "LV",
-    "player": "P.Johnson",
-    "yards": 15,
-    "pts": 25.0,
-    "tier": "unicorn",
-    "status": "accepted",
-    "clutch": false,
-    "qtr": "2",
-    "clock": "03:19"
-   }
-  },
-  {
-   "referee": "Shawn Smith",
-   "game": "CLE @ BAL",
-   "day": "Sunday",
-   "flags": 12,
-   "yards": 73,
-   "overturns": 0,
-   "stood": 0,
-   "pts": 41.3,
+   "pts": 23.4,
    "top": {
     "type": "Defensive Pass Interference",
-    "team": "CLE",
-    "player": "M.Harden",
-    "yards": 17,
-    "pts": 8.1,
+    "team": "BAL",
+    "player": "T.Simpson",
+    "yards": 26,
+    "pts": 7.2,
     "tier": "common",
     "status": "accepted",
-    "clutch": true,
-    "qtr": "4",
-    "clock": "01:54"
-   }
-  },
-  {
-   "referee": "Scott Novak",
-   "game": "NYG @ DET",
-   "day": "Monday",
-   "flags": 9,
-   "yards": 74,
-   "overturns": 3,
-   "stood": 1,
-   "pts": 28.8,
-   "top": {
-    "type": "Encroachment",
-    "team": "NYG",
-    "player": "B.Okoye",
-    "yards": 5,
-    "pts": 7.0,
-    "tier": "uncommon",
-    "status": "accepted",
     "clutch": false,
-    "qtr": "3",
-    "clock": "06:34"
+    "qtr": "4",
+    "clock": "11:39"
    }
   }
  ],
@@ -31327,6 +31008,124 @@
     "clock": "00:15",
     "pts": -5
    }
+  ],
+  "2026_17_BAL_CIN": [
+   {
+    "k": "flag",
+    "type": "False Start",
+    "team": "BAL",
+    "player": "C.Vinson",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "1",
+    "clock": "02:38",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Formation",
+    "team": "BAL",
+    "player": "K.Rucker",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "01:48",
+    "pts": 4.5
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Holding",
+    "team": "CIN",
+    "player": "T.Davis",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": true,
+    "qtr": "2",
+    "clock": "00:13",
+    "pts": 4.5
+   },
+   {
+    "k": "over",
+    "qtr": "3",
+    "clock": "10:28",
+    "pts": -5
+   },
+   {
+    "k": "flag",
+    "type": "Illegal Contact",
+    "team": "CIN",
+    "player": "D.Turner",
+    "yards": 0,
+    "tier": "common",
+    "status": "declined",
+    "clutch": false,
+    "qtr": "3",
+    "clock": "01:21",
+    "pts": 2.0
+   },
+   {
+    "k": "flag",
+    "type": "Offensive Pass Interference",
+    "team": "BAL",
+    "player": "J.Lane",
+    "yards": 10,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "14:16",
+    "pts": 4.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "BAL",
+    "player": "T.Simpson",
+    "yards": 26,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "11:39",
+    "pts": 7.2
+   },
+   {
+    "k": "flag",
+    "type": "Delay of Game",
+    "team": "CIN",
+    "player": "",
+    "yards": 5,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "04:41",
+    "pts": 3.0
+   },
+   {
+    "k": "flag",
+    "type": "Defensive Pass Interference",
+    "team": "BAL",
+    "player": "T.Tampa",
+    "yards": 16,
+    "tier": "common",
+    "status": "accepted",
+    "clutch": false,
+    "qtr": "4",
+    "clock": "04:41",
+    "pts": 5.2
+   },
+   {
+    "k": "over",
+    "qtr": "4",
+    "clock": "00:56",
+    "pts": -5
+   }
   ]
  },
  "teams": [
@@ -34051,12 +33850,12 @@
       "crews": [
        {
         "crew": "Bill Vinovich",
-        "pts": 0,
-        "game": null,
-        "status": "pending",
+        "pts": 23.4,
+        "game": "BAL @ CIN",
+        "status": "final",
         "starter": true,
         "captain": true,
-        "bonus": 0.0
+        "bonus": 11.7
        },
        {
         "crew": "Alex Kemp",
@@ -34073,13 +33872,13 @@
         "starter": false
        }
       ],
-      "pts": 0.0,
+      "pts": 35.1,
       "proj": {
        "crews": [
         {
          "crew": "Bill Vinovich",
-         "avg": 65.9,
-         "pts": 98.9,
+         "avg": 63.1,
+         "pts": 94.7,
          "flag": "",
          "captain": true
         },
@@ -34091,7 +33890,7 @@
          "captain": false
         }
        ],
-       "pts": 166.3,
+       "pts": 162.1,
        "assigned": true
       }
      },
@@ -38680,9 +38479,9 @@
        "crews": [
         {
          "crew": "Bill Vinovich",
-         "pts": 0,
-         "game": null,
-         "status": "pending",
+         "pts": 23.4,
+         "game": "BAL @ CIN",
+         "status": "final",
          "starter": true
         },
         {
@@ -38700,7 +38499,7 @@
          "starter": false
         }
        ],
-       "pts": 0
+       "pts": 23.4
       },
       "final": false,
       "winner": null
@@ -41146,8 +40945,8 @@
    {
     "gid": "2026_17_BAL_CIN",
     "game": "BAL @ CIN",
-    "referee": "",
-    "played": false,
+    "referee": "Bill Vinovich",
+    "played": true,
     "day": "Thursday",
     "date": "2026-12-31",
     "time": "20:15"
